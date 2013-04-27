@@ -1,6 +1,7 @@
-command |  function  | token
---------|------------|------
-`/NICK <newnick>` | m_nick (s_user.c) | `&`
+command |  `/NICK <newnick>`
+--------|-------------------
+function| m_nick (s_user.c)
+token   | `&`
 
 
 ### description: 
