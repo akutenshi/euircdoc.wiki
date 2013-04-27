@@ -1,19 +1,19 @@
-Overview known euircd commands
+### Overview known euircd commands
 Permissions: e = everyone, c = channeloperator, i = ircoperator 
 
 command  |   description  |  perm  
 ---------|----------------|--------
-PRIVMSG  |                |
-NICK     |                |
-NOTICE   |                |
-JOIN     |                |
-MODE     |                |
-QUIT     |                |
-PART     |                |
-TOPIC    |                |
-INVITE   |                |
-KICK     |                |
-WALLOPS  |                |
+PRIVMSG  |                |  e
+NICK     |                |  e
+NOTICE   |                |  e
+JOIN     |                |  e
+MODE     |                |  
+QUIT     |                |  e
+PART     |                |  e
+TOPIC    |                |  c
+INVITE   |                |  e
+KICK     |                |  c
+WALLOPS  |                |  
 PING     |                |
 PONG     |                |
 ERROR    |                |
