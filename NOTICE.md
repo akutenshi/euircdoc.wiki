@@ -1,4 +1,4 @@
-command | `/NOTICE <user> <message>`
+command | `/NOTICE [<user> or <#channel> or <@#channel> or <@%#channel> or <@+#channel>] <message>`
 --------|------------------------------------
 function| m_notice (s_user.c) calls m_message
 token   | B
