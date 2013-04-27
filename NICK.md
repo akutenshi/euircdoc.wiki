@@ -7,7 +7,8 @@ token   | `&`
 ### description: 
  * changes your nickname. 
  * sends a message to channels where the user is on that he changes his nick
- * also a part of the [logon process](LOGON)ns an error when
+ * also a part of the [logon process](LOGON)
+ * returns an error when
   * nickname matches a Q:line and you have not the right privileges to use it -> `<nick> Erroneous Nickname: <reason>`  
   * no nick is given -> `/nick: insufficient parameters`
   * nickname contains illegal characters. Allowed are: 0-9,a-z,A-Z,-,[,],\,`,^,{,} nick MUST start with a lower case or upper case letter
