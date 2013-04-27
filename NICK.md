@@ -13,5 +13,5 @@ command |  function  | token
   * nickname contains illegal characters. Allowed are: 0-9,a-z,A-Z,-,[,],\,`,^,{,} nick MUST start with a lower case or upper case letter
   * the new nickname is a community nick -> `<nick> Erroneous Nickname: reserved for <name> community`
   * the nickname matches the name of a server
-  * you try to change your nickname while you are on a channel you are banned
+  * you try to change your nickname while you are on a channel you are banned, where chmode +N is set or umode +R or +n are set
   * 
