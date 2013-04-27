@@ -1,4 +1,5 @@
 command | `/NOTICE <user> <message>`
+--------|------------------------------------
 function| m_notice (s_user.c) calls m_message
 token   | B
 
