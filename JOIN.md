@@ -14,3 +14,4 @@ token   | C
 * special: `/join 0` parts you from all the channels you are on -> part message is: `Left all channels`
 * By joining a previously non-existent channel and your connection is not restricted (+R) you gain channel operator status 
 * You can join as many channels as you want till the limit defined in [ISUPPORT](ISUPPORT) MAXCHANNELS (does not apply to opers)
+* 
