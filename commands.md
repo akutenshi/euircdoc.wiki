@@ -4,7 +4,7 @@ Permissions: e = everyone, c = channeloperator, i = ircoperator
 command  |   description  |  perm  
 ---------|----------------|--------
 [PRIVMSG](PRIVMSG) |             |  e
-NICK     |                |  e
+[NICK](NICK) |               |  e
 NOTICE   |                |  e
 JOIN     |                |  e
 MODE     |                |  
