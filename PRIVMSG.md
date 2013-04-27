@@ -1,10 +1,11 @@
-command     | `/privmsg [<#channel> or <nick>] <message>`
+command     | `/privmsg [<#channel> or <@#channel> or <nick>] <message>`
 ------------|---------------------------------------------
 function    | m_private (user.c) calls m_message
 token       | `!`
 
 ### description
 * sends a message to a user or to a channel
+* `<@#channel>: send a message to all channeloperators`
 * returns an error when
  * you send a message to a +m channel and have no voice -> `You need voice (+v)`
  * you send a message to a +n channel you are not on -> `No external channel messages` NOTE: as a netadmin you can send messages even to a +n channel
