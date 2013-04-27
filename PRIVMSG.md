@@ -13,3 +13,4 @@ token       | `!`
  * you send a CTCP request to a +C channel -> `CTCP is not permitted`
  * you send a message to a +W channel and your message matches an entry of the bad word list -> `You wrote a bad word`
  * you send a message to a +Y channel where you joined invisible (ircops) -> `revealprotection`
+ * you send a message to a user while you have +p set -> `You don't want private messages, why trying to send some?` NOTE does not apply to opers
