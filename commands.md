@@ -1,108 +1,111 @@
+Overview known euircd commands
+Permissions: e = everyone, c = channeloperator, i = ircoperator 
+
 command  |   description  |  perm  
 ---------|----------------|--------
 PRIVMSG  |                |
-NICK     |
-NOTICE   |
-JOIN     |
-MODE     |
-QUIT     |
-PART     |
-TOPIC    |
-INVITE   |
-KICK     |
-WALLOPS  |
-PING     |
-PONG     |
-ERROR    |
-KIll     |
-PROTOCTL |
-USER     |
-AWAY     |
-ISON     |
-WATCH    |
-SERVER   |
-SQUIT    |
-WHOIS    |
-WHO      |
-WHOWAS   |
-LIST     |
-NAMES    |
-USERHOST |
-TRACE    |
-PASS     |
-LUSERS   |
-TIME     |
-OPER     |
-CONNECT  |
-VERSION  |
-STATS    |
-LINKS    |
-ADMIN    |
-USERS    |
-SVSMODE  |
-SAMODE   |
-SVSKILL  |
-SVSNICK  |
-CHANSERV |
-CS       |
-MEMOSERV |
-MS       |
-HELPSERV |
-SERVICES |
-IDENTIFY |
-SUMMON   |
-MAN      |
-INFO     |
-MOTD     |
-CLOSE    |
-SILENCE  |
-SQLINE   |
-UNSQLINE |
-KLINE    |
-ZLINE    |
-GLOBOPS  |
-LOCOPS   |
-HASH     |
-DNS      |
-REHASH   |
-RESTART  |
-DIE      |
-RULES    |
-MAP      |
-GLINE    |
-SVS2MODE |
-MKPASSWD |
-ADDLINE  |
-SETHOST  |
-SETIDENT |
-SETNAME  |
-LAG      |
-SDESC    |
-STATSERV |
-KNOCK    |
-LICENSE  |
-CHGHOST  |
-NETINFO  |
-OPERMOTD |
-TSCTL    |
-SVSJOIN  |
-SAJOIN   |
-SVSPART  |
-CHGIDENT |
-SWHOIS   |
-SVSFLINE |
-TKL      |
-BOTMOTD  |
-HTM      |
-SGF      |
-SVSUNBAN |
-NJOIN    |
-SMODE    |
-COMMUNITY|
-SESSION  |
-SETCOLOR |
-TLSINFO  |
-WEBIRC   |
-GZLINE   |
-TLINE    |
-CAP      |
+NICK     |                |
+NOTICE   |                |
+JOIN     |                |
+MODE     |                |
+QUIT     |                |
+PART     |                |
+TOPIC    |                |
+INVITE   |                |
+KICK     |                |
+WALLOPS  |                |
+PING     |                |
+PONG     |                |
+ERROR    |                |
+KIll     |                |
+PROTOCTL |                |
+USER     |                |
+AWAY     |                |
+ISON     |                |
+WATCH    |                |
+SERVER   |                |
+SQUIT    |                |
+WHOIS    |                |
+WHO      |                |
+WHOWAS   |                |
+LIST     |                |
+NAMES    |                |
+USERHOST |                |
+TRACE    |                |
+PASS     |                |
+LUSERS   |                |
+TIME     |                |
+OPER     |                |
+CONNECT  |                |
+VERSION  |                |
+STATS    |                |
+LINKS    |                |
+ADMIN    |                |
+USERS    |                |
+SVSMODE  |                |
+SAMODE   |                |
+SVSKILL  |                |
+SVSNICK  |                |
+CHANSERV |                |
+CS       |                |
+MEMOSERV |                |
+MS       |                |
+HELPSERV |                |
+SERVICES |                |
+IDENTIFY |                |
+SUMMON   |                |
+MAN      |                |
+INFO     |                |
+MOTD     |                |
+CLOSE    |                |
+SILENCE  |                |
+SQLINE   |                |
+UNSQLINE |                |
+KLINE    |                |
+ZLINE    |                |
+GLOBOPS  |                |
+LOCOPS   |                |
+HASH     |                |
+DNS      |                |
+REHASH   |                |
+RESTART  |                |
+DIE      |                |
+RULES    |                |
+MAP      |                |
+GLINE    |                |
+SVS2MODE |                |
+MKPASSWD |                |
+ADDLINE  |                |
+SETHOST  |                |
+SETIDENT |                |
+SETNAME  |                |
+LAG      |                |
+SDESC    |                |
+STATSERV |                |
+KNOCK    |                |
+LICENSE  |                |
+CHGHOST  |                |
+NETINFO  |                |
+OPERMOTD |                |
+TSCTL    |                |
+SVSJOIN  |                |
+SAJOIN   |                |
+SVSPART  |                |
+CHGIDENT |                |
+SWHOIS   |                |
+SVSFLINE |                |
+TKL      |                |
+BOTMOTD  |                |
+HTM      |                |
+SGF      |                |
+SVSUNBAN |                |
+NJOIN    |                |
+SMODE    |                |
+COMMUNITY|                |
+SESSION  |                |
+SETCOLOR |                |
+TLSINFO  |                |
+WEBIRC   |                |
+GZLINE   |                |
+TLINE    |                |
+CAP      |                |
