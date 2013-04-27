@@ -5,8 +5,8 @@ command  |   description  |  perm
 ---------|----------------|--------
 [PRIVMSG](PRIVMSG) |             |  e
 [NICK](NICK) |               |  e
-NOTICE   |                |  e
-JOIN     |                |  e
+[NOTICE](NOTICE)   |                |  e
+[JOIN](JOIN)    |                |  e
 MODE     |                |  
 QUIT     |                |  e
 PART     |                |  e
