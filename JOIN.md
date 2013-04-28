@@ -6,10 +6,10 @@ token   | C
 ### description
 * joins you to a channel. You can join more than one channel at the same command by using , -> `/join #channel1,#channel2 etc...`
 * oper only: `<mode>`
- * -f bypass all limits that prevent you from joining the channel like chmodes +i,+b,+l (except something like +A ;-) )
- * -s join with special rights. Grants you greater than founder access (Prefix ".")
- * -i joins you invisible and hides you from nicklist. You cannot write messages to the channel while you are invisible.
- * -u <nickname> joins you to all the channels "nickname" is on. 
+ * `-f` bypass all limits that prevent you from joining the channel like chmodes +i,+b,+l (except something like +A ;-) )
+ * `-s` join with special rights. Grants you greater than founder access (Prefix ".")
+ * `-i` joins you invisible and hides you from nicklist. You cannot write messages to the channel while you are invisible.
+ * `-u <nickname>` joins you to all the channels "nickname" is on. 
  * you can combine these modes except s with i 
 * special: `/join 0` parts you from all the channels you are on -> part message is: `Left all channels`
 * By joining a previously non-existent channel and your connection is not restricted (+R) you gain channel operator status 
