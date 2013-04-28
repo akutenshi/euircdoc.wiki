@@ -18,4 +18,4 @@ a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  lis
 b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask are not able to [JOIN](JOIN) the channel     | halfop, op, admin,  founder, svsadmin
 c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel (Colour is not permitted)`  | op, admin, founder, svsadmin
 e    | add:`/mode <#channel> +e <nick!user@host>`  remove:`/mode <#channel> -e <nick!user@host>`  list:`/mode <#channel> e` | add/remove an exception. User matching an exception can join a channel even  | halfop, op, admin, founder, svsadmin
-f    |  | op, founder, svsadmin
+f    |  |  | op, founder, svsadmin
