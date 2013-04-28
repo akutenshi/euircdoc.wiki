@@ -1,4 +1,4 @@
-command |  `/mode [<nick> or <#channel>] [+ or -]<flags>`
+command |  `/mode [<nick> or <#channel>] [+ or -]<flags> <options>`
 --------|----------------------------------------------------------------------------------------------
 function| m_mode (channel.c) for channels calls m_umode (s_user.c) when first parameter not a channel 
 token   | G
@@ -17,3 +17,5 @@ mode | command | description                                      | permission
 a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  list:`/mode <#channel> a`| add/remove a user to/from channel admin list or show the channel admin list. Nobody can kick this user from the channel except the founder and opers    | founder, svsadmin
 b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask are not able to [JOIN](JOIN) the channel     | halfop, op, admin,  founder, svsadmin
 c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel (Colour is not permitted)`  | op, admin, founder, svsadmin
+e    | add:`/mode <#channel> +e <nick!user@host>`  remove:`/mode <#channel> -e <nick!user@host>`  list:`/mode <#channel> e` | add/remove an exception. User matching an exception can join a channel even  | halfop, op, admin, founder, svsadmin
+f    |  | op, founder, svsadmin
