@@ -6,7 +6,7 @@ token   | G
 ### description
 * sets various modeflags for nick or channel
 * you can set a modeflag by using + and remove it by using -
-* you can show channel mode list by using the mode without + or -. When you are not a services admin you must be on the channel to use this -> e.g. `/mode #channel b` shows ban list
+* you can show channel mode list by using the modeflag without + or -. When you are not a services admin you must be on the channel to use this -> e.g. `/mode #channel b` shows ban list
 * the permission to set various modes depends on your status on the network/channel etc.
 * does not every time return an error when you have not the right privileges to set a mode 
 * you can set up to (see 005:[MODES](ISUPPORT)) modeflags at the same time -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz`
