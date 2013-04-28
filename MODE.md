@@ -14,6 +14,6 @@ token   | G
 ### channelmodes
 mode | command | description                                      | permission
 -----|---------|----------------------------------------|-----------
-a    | `/mode <#channel> +a <nick>`  `/mode <#channel> -a <nick`  `/mode <#channel> a`| add/remove a user to/from channeladmin list. No one can kick this user from the channel except the founder and opers    | founder, svsadmin
+a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  list:`/mode <#channel> a`| add/remove a user to/from channel admin list or show the channel admin list. Nobody can kick this user from the channel except the founder and opers    | founder, svsadmin
 b    |                                                     |
 
