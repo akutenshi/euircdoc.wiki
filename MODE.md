@@ -15,5 +15,5 @@ token   | G
 mode | command | description                                      | permission
 -----|---------|----------------------------------------|-----------
 a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  list:`/mode <#channel> a`| add/remove a user to/from channel admin list or show the channel admin list. Nobody can kick this user from the channel except the founder and opers    | founder, svsadmin
-b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask are not able to [JOIN](JOIN) the channel     |
-
+b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask are not able to [JOIN](JOIN) the channel     | halfop, op, admin,  founder, svsadmin
+c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes  returns error: ` Cannot send to channel (Colour is not permitted)`  | op, admin, founder, svsadmin
