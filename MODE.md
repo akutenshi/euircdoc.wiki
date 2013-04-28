@@ -8,7 +8,7 @@ token   | G
 * you can set a mode by using + and remove it by using -
 * the permission to set various modes depends on your status on the network/channel etc.
 * does not every time return an error when you have not the right privileges to set a mode 
-* you can set up to x modes at the same command defined in [ISUPPORT](ISUPPORT) MODES -> e.g.: `/mode <#channel> +aa-a+bii user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz`
+* you can set up to x modes at the same command defined in [ISUPPORT](ISUPPORT) MODES -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz`
 
 ### channelmodes
 mode | command | description                                      | permission
