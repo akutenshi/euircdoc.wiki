@@ -1,6 +1,6 @@
 command |  `/mode [<nick> or <#channel>] [+ or -]<flags>`
 --------|----------------------------------------------------------------------------------------------
-function| m_mode (channel.c) for channels calls m_umode (s_user.c) when first parameter is not a channel
+function| m_mode (channel.c) for channels calls m_umode (s_user.c) when first parameter not a channel 
 token   | G
 
 ### description
