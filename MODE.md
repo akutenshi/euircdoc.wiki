@@ -9,7 +9,6 @@ token   | G
 * you can show channel mode list by using the modeflag without + or -. When you are not a services admin you must be on the channel to use this -> e.g. `/mode #channel b` shows ban list
 * the permission to set various modes depends on your status on the network/channel etc.
 * does not every time return an error when you have not the right privileges to set a mode 
-* you can set up to (see 005:[MODES](ISUPPORT)) modeflags at the same time -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz`
 
 ### channelmodes
 mode | command | description                                      | permission
@@ -17,5 +16,7 @@ mode | command | description                                      | permission
 a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  list:`/mode <#channel> a`| add/remove a user to/from channel admin list or show the channel admin list. Nobody can kick this user from the channel except the founder and opers    | founder, svsadmin
 b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask are not able to [JOIN](JOIN) the channel     | halfop, op, admin,  founder, svsadmin
 c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel (Colour is not permitted)`  | op, admin, founder, svsadmin
-e    | add:`/mode <#channel> +e <nick!user@host>`  remove:`/mode <#channel> -e <nick!user@host>`  list:`/mode <#channel> e` | add/remove an exception. User matching an exception can join a channel even  | halfop, op, admin, founder, svsadmin
-f    |  |  | op, founder, svsadmin
+e    | add:`/mode <#channel> +e <nick!user@host>`  remove:`/mode <#channel> -e <nick!user@host>`  list:`/mode <#channel> e` | add/remove an entry to/from exception list. User matching an exception can join a channel even if he also match an entry on ban list. | halfop, op, admin, founder, svsadmin
+f    | add:`/mode <#channel> +f [*][lines:sec]`  remove:`/mode <#channel> -f`  | Add/remove flooding limit to channel. If a user exceeds the specified number of lines in dependence on the allowed seconds, the server kicks the user from the channel. If * is given, the server will set a ban, too.   | op, founder, svsadmin
+
+* you can set up to (see 005:[MODES](ISUPPORT)) modeflags at the same time -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz` Adds user1 and 2 to channel admin list, removes user3 from channel admin list, adds `*!*@host` to channel ban list and adds `*!*@hostxy` and `*!user@hostyz` to channels invite list.
