@@ -4,7 +4,7 @@ function| m_join (channel.c)
 token   | C
 
 ### description
-* joins you to a channel. You can join more than one channel at the same command by using , -> `/join #channel1,#channel2 etc...`
+* joins you to a channel. You can join more than one channel at the same time by using , -> `/join #channel1,#channel2 etc...`
 * oper only: `<mode>`
  * `-f` bypass all limits that prevent you from joining the channel like chmodes +i,+b,+l (except something like +A ;-) )
  * `-s` join with special rights. Grants you greater than founder access (Prefix ".")
