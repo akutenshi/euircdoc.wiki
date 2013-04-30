@@ -36,7 +36,7 @@ p    | add:`/mode <#channel> +p`  remove:`/mode <#channel> -p` | Set/unset the c
 q    | 
 r    |
 s    |
-t    
+t    |
 v | 
 w |
 A |
