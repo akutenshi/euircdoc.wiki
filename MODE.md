@@ -37,8 +37,8 @@ n    | add:`/mode <#channel> +n` remove:`/mode <#channel> -n` | Set/remove "no e
 o    | add:`/mode <#channel> +o <nick>`  remove:`/mode <#channel> -o <nick>`  list:`/mode <#channel> o` | add/remove a user to/from channel operator list or show the channel operator list. The user can only kicked by other channel ops, the founder, channel admins and opers. | a
 p    | add:`/mode <#channel> +p`  remove:`/mode <#channel> -p` | Set/unset the channel private. If private modeflag is set, the channel is invisible on `/[whois](WHOIS)` and will be shown in `/[list](LIST)` without topic. You can not set mode +p and +s on the same channel. If one of both modeflags is set the other one will be unset. | o
 q    | add:`/mode <#channel> +q <nick>`  remove:`/mode <#channel> -q <nick>` | Give/take from an user channel owner status. [Chanserv](CHANSERV) sets automatically +q to the user, who registered the channel. | q
-r    | 
-s    |
+r    | | [Chanserv](CHANSERV) sets this mode automatically when user registers the channel | o
+s    | 
 t    |
 v | 
 w |
