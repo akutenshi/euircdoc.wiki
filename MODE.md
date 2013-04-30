@@ -31,6 +31,8 @@ k    | add:`/mode <#channel> +k <key>`  remove:`/mode <#channel> -k <key>` | add
 l    | add:`/mode <#channel> +l <limit>`  remove:`/mode <#channel> -l` | add/remove an user limit to/from the channel. If limit is reached, no more users can join the channel. | o
 m    | add:`/mode <#channel> +m`  remove:`/mode <#channel> -m` | Set/unset the channel moderated. If moderated only voiced users and higher, ircops joined with `/join -s` and Netadmins can send messages to the channel.  | h
 n    | add:`/mode <#channel> +n` remove:`/mode <#channel> -n` | Set/remove "no external messages" option to/from the channel. If set, only users, who joined the channel, can send messages to the channel. This mode is set automatically when the channel will be registered via [chanserv](CHANSERV) | h
+o    | add:`/mode <#channel> +o <nick>`  remove:`/mode <#channel> -o <nick`  list:`/mode <#channel> o` | add/remove a user to/from channel operator list or show the channel operator list. The user can only kicked by other channel ops, the founder, channel admins and opers | a
+
 
 * you can set up to x(x -> see 005:[MODES](ISUPPORT)) modeflags at the same time -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz` Adds user1 and 2 to channel admin list, removes user3 from channel admin list, adds `*!*@host` to channel ban list and adds `*!*@hostxy` and `*!user@hostyz` to channels invite list. 
 * NetAdmins can always send messages to channels via /[privmsg](PRIVMSG), no matter which modeflags are set that would normally prevent this. The same applies to ircops, who joined the channel with /[join -s](JOIN) (except modeflag +n ;-) )
