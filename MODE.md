@@ -21,7 +21,7 @@ permissions:
 mode | command | description                                      | permission
 -----|---------|----------------------------------------|-----------
 a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  list:`/mode <#channel> a`| add/remove a user to/from channel admin list or show the channel admin list. Nobody can kick this user from the channel except the founder and opers    | q
-b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask are not able to [JOIN](JOIN) the channel     | h
+b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask can not send messages to the channel and are not able to [JOIN](JOIN) the channel. Channel owner, admin, op, halfop and voiced users can send messages to the channel even if they match a banned hostmask. | h
 c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel (Colour is not permitted)`  | o
 e    | add:`/mode <#channel> +e <nick!user@host>`  remove:`/mode <#channel> -e <nick!user@host>`  list:`/mode <#channel> e` | add/remove an entry to/from exception list. User matching an exception can join a channel even if he also match an entry on ban list. | h
 f    | add:`/mode <#channel> +f [*][lines:sec]`  remove:`/mode <#channel> -f`  | Add/remove flooding limit to channel. If a user exceeds the specified number of lines in dependence on the allowed seconds, the server kicks the user from the channel. If * is given, the server will set a ban, too.   | o
@@ -32,6 +32,33 @@ l    | add:`/mode <#channel> +l <limit>`  remove:`/mode <#channel> -l` | add/rem
 m    | add:`/mode <#channel> +m`  remove:`/mode <#channel> -m` | Set/unset the channel moderated. If moderated only voiced users and higher, ircops joined with `/join -s` and Netadmins can send messages to the channel.  | h
 n    | add:`/mode <#channel> +n` remove:`/mode <#channel> -n` | Set/remove "no external messages" option to/from the channel. If set, only users, who joined the channel, can send messages to the channel. This mode is set automatically when the channel will be registered via [chanserv](CHANSERV) | h
 o    | add:`/mode <#channel> +o <nick>`  remove:`/mode <#channel> -o <nick`  list:`/mode <#channel> o` | add/remove a user to/from channel operator list or show the channel operator list. The user can only kicked by other channel ops, the founder, channel admins and opers | a
+p |
+q |
+r |
+s |
+t |
+u |
+v | 
+w |
+A |
+B |
+C |
+H |
+I |
+K |
+L |
+N |
+O |
+Q |
+R |
+S |
+T |
+V |
+W |
+X |
+Y |
+
+
 
 
 * you can set up to x(x -> see 005:[MODES](ISUPPORT)) modeflags at the same time -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz`  
