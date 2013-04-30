@@ -40,8 +40,8 @@ q    | add:`/mode <#channel> +q <nick>`  remove:`/mode <#channel> -q <nick>` | G
 r    | | [Chanserv](CHANSERV) sets this mode automatically when user registers the channel and can not removed by the MODE command. | o
 s    | add:`/mode <#channel> +s`  remove:`/mode <#channel> -s` | Set/unset the channel secret. If secret is set, the channel does not appear on `/[whois](WHOIS)` and additionally hided in any '/[list](LIST)` command. The server acts as if the channel does not exist. You can not set mode +p and +s on the same channel. If one of both modeflags is set the other one will be unset. Opers every time see secret channels in any list, whois, names. | o
 t    | add:`/mode <#channel> +t`  remove:`/mode <#channel> -t` | If this mode is set only channel operators can set/change the topic of the channel. Regardless of that opers can set the topic via `/[topic](TOPIC)`. But if they do not have channel operator status a report will send to &OPERMODES with the following line: `OperTopic [IRCop: <nick>] - [Channel: <#channel>] - [Topic: <text>]` | h
-v | 
-w |
+v    | add:`/mode <#channel> +v <nick>`  remove:`/mode <#channel> -v <nick>` | Give/take from an user voice. With voice the user can send messages to the channel even if banned or the channel is moderated. | h
+w    |  
 A |
 B |
 C |
