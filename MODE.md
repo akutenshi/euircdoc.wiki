@@ -33,4 +33,4 @@ m    | add:`/mode <#channel> +m`  remove:`/mode <#channel> -m` | Set/unset the c
 n    | add:``
 
 * you can set up to (see 005:[MODES](ISUPPORT)) modeflags at the same time -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz` Adds user1 and 2 to channel admin list, removes user3 from channel admin list, adds `*!*@host` to channel ban list and adds `*!*@hostxy` and `*!user@hostyz` to channels invite list. 
-* NetAdmins always can send messages to channels via /[privmsg](PRIVMSG), no matter which modeflags are set that would normally prevent this. The same applies to ircops, wich joined the channel with /[join -s](JOIN) (except modeflag +n ;-) )
+* NetAdmins always can send messages to channels via /[privmsg](PRIVMSG), no matter which modeflags are set that would normally prevent this. The same applies to ircops, who joined the channel with /[join -s](JOIN) (except modeflag +n ;-) )
