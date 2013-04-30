@@ -35,10 +35,10 @@ l    | add:`/mode <#channel> +l <limit>`  remove:`/mode <#channel> -l` | add/rem
 m    | add:`/mode <#channel> +m`  remove:`/mode <#channel> -m` | Set/unset the channel moderated. If moderated only voiced users and higher, ircops joined with `/join -s` and Netadmins can send messages to the channel.  | h
 n    | add:`/mode <#channel> +n` remove:`/mode <#channel> -n` | Set/remove "no external messages" option to/from the channel. If set, only users, who joined the channel, can send messages to the channel. This mode is set automatically when the channel will be registered via [chanserv](CHANSERV) | h
 o    | add:`/mode <#channel> +o <nick>`  remove:`/mode <#channel> -o <nick>`  list:`/mode <#channel> o` | add/remove a user to/from channel operator list or show the channel operator list. The user can only kicked by other channel ops, the founder, channel admins and opers. | a
-p    | add:`/mode <#channel> +p`  remove:`/mode <#channel> -p` | Set/unset the channel private. If private modeflag is set, the channel is invisible on `/[whois](WHOIS)` and will be shown in `/[list](LIST)` without topic. You can not set mode +p and +s on the same channel. If one of both modeflags is set the other one will be unset. | o
+p    | add:`/mode <#channel> +p`  remove:`/mode <#channel> -p` | Set/unset the channel private. If private modeflag is set, the channel is invisible on `/[whois](WHOIS)` and will be shown in `/[list](LIST)` without topic. You can not set mode +p and +s on the same channel. If one of both modeflags is set the other one will be unset. Opers every time see private channels in any list, whois, names. | o
 q    | add:`/mode <#channel> +q <nick>`  remove:`/mode <#channel> -q <nick>` | Give/take from an user channel owner status. [Chanserv](CHANSERV) sets automatically +q to the user, who registered the channel. | q
-r    | | [Chanserv](CHANSERV) sets this mode automatically when user registers the channel | o
-s    | 
+r    | | [Chanserv](CHANSERV) sets this mode automatically when user registers the channel and can not removed by the MODE command. | o
+s    | add:`/mode <#channel> +s`  remove:`/mode <#channel> -s` | Set/unset the channel secret. If secret is set, the channel does not appear on `/[whois](WHOIS)` and additionally hided in any '/[list](LIST)` command. The server acts as if the channel does not exist. Opers every time see secret channels in any list, whois, names.
 t    |
 v | 
 w |
