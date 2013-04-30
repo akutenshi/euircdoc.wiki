@@ -34,5 +34,6 @@ n    | add:`/mode <#channel> +n` remove:`/mode <#channel> -n` | Set/remove "no e
 o    | add:`/mode <#channel> +o <nick>`  remove:`/mode <#channel> -o <nick`  list:`/mode <#channel> o` | add/remove a user to/from channel operator list or show the channel operator list. The user can only kicked by other channel ops, the founder, channel admins and opers | a
 
 
-* you can set up to x(x -> see 005:[MODES](ISUPPORT)) modeflags at the same time -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz` Adds user1 and 2 to channel admin list, removes user3 from channel admin list, adds `*!*@host` to channel ban list and adds `*!*@hostxy` and `*!user@hostyz` to channels invite list. 
+* you can set up to x(x -> see 005:[MODES](ISUPPORT)) modeflags at the same time -> e.g.: `/mode <#channel> +aa-a+bII user1 user2 user3 *!*@host *!*@hostxy *!user@hostyz`  
+Adds user1 and 2 to channel admin list, removes user3 from channel admin list, adds `*!*@host` to channel ban list and adds `*!*@hostxy` and `*!user@hostyz` to channels invite list. 
 * NetAdmins can always send messages to channels via /[privmsg](PRIVMSG), no matter which modeflags are set that would normally prevent this. The same applies to ircops, who joined the channel with /[join -s](JOIN) (except modeflag +n ;-) )
