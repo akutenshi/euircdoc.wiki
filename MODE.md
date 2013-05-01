@@ -42,10 +42,10 @@ s    | add:`/mode <#channel> +s`  remove:`/mode <#channel> -s` | Set/unset the c
 t    | add:`/mode <#channel> +t`  remove:`/mode <#channel> -t` | If this mode is set only channel operators can set/change the topic of the channel. Regardless of that opers can set the topic via `/[topic](TOPIC)`. But if they do not have channel operator status a report will send to &OPERMODES with the following line: `OperTopic [IRCop: <nick>] - [Channel: <#channel>] - [Topic: <text>]` | h
 v    | add:`/mode <#channel> +v <nick>`  remove:`/mode <#channel> -v <nick>` | Give/take from an user voice. With voice the user can send messages to the channel even if banned or the channel is moderated. | h
 w    | add:`/mode <#channel> +w <word>`  remove:`/mode <#channel> -w <word>` |
-A | 
-B |
-C |
-H |
+A    | see [SAMODE](SAMODE)
+B    | add `/mode <#channel> +B <#channel2>`  remove `/mode <#channel> -B` | Add a ban forwarding channel to the channel. Users who are banned will be forwarded to this channel. | q
+C    | add `/mode <#channel> +C`  remove: `/mode <#channel> -C` | If this mode is set channel CTCP is forbidden. | o
+H    | add `/mode <#channel> +H`  remove: `/mode <#channel> -H` | If this mode is set invisible join is not allowed. You can not perform a /[join](JOIN) -s | O
 I |
 K |
 L |
