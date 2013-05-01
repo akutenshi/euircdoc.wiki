@@ -7,8 +7,10 @@ token   | C
 * joins you to a channel. You can join more than one channel at the same time by using , -> `/join #channel1,#channel2 etc...`
 * oper only: `<mode>`
  * `-f` bypass all limits that prevent you from joining the channel like chmodes +i,+b,+l (except something like +A ;-) )
- * `-s` join with special rights. Grants you greater than founder access (Prefix ".")
- * `-i` joins you invisible and hides you from nicklist. You cannot write messages to the channel while you are invisible.
+ * `-s` join with special rights. Grants you greater than founder access (Prefix ".")  
+Notice will send to &OPERMODES -> `<nick> joined <#channel> as services-admin`
+ * `-i` joins you invisible and hides you from nicklist. You cannot write messages to the channel while you are invisible. `<#channel> Cannot send to channel (revealprotection)`  
+Notice will send to &OPERMODES -> `<nick> invisible joined <#channel>`
  * `-u <nickname>` joins you to all the channels "nickname" is on. 
  * you can combine these modes except s with i 
 * special: `/join 0` parts you from all the channels you are on -> part message is: `Left all channels`
