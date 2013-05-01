@@ -48,7 +48,7 @@ C    | add:`/mode <#channel> +C`  remove:`/mode <#channel> -C` | If this mode is
 H    | add:`/mode <#channel> +H`  remove:`/mode <#channel> -H` | If this mode is set invisible join is not allowed. You can not perform a /[join](JOIN) -i | O
 I    | add:`/mode <#channel> +I <nick!user@host>`  remove:`/mode <#channel> -I <nick!user@host>` | Add/remove an entry on channels invite list. User matching these entries can join the channel with mode +i is set without prior invited via /invite | h
 K    | add:`/mode <#channel> +K`  remove:`/mode <#channel> -K` | If this mode is set nobody can knock on the channel (/[knock](KNOCK)) when it is invite only (+i). | o
-L    | add:`/mode <#channel> +L <#channel2>`  remove:`/mode <#channel> -L` | If the channel limit (set by /mode +l) is reached, users will be forwarded to the defined channel | q
+L    | add:`/mode <#channel> +L <#channel2>`  remove:`/mode <#channel> -L` | If the channel limit (set by /mode +l) is reached, users will be forwarded to the defined channel. Requires +l. | q
 N    | add:`/mode <#channel> +N`  remove:`/mode <#channel> -N` | If this mode is set no nickchanges are allowed while a user is on this channel. -> `Cannot change nickname while on <#channel> (+N)`  Regardless to that netadmin and channelowner can change nickname while on this channel. | o
 O    | see [SAMODE](SAMODE)
 Q    | add:`/mode <#channel> +Q`  remove:`/mode <#channel> -Q` | If this mode is set no kicks are allowed on the channel | o
@@ -57,8 +57,8 @@ S    | add:`/mode <#channel> +S`  remove:`/mode <#channel> -S` | If this mode is
 T    | add:`/mode <#channel> +T`  remove:`/mode <#channel> -T` | If this mode is set you can only join with a secure connection (umode +T) | q
 V    | add:`/mode <#channel> +V`  remove:`/mode <#channel> -V` | If this mode is set invites (/invite) are not allowed. Usually use this mode with +i together. | V
 W    | add:`/mode <#channel> +W`  remove:`/mode <#channel> -W` | Set the badword list for the channel. | q 
-X    | 
-Y    |
+X    | see [SAMODE](SAMODE)
+Y    | add:`/mode <#channel> +Y`  remove:`/mode <#channel> -Y` | Set/unset the channel quiet. If quiet is set you see no parts and joins on this channel and you see only yourself in nicklist. | q 
 
 
 
