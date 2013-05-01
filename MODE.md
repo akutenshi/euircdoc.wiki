@@ -70,11 +70,11 @@ Y    | add:`/mode <#channel> +Y`  remove:`/mode <#channel> -Y` | Set/unset the c
 Adds user1 and 2 to channel admin list, removes user3 from channel admin list, adds `*!*@host` to channel ban list and adds `*!*@hostxy` and `*!user@hostyz` to channels invite list. 
 * NetAdmins and services can always send messages to channels via /[privmsg](PRIVMSG), no matter which modeflags are set that would normally prevent this. The same applies to ircops, who joined the channel with /[join -s](JOIN) (except modeflag +n ;-) )
 
-### uermodes
+### usermodes
 
-mode | command | description
------|---------|-------------
-1    |
+mode | command | description  |  permission
+-----|---------|--------------|-------------
+1    | 
 a    |
 c    |
 d    |
@@ -91,7 +91,7 @@ u    |
 w    |
 x    |
 A    |
-B    |
+B    | add:`/mode <nick> +B`  remove:`/mode <nick> -B` | Marks user as a Bot. Add line to /whois `<nick> is a BOT on euIRC`. Send a notice to &LOCAL -> `Client has become a Bot on euIRCnet: <nick> (<e-mail>)` | e
 C    |
 H    |
 N    |
