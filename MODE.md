@@ -116,7 +116,7 @@ W    |
 Z    |
 
 **dependencies**  
-Some user modes have dependencies from other user modes. That means that when you unset the basic mode the server automatically unset the dependent modes too.
+Some user modes have dependencies from other user modes. That means when you unset the basic mode the server automatically remove the dependent modes too.
 
 mode | depends on
 -----|-----------
