@@ -49,7 +49,7 @@ H    | add:`/mode <#channel> +H`  remove:`/mode <#channel> -H` | If this mode is
 I    | add:`/mode <#channel> +I <nick!user@host>`  remove:`/mode <#channel> -I <nick!user@host>` | Add/remove an entry on channels invite list. User matching these entries can join the channel with mode +i is set without prior invited via /invite | h
 K    | add:`/mode <#channel> +K`  remove:`/mode <#channel> -K` | If this mode is set nobody can knock on the channel (/[knock](KNOCK)) when it is invite only (+i). | o
 L    | add:`/mode <#channel> +L <#channel2>`  remove:`/mode <#channel> -L` | If the channel limit (set by /mode +l) is reached, users will be forwarded to the defined channel | q
-N    | 
+N    | add 
 O |
 Q |
 R |
