@@ -77,7 +77,8 @@ permissions:
 * O - (local) oper
 * N - Netadmin
 * s - services
-* S - server  
+* S - server 
+* C - communitymanager 
 
 NOTE: "set" means who can set the mode. "Unset" means who can unset the mode.
 
@@ -90,8 +91,8 @@ d    | add:`/mode <nick> +d`  remove:`/mode <nick> -d` | Set deaf mode. With thi
 h    | add:`/mode <nick> +h`  remove:`/mode <nick> -h` | Marks you as a help operator. Add lines to /whois `<nick> is available for help` and `<nick> is a Help Operator on euIRCnet` | O | y
 i    | add:`/mode <nick> +i`  remove:`/mode <nick> -i` | Marks you as invisible. You will not be shown on /[NAMES](NAMES) or /[WHO](WHO) Lists. You get this mode automatically on connect. | y | y 
 j    | | Marks you as a java user. You get this mode when you connect via java applet. You can not remove this mode | S | -
-n    | 
-o    |
+n    | | With this mode set you are not able to change your nick. Normally set by the community feature | C | -
+o    | 
 p    |
 q    |
 r    |
@@ -114,5 +115,13 @@ U    |
 W    |
 Z    |
 
+**dependencies**  
+Some user modes have dependencies from other user modes. That means that when you unset the basic mode the server automatically unset the dependent modes too.
 
+mode | depends on
+-----|-----------
+a    | o
+A    | o
+N    | o
+W    | h
 
