@@ -83,7 +83,7 @@ NOTE: "set" means who can set the mode. "Unset" means who can unset the mode
 
 mode | command | description  |  set  | unset
 -----|---------|--------------|-------|-----
-1    | 
+1    | remove:`/mode <nick> -1` | Marks user as a developer on euIRCnet. Add line to /whois `<nick> is a Developer on euIRCnet` | S | e 
 a    |
 c    |
 d    |
