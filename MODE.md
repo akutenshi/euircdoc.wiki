@@ -21,8 +21,8 @@ permissions:
 * N - netadmin
 * U - u:lined service
 
-mode | command | description                                      | permission
------|---------|----------------------------------------|-----------
+mode | command | description | permission
+-----|---------|-------------|-----------
 a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  list:`/mode <#channel> a`| add/remove a user to/from channel admin list or show the channel admin list. Nobody can kick this user from the channel except the founder and opers.    | q
 b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask can not send messages to the channel and are not able to [JOIN](JOIN) the channel. Channel owner, admin, op, halfop and voiced users can send messages to the channel even if they match a banned hostmask. returns error: ` Cannot send to channel (you are banned)` | h
 c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel (Colour is not permitted)`  | o
