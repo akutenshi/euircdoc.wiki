@@ -49,10 +49,10 @@ H    | add:`/mode <#channel> +H`  remove:`/mode <#channel> -H` | If this mode is
 I    | add:`/mode <#channel> +I <nick!user@host>`  remove:`/mode <#channel> -I <nick!user@host>` | Add/remove an entry on channels invite list. User matching these entries can join the channel with mode +i is set without prior invited via /invite | h
 K    | add:`/mode <#channel> +K`  remove:`/mode <#channel> -K` | If this mode is set nobody can knock on the channel (/[knock](KNOCK)) when it is invite only (+i). | o
 L    | add:`/mode <#channel> +L <#channel2>`  remove:`/mode <#channel> -L` | If the channel limit (set by /mode +l) is reached, users will be forwarded to the defined channel | q
-N    | add 
-O |
-Q |
-R |
+N    | add:/mode <#channel> +N`  remove:`/mode <#channel> -N` | If this mode is set no nickchanges are allowed while a user is on this channel. -> `Cannot change nickname while on <#channel> (+N)`  Regardless to that netadmin and channelowner can change nickname while on this channel. | o
+O    | see [SAMODE](SAMODE)
+Q    | add:/mode <#channel> +Q`  remove:`/mode <#channel> -Q` | If this mode is set no kicks are allowed on the channel | o
+R    | 
 S |
 T |
 V |
