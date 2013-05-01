@@ -78,6 +78,7 @@ mode | command | description
 a    |
 c    |
 d    |
+h    |
 i    |
 j    |
 o    |
