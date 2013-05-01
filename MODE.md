@@ -72,8 +72,17 @@ Adds user1 and 2 to channel admin list, removes user3 from channel admin list, a
 
 ### usermodes
 
-mode | command | description  |  permission
------|---------|--------------|-------------
+permissions:  
+* e - everyone
+* O - (local) oper
+* N - Netadmin
+* s - services
+* S - server  
+
+NOTE: "set" means who can set the mode. "Unset" means who can unset the mode 
+
+mode | command | description  |  set  | unset
+-----|---------|--------------|-------|-----
 1    | 
 a    |
 c    |
@@ -81,6 +90,7 @@ d    |
 h    |
 i    |
 j    |
+n    |
 o    |
 p    |
 q    |
