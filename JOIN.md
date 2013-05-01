@@ -6,7 +6,7 @@ token   | C
 ### description
 * joins you to a channel. You can join more than one channel at the same time by using , -> `/join #channel1,#channel2 etc...`
 * oper only: `<mode>`
- * `-f` bypass all limits that prevent you from joining the channel like chmodes +i,+b,+l (except something like +A ;-) )
+ * `-f` bypass all limits that prevent you from joining the channel like chmodes +i,+b,+l (except something like +A ;-) ). Does not work on an oper-only channel (+O) while you are banned from.
  * `-s` join with special rights. Grants you greater than founder access (Prefix ".")  
 Notice will send to &OPERMODES -> `<nick> joined <#channel> as services-admin`
  * `-i` joins you invisible and hides you from nicklist. You cannot write messages to the channel while you are invisible. `<#channel> Cannot send to channel (revealprotection)`  
