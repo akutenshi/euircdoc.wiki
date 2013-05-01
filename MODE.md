@@ -84,7 +84,7 @@ NOTE: "set" means who can set the mode. "Unset" means who can unset the mode.
 
 mode | command | description  |  set  | unset
 -----|---------|--------------|-------|-----
-1    | remove:`/mode <nick> -1` | Marks user as a developer on euIRCnet. Add line to /whois `<nick> is a Developer on euIRCnet` | S | y 
+1    | remove:`/mode <nick> -1` | Marks user as a developer on euIRCnet. Add line to /whois `<nick> is a Developer on euIRCnet`. Can be set via o:line in ircd.conf. This mode sets additionally +Owhs | S | y 
 a    | remove:'/mode <nick> -a' | Marks user as a servicesadmin. Add line to /whois `<nick> Services Operator on euIRCnet` | S | y
 c    | add:`/mode <nick> +c`  remove:`/mode <nick> -c` | Set compatibility mode. Displays prefixes for admin (!) and founder (*) as @. | y | y
 d    | add:`/mode <nick> +d`  remove:`/mode <nick> -d` | Set deaf mode. With this mode set you do not receive channel messages | y | y
