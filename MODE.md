@@ -43,11 +43,11 @@ t    | add:`/mode <#channel> +t`  remove:`/mode <#channel> -t` | If this mode is
 v    | add:`/mode <#channel> +v <nick>`  remove:`/mode <#channel> -v <nick>` | Give/take from an user voice. With voice the user can send messages to the channel even if banned or the channel is moderated. | h
 w    | add:`/mode <#channel> +w <word>`  remove:`/mode <#channel> -w <word>` |
 A    | see [SAMODE](SAMODE)
-B    | add `/mode <#channel> +B <#channel2>`  remove `/mode <#channel> -B` | Add a ban forwarding channel to the channel. Users who are banned will be forwarded to this channel. | q
-C    | add `/mode <#channel> +C`  remove: `/mode <#channel> -C` | If this mode is set channel CTCP is forbidden. | o
-H    | add `/mode <#channel> +H`  remove: `/mode <#channel> -H` | If this mode is set invisible join is not allowed. You can not perform a /[join](JOIN) -s | O
-I |
-K |
+B    | add:`/mode <#channel> +B <#channel2>`  remove:`/mode <#channel> -B` | Add a ban forwarding channel to the channel. Users who are banned will be forwarded to this channel. | q
+C    | add:`/mode <#channel> +C`  remove:`/mode <#channel> -C` | If this mode is set channel CTCP is forbidden. | o
+H    | add:`/mode <#channel> +H`  remove:`/mode <#channel> -H` | If this mode is set invisible join is not allowed. You can not perform a /[join](JOIN) -s | O
+I    | add:`/mode <#channel> +I <nick!user@host>`  remove:`/mode <#channel> -I <nick!user@host>` | Add/remove an entry on channels invite list. User matching these entries can join the channel with mode +i is set without prior invited via /invite | h
+K    | add:`/mode <#channel> +K`  remove:`/mode <#channel> -K` | If this mode is set nobody can knock on the channel (/[knock](KNOCK)) when it is invite only (+i). 
 L |
 N |
 O |
