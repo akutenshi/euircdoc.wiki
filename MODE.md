@@ -41,24 +41,24 @@ r    | | [Chanserv](CHANSERV) sets this mode automatically when user registers t
 s    | add:`/mode <#channel> +s`  remove:`/mode <#channel> -s` | Set/unset the channel secret. If secret is set, the channel does not appear on `/[whois](WHOIS)` and additionally hided in any '/[list](LIST)` command. The server acts as if the channel does not exist. You can not set mode +p and +s on the same channel. If one of both modeflags is set the other one will be unset. Opers every time see secret channels in any list, whois, names. | o
 t    | add:`/mode <#channel> +t`  remove:`/mode <#channel> -t` | If this mode is set only channel operators can set/change the topic of the channel. Regardless of that opers can set the topic via `/[topic](TOPIC)`. But if they do not have channel operator status a report will send to &OPERMODES with the following line: `OperTopic [IRCop: <nick>] - [Channel: <#channel>] - [Topic: <text>]` | h
 v    | add:`/mode <#channel> +v <nick>`  remove:`/mode <#channel> -v <nick>` | Give/take from an user voice. With voice the user can send messages to the channel even if banned or the channel is moderated. | h
-w    | add:`/mode <#channel> +w <word>`  remove:`/mode <#channel> -w <word>` |
+w    | add:`/mode <#channel> +w <word>`  remove:`/mode <#channel> -w <word>`  list:`/mode <#channel> w` | Add/remove a <word> to/from the channels badword list (+W needed). You can use wildcards `?` (one char) and `*` (unlimited number of chars). E.g.: *word* will match every message, that contains "word", like "Mighty s**word**s are cool". Regardless to that Channel owner, admin and ops can send messages even with a badword matched entry. | o
 A    | see [SAMODE](SAMODE)
-B    | add:`/mode <#channel> +B <#channel2>`  remove:`/mode <#channel> -B` | Add a ban forwarding channel to the channel. Users who are banned will be forwarded to this channel. | q
+B  | add:`/mode <#channel> +B <#channel2>`  remove:`/mode <#channel> -B` | Add a ban forwarding channel to the channel. Users who are banned will be forwarded to this channel. | q
 C    | add:`/mode <#channel> +C`  remove:`/mode <#channel> -C` | If this mode is set channel CTCP is forbidden. | o
 H    | add:`/mode <#channel> +H`  remove:`/mode <#channel> -H` | If this mode is set invisible join is not allowed. You can not perform a /[join](JOIN) -i | O
 I    | add:`/mode <#channel> +I <nick!user@host>`  remove:`/mode <#channel> -I <nick!user@host>` | Add/remove an entry on channels invite list. User matching these entries can join the channel with mode +i is set without prior invited via /invite | h
 K    | add:`/mode <#channel> +K`  remove:`/mode <#channel> -K` | If this mode is set nobody can knock on the channel (/[knock](KNOCK)) when it is invite only (+i). | o
 L    | add:`/mode <#channel> +L <#channel2>`  remove:`/mode <#channel> -L` | If the channel limit (set by /mode +l) is reached, users will be forwarded to the defined channel | q
-N    | add:/mode <#channel> +N`  remove:`/mode <#channel> -N` | If this mode is set no nickchanges are allowed while a user is on this channel. -> `Cannot change nickname while on <#channel> (+N)`  Regardless to that netadmin and channelowner can change nickname while on this channel. | o
+N    | add:`/mode <#channel> +N`  remove:`/mode <#channel> -N` | If this mode is set no nickchanges are allowed while a user is on this channel. -> `Cannot change nickname while on <#channel> (+N)`  Regardless to that netadmin and channelowner can change nickname while on this channel. | o
 O    | see [SAMODE](SAMODE)
-Q    | add:/mode <#channel> +Q`  remove:`/mode <#channel> -Q` | If this mode is set no kicks are allowed on the channel | o
-R    | 
-S |
-T |
-V |
-W |
-X |
-Y |
+Q    | add:`/mode <#channel> +Q`  remove:`/mode <#channel> -Q` | If this mode is set no kicks are allowed on the channel | o
+R    | add:`/mode <#channel> +R`  remove:`/mode <#channel> -R` | If this mode is set only user with a services registered nickname can join the channel. Does not assign to netadmins. | o
+S    | add:`/mode <#channel> +S`  remove:`/mode <#channel> -S` | If this mode is set all color codes will be tripped from messages to the channel. | o
+T    | add:`/mode <#channel> +T`  remove:`/mode <#channel> -T` | If this mode is set you can only join with a secure connection (umode +T) | q
+V    | add:`/mode <#channel> +V`  remove:`/mode <#channel> -V` | If this mode is set invites (/invite) are not allowed. Usually use this mode with +i together. | V
+W    | add:`/mode <#channel> +W`  remove:`/mode <#channel> -W` | Set the badword list for the channel. | q 
+X    | 
+Y    |
 
 
 
