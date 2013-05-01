@@ -21,14 +21,14 @@ permissions:
 * N - netadmin
 * U - u:lined service
 
-mode | command | description | permission
------|---------|-------------|-----------
+mode | command | description | perm.
+-----|---------|-------------|------------
 a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  list:`/mode <#channel> a`| add/remove a user to/from channel admin list or show the channel admin list. Nobody can kick this user from the channel except the founder and opers.    | q
 b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask can not send messages to the channel and are not able to [JOIN](JOIN) the channel. Channel owner, admin, op, halfop and voiced users can send messages to the channel even if they match a banned hostmask. returns error: ` Cannot send to channel (you are banned)` | h
-c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel (Colour is not permitted)`  | o
+c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel ` `(Colour is not permitted)`  | o
 e    | add:`/mode <#channel> +e <nick!user@host>`  remove:`/mode <#channel> -e <nick!user@host>`  list:`/mode <#channel> e` | add/remove an entry to/from exception list. User matching an exception can join a channel even if he also match an entry on ban list. | h
 f    | add:`/mode <#channel> +f [*][lines:sec]`  remove:`/mode <#channel> -f`  | Add/remove flooding limit to channel. If a user exceeds the specified number of lines in dependence on the allowed seconds, the server kicks the user from the channel. If * is given, the server will set a ban, too.   | o
-h    | add:`/mode <#channel> +h <nick>  remove:`/mode <#channel> -h <nick>` | gives/takes from an user channel half op privileges | o
+h    | add:`/mode <#channel> +h <nick>`  remove:`/mode <#channel> -h <nick>` | gives/takes from an user channel half op privileges | o
 i    | add:`/mode <#channel> +i`  remove:`/mode <#channel> -i` | set/unset the channel invite only. Only user matching an +I mask or were invited with `/invite <nick>` (temp) can join the channel | h
 k    | add:`/mode <#channel> +k <key>`  remove:`/mode <#channel> -k <key>` | add/remove the channel key. If set user can only join with `/join <#channel> <key>`. Ircops can join with `/join -f <#channel>` | o
 l    | add:`/mode <#channel> +l <limit>`  remove:`/mode <#channel> -l` | add/remove an user limit to/from the channel. If limit is reached, no more users can join the channel. | o
@@ -39,7 +39,7 @@ p    | add:`/mode <#channel> +p`  remove:`/mode <#channel> -p` | Set/unset the c
 q    | add:`/mode <#channel> +q <nick>`  remove:`/mode <#channel> -q <nick>` | Give/take from an user channel owner status. [Chanserv](CHANSERV) sets automatically +q to the user, who registered the channel. | q
 r    | | [Chanserv](CHANSERV) sets this mode automatically when user registers the channel and can not removed by the MODE command. | U
 s    | add:`/mode <#channel> +s`  remove:`/mode <#channel> -s` | Set/unset the channel secret. If secret is set, the channel does not appear on `/[whois](WHOIS)` and additionally hided in any '/[list](LIST)` command. The server acts as if the channel does not exist. You can not set mode +p and +s on the same channel. If one of both modeflags is set the other one will be unset. Opers every time see secret channels in any list, whois, names. | o
-t    | add:`/mode <#channel> +t`  remove:`/mode <#channel> -t` | If this mode is set only channel operators can set/change the topic of the channel. Regardless of that opers can set the topic via `/[topic](TOPIC)`. But if they do not have channel operator status a report will send to &OPERMODES with the following line: `OperTopic [IRCop: <nick>] - [Channel: <#channel>] - [Topic: <text>]` | h
+t    | add:`/mode <#channel> +t`  remove:`/mode <#channel> -t` | If this mode is set only channel operators can set/change the topic of the channel. Regardless of that opers can set the topic via `/[topic](TOPIC)`. But if they do not have channel operator status a report will send to &OPERMODES with the following line: `OperTopic [IRCop: <nick>] - ` `[Channel: <#channel>] - [Topic: <text>]` | h
 u    |  |   |
 v    | add:`/mode <#channel> +v <nick>`  remove:`/mode <#channel> -v <nick>` | Give/take from an user voice. With voice the user can send messages to the channel even if banned or the channel is moderated. | h
 w    | add:`/mode <#channel> +w <word>`  remove:`/mode <#channel> -w <word>`  list:`/mode <#channel> w` | Add/remove a <word> to/from the channels badword list (+W needed). You can use wildcards `?` (one char) and `*` (unlimited number of chars). E.g.: *word* will match every message, that contains "word", like "Mighty s**word**s are cool". Regardless to that Channel owner, admin and ops can send messages even with a badword matched entry. | o
