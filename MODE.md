@@ -92,7 +92,7 @@ h    | add:`/mode <nick> +h`  remove:`/mode <nick> -h` | Marks you as a help ope
 i    | add:`/mode <nick> +i`  remove:`/mode <nick> -i` | Marks you as invisible. You will not be shown on /[NAMES](NAMES) or /[WHO](WHO) Lists. You get this mode automatically on connect. | y | y 
 j    | | Marks you as a java user. You get this mode when you connect via java applet. You can not remove this mode | S | -
 n    | | With this mode set you are not able to change your nick. Normally set by the community feature | C | -
-o    | remove:`/mode <nick> -o` | Marks you as an global irc operator. Adds line to  /whois:`<nick> is an IRC Operator on euIRCnet`. Combined with +h it replaces the line `<nick> is a Help Operator on euIRCnet`. | S | y
+o    | remove:`/mode <nick> -o` | Marks you as an global irc operator. Adds line to  /whois: `<nick> is an IRC Operator on euIRCnet`. Combined with +h it replaces the line `<nick> is a Help Operator on euIRCnet`. | S | y
 p    |
 q    |
 r    |
