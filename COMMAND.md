@@ -3,11 +3,11 @@ Permissions: e = everyone, c = channeloperator, i = ircoperator
 
 command  |   description  |  perm  
 ---------|----------------|--------
-[PRIVMSG](PRIVMSG) |             |  e
-[NICK](NICK) |               |  e
-[NOTICE](NOTICE)   |                |  e
-[JOIN](JOIN)    |                |  e
-[MODE](MODE)     |                |  
+[PRIVMSG](PRIVMSG) | send messages  |  e
+[NICK](NICK) | sets nickname |  e
+[NOTICE](NOTICE)   | send messages |  e
+[JOIN](JOIN)    | join a channel |  e
+[MODE](MODE)     | set modes | see description  
 QUIT     |                |  e
 PART     |                |  e
 TOPIC    |                |  c
