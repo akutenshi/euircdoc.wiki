@@ -11,13 +11,13 @@ token   | ;
 
 o:line  AccessFlag| set [usermodes](mode#usermodes) | access to | &NOTICE
 ------------------|---------------------------------|-----------|--------
-o                 | +ohws
-O                 | +ohws
-a(aO)                | +Ohws (+owhsa)
-A(AO)                | +Ohws (+oAhws)
-C(CO)                 | +Ohws (+owhsAC)
-N(NO)                | +Owhs (+owhsN)
-H                 | +Owhs
-W                 | +OwhsW
-D                 | 
+starts with o     | +Ohws
+starts with O     | +ohws
+aO                | +owhsa
+AO                | +oAhws
+CO                | +owhsAC
+NO                | +owhsN
+H                 | additional flag to set an operhost like `@ircop.euirc.net` |  |
+W                 | +W
+D                 | +1
   
