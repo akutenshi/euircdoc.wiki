@@ -124,5 +124,7 @@ a    | o
 A    | o
 N    | o
 W    | h (if not +o)
+H    |
 O    | 
+1    |
 
