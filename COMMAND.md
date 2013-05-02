@@ -7,7 +7,7 @@ command  |   description  |  perm
 [NICK](NICK) |               |  e
 [NOTICE](NOTICE)   |                |  e
 [JOIN](JOIN)    |                |  e
-MODE     |                |  
+[MODE](MODE)     |                |  
 QUIT     |                |  e
 PART     |                |  e
 TOPIC    |                |  c
@@ -35,7 +35,7 @@ TRACE    |                |
 PASS     |                |
 LUSERS   |                |
 TIME     |                |
-OPER     |                |
+[OPER](OPER)     |                |
 CONNECT  |                |
 VERSION  |                |
 STATS    |                |
