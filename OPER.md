@@ -9,8 +9,8 @@ token   | ;
  * Failed notice: `Failed OPER attempt by <nick> (<ident>@<host>)`
 * Based on the parameters in the o:line you will get several modes. See table below
 
-o:line AccessFlag | set [usermodes](mode#usermodes) | &NOTICE
-------------------|---------------------------------|--------
+o:line  AccessFlag | set [usermodes](mode#usermodes) | access to | &NOTICE
+------------------|---------------------------------|-----------|--------
 o                 |
 O                 |
 A                 |
