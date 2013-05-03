@@ -60,7 +60,7 @@ T    | add:`/mode <#channel> +T`  remove:`/mode <#channel> -T` | If this mode is
 U    |   |   |
 V    | add:`/mode <#channel> +V`  remove:`/mode <#channel> -V` | If this mode is set invites (/invite) are not allowed. Usually use this mode with +i together. | V
 W    | add:`/mode <#channel> +W`  remove:`/mode <#channel> -W` | Set the badword list for the channel. | q 
-X    | see [SAMODE](SAMODE)
+X    | see [SAMODE](SAMODE) | If set the channel will not expire. | N  
 Y    | add:`/mode <#channel> +Y`  remove:`/mode <#channel> -Y` | Set/unset the channel quiet. If quiet is set you see no parts and joins on this channel and you see only yourself in nicklist. | q 
 
 
