@@ -85,7 +85,7 @@ NOTE: "set" means who can set the mode. "Unset" means who can unset the mode.
 
 mode | command | description  |  set  | unset
 -----|---------|--------------|-------|-----
-1    | remove:`/mode <nick> -1` | Marks user as a developer on euIRCnet. Add line to /whois `<nick> is a Developer on euIRCnet`. Can be set via o:line in ircd.conf. This mode sets additionally +Owhs | S | y 
+1    | remove:`/mode <nick> -1` | Marks user as a developer on euIRCnet. Add line to /whois `<nick> is a Developer on euIRCnet`. See /[OPER](OPER) for further information. This mode sets additionally +Owhs | S | y 
 a    | remove:'/mode <nick> -a' | Marks user as a servicesadmin. Add line to /whois `<nick> Services Operator on euIRCnet` | S | y
 c    | add:`/mode <nick> +c`  remove:`/mode <nick> -c` | Set compatibility mode. Displays prefixes for admin (!) and founder (*) as @. | y | y
 d    | add:`/mode <nick> +d`  remove:`/mode <nick> -d` | Set deaf mode. With this mode set you do not receive channel messages | y | y
@@ -93,7 +93,7 @@ h    | add:`/mode <nick> +h`  remove:`/mode <nick> -h` | Marks you as a help ope
 i    | add:`/mode <nick> +i`  remove:`/mode <nick> -i` | Marks you as invisible. You will not be shown on /[NAMES](NAMES) or /[WHO](WHO) Lists. You get this mode automatically on connect. | y | y 
 j    | | Marks you as a java user. You get this mode when you connect via java applet. You can not remove this mode | S | -
 n    | | With this mode set you are not able to change your nick. Normally set by the community feature | C | -
-o    | remove:`/mode <nick> -o` | Marks you as an global irc operator. Adds line to  /whois: `<nick> is an IRC Operator on euIRCnet`. Combined with +h it replaces the line `<nick> is a Help Operator on euIRCnet`. see /[OPER](OPER) | S | y
+o    | remove:`/mode <nick> -o` | Marks you as an global irc operator. Adds line to  /whois: `<nick> is an IRC Operator on euIRCnet`. See /[OPER](OPER) for further information. | S | y
 p    | add:`/mode <nick> +p`  remove:`/mode <nick> -p` | With this mode set you do not receive messages send by /[privmsg](PRIVMSG), /[query](QUERY) and /[notice](NOTICE) - formally known as private messages. Returns error when you have this mode flag set, try to send those messages and you are not an oper: `You don't want private messages, why trying to send some?`. Returns error when you send those message to someone with this mode flag set and it is not an oper: `<nick> don't want private messages.` | y | y
 q    | add:`/mode <nick> +q`  remove:`/mode <nick> -q` | This mode sets you kick-protected. No one can kick you from a channel via /[KICK](KICK). | O | O
 (r)    | | Marks your nick as registered. Add line to /(whois)[WHOIS] `<nick> is a registered nick` | s | s 
@@ -101,12 +101,12 @@ s    | add:`/mode <nick> +s`  remove:`/mode <nick> -s` | With this mode flag set
 (t)    | | This mode flag will be set to show that an user has a vhost set. You can unset this mode via remove mode flag x.  | S | y
 w    | add:`/mode <nick> +w`  remove:`/mode <nick> -w` | With this mode flag set you will receive wall op notices. | y | y
 x    | add:`/mode <nick> +x`  remove:`/mode <nick> -x` | This mode flag masks your real host. That means no normal user see your host/ip address. You get this mode flag automatically on connect. | y | y
-A    | | 
-B    | add:`/mode <nick> +B`  remove:`/mode <nick> -B` | Marks user as a Bot. Add line to /whois `<nick> is a BOT on euIRC`. Send a notice to &LOCAL -> `Client has become a Bot on euIRCnet: <nick> (<e-mail>)` | e | e
-C    |
-H    |
-N    |
-O    |
+A    | add:`/mode <nick> +A`  remove:`/mode <nick> -A` | Marks you as a Server Administrator. Adds line to  /whois: `<nick> is a Server Administrator on euIRCnet`. See /[OPER](OPER) for further information. In contrast to mode flag o you can set this mode again after unset it while you leave +o set. | S | y
+B    | add:`/mode <nick> +B`  remove:`/mode <nick> -B` | Marks user as a Bot. Add line to /whois `<nick> is a BOT on euIRC`. Send a notice to &LOCAL -> `Client has become a Bot on euIRCnet: <nick> (<e-mail>)` | y | y
+C    | add:`/mode <nick> +C`  remove:`/mode <nick> -C` | Marks you as a CO Administrator. Adds line to  /whois: `<nick> is a CO Administrator on euIRCnet`. See /[OPER](OPER) for further information. In contrast to mode flag o you can set this mode again after unset it while you leave +o set.| S | y
+H    | add:`/mode <nick> +H`  remove:`/mode <nick> -H` | Hide your oper modes from /[whois](WHOIS). | O | O
+N    | add:`/mode <nick> +N`  remove:`/mode <nick> -N` | Marks you as a Network Administrator. Adds line to /[whois](WHOIS): `<nick> is a Network Administrator on euIRCnet`. See /[OPER](OPER) for further information. In contrast to mode flag o you can set this mode again after unset it while you leave +o set. | S | y
+O    | remove:`/mode <nick> -O` | Marks you as a Local Operator. Adds line to /[whois](WHOIS): `<nick> is a Local Operator on euIRCnet`. See /[OPER](OPER) for further information. | S | y
 P    |
 R    |
 S    |
@@ -116,7 +116,7 @@ W    |
 Z    |
 
 * oper modes, which add a line to /[whois](WHOIS) output, will replace their corresponding line in ascending order. E.g.: umode +oA -> whois: `<nick> is a Server Administrator on euIRCnet`  
-Order is: O -> o -> A -> C -> a -> N  
+Order is: h <- O <- o <- A <- C <- a <- N  
 
 **dependencies**  
 Some user modes have dependencies from other user modes. That means when you unset the basic mode the server automatically remove the dependent modes too.
