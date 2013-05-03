@@ -101,7 +101,7 @@ s    | add:`/mode <nick> +s`  remove:`/mode <nick> -s` | With this mode flag set
 (t)    | | This mode flag will be set to show that an user has a vhost set. You can unset this mode via remove mode flag x.  | S | y
 w    | add:`/mode <nick> +w`  remove:`/mode <nick> -w` | With this mode flag set you will receive wall op notices. | y | y
 x    | add:`/mode <nick> +x`  remove:`/mode <nick> -x` | This mode flag masks your real host. That means no normal user see your host/ip address. You get this mode flag automatically on connect. | y | y
-A    | 
+A    | | 
 B    | add:`/mode <nick> +B`  remove:`/mode <nick> -B` | Marks user as a Bot. Add line to /whois `<nick> is a BOT on euIRC`. Send a notice to &LOCAL -> `Client has become a Bot on euIRCnet: <nick> (<e-mail>)` | e | e
 C    |
 H    |
@@ -115,6 +115,9 @@ U    |
 W    |
 Z    |
 
+* oper modes, which add a line to /[whois](WHOIS) output, will replace their corresponding line in ascending order. E.g.: umode +oA -> whois: `<nick> is a Server Administrator on euIRCnet`  
+Order is: O -> o -> A -> C -> a -> N  
+
 **dependencies**  
 Some user modes have dependencies from other user modes. That means when you unset the basic mode the server automatically remove the dependent modes too.
 
@@ -124,7 +127,6 @@ a    | o
 A    | o
 N    | o
 W    | h (if not +o)
-H    |
-O    | 
-1    |
+H    | o
+1    | O
 t    | x
