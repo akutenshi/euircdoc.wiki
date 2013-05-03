@@ -93,7 +93,7 @@ i    | add:`/mode <nick> +i`  remove:`/mode <nick> -i` | Marks you as invisible.
 j    | | Marks you as a java user. You get this mode when you connect via java applet. You can not remove this mode | S | -
 n    | | With this mode set you are not able to change your nick. Normally set by the community feature | C | -
 o    | remove:`/mode <nick> -o` | Marks you as an global irc operator. Adds line to  /whois: `<nick> is an IRC Operator on euIRCnet`. Combined with +h it replaces the line `<nick> is a Help Operator on euIRCnet`. see /[OPER](OPER) | S | y
-p    |
+p    | add:`/mode <nick> +p`  remove:`/mode <nick> -p` | With this mode set you do not receive messages send by /[privmsg](PRIVMSG), /[query](QUERY) and /[notice](NOTICE) - formally known as private messages. Returns error when you have this modeflag set, try to send those messages and you are not an oper: `You don't want private messages, why trying to send some?`. Returns error when you send those message to someone with this modeflag set and it is not an oper: `<nick> don't want private messages.` 
 q    |
 r    |
 s    |
