@@ -44,7 +44,7 @@ u    |  |   |
 v    | add:`/mode <#channel> +v <nick>`  remove:`/mode <#channel> -v <nick>` | Give/take from an user voice. With voice the user can send messages to the channel even if banned or the channel is moderated. | h
 w    | add:`/mode <#channel> +w <word>`  remove:`/mode <#channel> -w <word>`  list:`/mode <#channel> w` | Add/remove a <word> to/from the channels badword list (+W needed). You can use wildcards `?` (one char) and `*` (unlimited number of chars). E.g.: *word* will match every message, that contains "word", like "Mighty s**word**s are cool". Regardless to that Channel owner, admin and ops can send messages even with a badword matched entry. | o
 x    |  |   |
-A    | see [SAMODE](SAMODE)
+A    | see [SAMODE](SAMODE) | Set the channel admin-only. Only users with usermode A,N,C or a set can join. | N
 B  | add:`/mode <#channel> +B <#channel2>`  remove:`/mode <#channel> -B` | Add a ban forwarding channel to the channel. Users who are banned will be forwarded to this channel. | q
 C    | add:`/mode <#channel> +C`  remove:`/mode <#channel> -C` | If this mode is set channel CTCP is forbidden. | o
 H    | add:`/mode <#channel> +H`  remove:`/mode <#channel> -H` | If this mode is set invisible join is not allowed. You can not perform a /[join](JOIN) -i | O
@@ -52,7 +52,7 @@ I    | add:`/mode <#channel> +I <nick!user@host>`  remove:`/mode <#channel> -I <
 K    | add:`/mode <#channel> +K`  remove:`/mode <#channel> -K` | If this mode is set nobody can knock on the channel (/[knock](KNOCK)) when it is invite only (+i). | o
 L    | add:`/mode <#channel> +L <#channel2>`  remove:`/mode <#channel> -L` | If the channel limit (set by /mode +l) is reached, users will be forwarded to the defined channel. Requires +l. | q
 N    | add:`/mode <#channel> +N`  remove:`/mode <#channel> -N` | If this mode is set no nickchanges are allowed while a user is on this channel. -> `Cannot change nickname while on <#channel> (+N)`  Regardless to that netadmin and channelowner can change nickname while on this channel. | o
-O    | see [SAMODE](SAMODE)
+O    | see [SAMODE](SAMODE) | Set the channel oper-only. Only users with modeflag o or O set can join. | N
 Q    | add:`/mode <#channel> +Q`  remove:`/mode <#channel> -Q` | If this mode is set no kicks are allowed on the channel | o
 R    | add:`/mode <#channel> +R`  remove:`/mode <#channel> -R` | If this mode is set only user with a services registered nickname can join the channel. Does not assign to netadmins. | o
 S    | add:`/mode <#channel> +S`  remove:`/mode <#channel> -S` | If this mode is set all color codes will be tripped from messages to the channel. | o
@@ -71,9 +71,10 @@ Adds user1 and 2 to channel admin list, removes user3 from channel admin list, a
 * NetAdmins and services can always send messages to channels via /[privmsg](PRIVMSG), no matter which modeflags are set that would normally prevent this. The same applies to ircops, who joined the channel with /[join -s](JOIN) (except modeflag +n ;-) )
 
 ### usermodes
+* Via /mode you only may set mode flags for your own nick independently of what target nick you give.  
 
 permissions:  
-* y - you
+* y - user
 * O - (local) oper
 * N - Netadmin
 * s - services
@@ -93,15 +94,14 @@ i    | add:`/mode <nick> +i`  remove:`/mode <nick> -i` | Marks you as invisible.
 j    | | Marks you as a java user. You get this mode when you connect via java applet. You can not remove this mode | S | -
 n    | | With this mode set you are not able to change your nick. Normally set by the community feature | C | -
 o    | remove:`/mode <nick> -o` | Marks you as an global irc operator. Adds line to  /whois: `<nick> is an IRC Operator on euIRCnet`. Combined with +h it replaces the line `<nick> is a Help Operator on euIRCnet`. see /[OPER](OPER) | S | y
-p    | add:`/mode <nick> +p`  remove:`/mode <nick> -p` | With this mode set you do not receive messages send by /[privmsg](PRIVMSG), /[query](QUERY) and /[notice](NOTICE) - formally known as private messages. Returns error when you have this modeflag set, try to send those messages and you are not an oper: `You don't want private messages, why trying to send some?`. Returns error when you send those message to someone with this modeflag set and it is not an oper: `<nick> don't want private messages.` 
-q    |
-r    |
-s    |
-t    |
-u    |
-w    |
-x    |
-A    |
+p    | add:`/mode <nick> +p`  remove:`/mode <nick> -p` | With this mode set you do not receive messages send by /[privmsg](PRIVMSG), /[query](QUERY) and /[notice](NOTICE) - formally known as private messages. Returns error when you have this mode flag set, try to send those messages and you are not an oper: `You don't want private messages, why trying to send some?`. Returns error when you send those message to someone with this mode flag set and it is not an oper: `<nick> don't want private messages.` | y | y
+q    | add:`/mode <nick> +q`  remove:`/mode <nick> -q` | This mode sets you kick-protected. No one can kick you from a channel via /[KICK](KICK). | O | O
+(r)    | | Marks your nick as registered. Add line to /(whois)[WHOIS] `<nick> is a registered nick` | s | s 
+s    | add:`/mode <nick> +s`  remove:`/mode <nick> -s` | With this mode flag set you will receive server notices. | y | y
+(t)    | | This mode flag will be set to show that an user has a vhost set. You can unset this mode via remove mode flag x.  | S | y
+w    | add:`/mode <nick> +w`  remove:`/mode <nick> -w` | With this mode flag set you will receive wall op notices. | y | y
+x    | add:`/mode <nick> +x`  remove:`/mode <nick> -x` | This mode flag masks your real host. That means no normal user see your host/ip address. You get this mode flag automatically on connect. | y | y
+A    | 
 B    | add:`/mode <nick> +B`  remove:`/mode <nick> -B` | Marks user as a Bot. Add line to /whois `<nick> is a BOT on euIRC`. Send a notice to &LOCAL -> `Client has become a Bot on euIRCnet: <nick> (<e-mail>)` | e | e
 C    |
 H    |
@@ -127,4 +127,4 @@ W    | h (if not +o)
 H    |
 O    | 
 1    |
-
+t    | x
