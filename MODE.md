@@ -108,8 +108,8 @@ H    | add:`/mode <nick> +H`  remove:`/mode <nick> -H` | Hide your oper modes fr
 N    | add:`/mode <nick> +N`  remove:`/mode <nick> -N` | Marks you as a Network Administrator. Adds line to /[whois](WHOIS): `<nick> is a Network Administrator on euIRCnet`. See /[OPER](OPER) for further information. In contrast to mode flag o you can set this mode again after unset it while you leave +o set. | S | y
 O    | remove:`/mode <nick> -O` | Marks you as a Local Operator. Adds line to /[whois](WHOIS): `<nick> is a Local Operator on euIRCnet`. See /[OPER](OPER) for further information. | S | y
 P    | add:`/mode <nick> +P`  remove:`/mode <nick> -P` | With this mode set you do not receive messages from outside your community send by /[privmsg](PRIVMSG), /[query](QUERY) and /[notice](NOTICE) - formally known as private messages. Returns error when you have this mode flag set, try to send those messages to someone outside the community and you are not an oper: `You don't want private messages from outside the` ` community (+P). So <nick> can't answer you. ` `No message delivered.` Returns error when you send those messages to someone, who is member of a community with this mode flag set and it is not an oper: `<nick> don't want private messages from outside the community.` | y | y
-R    | 
-S    |
+R    | | If this mode is set, your connection is marked as restricted. That means that you can not change your nick via /[nick](NICK) and you do not gain channel operator status when join a prior non existent channel. This mode flag can not be removed. | S | - 
+S    | | 
 T    |
 U    |
 W    |
