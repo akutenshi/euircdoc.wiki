@@ -70,6 +70,8 @@ Y    | add:`/mode <#channel> +Y`  remove:`/mode <#channel> -Y` | Set/unset the c
 Adds user1 and 2 to channel admin list, removes user3 from channel admin list, adds `*!*@host` to channel ban list and adds `*!*@hostxy` and `*!user@hostyz` to channels invite list. 
 * NetAdmins and services can always send messages to channels via /[privmsg](PRIVMSG), no matter which modeflags are set that would normally prevent this. The same applies to ircops, who joined the channel with /[join -s](JOIN) (except modeflag +n ;-) )
 
+--------------------------------------------------------------------------------------------------------
+
 ### usermodes
 * Via /mode you only may set mode flags for your own nick independently of what target nick you give.  
 
@@ -118,7 +120,7 @@ Z    |
 * oper modes, which add a line to /[whois](WHOIS) output, will replace their corresponding line in ascending order. E.g.: umode +oA -> whois: `<nick> is a Server Administrator on euIRCnet`  
 Order is: h <- O <- o <- A <- C <- a <- N  
 
-**dependencies**  
+#### dependencies
 Some user modes have dependencies from other user modes. That means when you unset the basic mode the server automatically remove the dependent modes too.
 
 mode | depends on
