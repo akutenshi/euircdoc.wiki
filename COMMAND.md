@@ -1,5 +1,5 @@
 ### Overview known euircd commands
-Permissions: e = everyone, c = channeloperator, i = ircoperator 
+Permissions: e = everyone, ch = channelhalfoperator, co = channeloperator, ca = channeladmin, cf = channelfounder, ircopl = local ircoperator, ircop = ircoperator, sa = serveradmin, svsa = servicesadmin, N = netadmin, D = developer, Se = service, S = server 
 
 command  |   description  |  perm  
 ---------|----------------|--------
