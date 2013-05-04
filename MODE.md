@@ -25,7 +25,7 @@ mode | command | description | perm.
 -----|---------|-------------|------------
 a    | add:`/mode <#channel> +a <nick>`  remove:`/mode <#channel> -a <nick`  list:`/mode <#channel> a`| add/remove a user to/from channel admin list or show the channel admin list. Nobody can kick this user from the channel except the founder and opers.    | q
 b    | add:`/mode <#channel> +b <nick!user@host>`  remove:`/mode <#channel> -b <nick!user@host>`  list:`/mode <#channel> b` | add/remove a hostmask to/from channels ban list. Users matching this mask can not send messages to the channel and are not able to [JOIN](JOIN) the channel. Channel owner, admin, op, halfop and voiced users can send messages to the channel even if they match a banned hostmask. returns error: ` Cannot send to channel (you are banned)` | h
-c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel ` `(Colour is not permitted)`  | o
+c    | add:`/mode <#channel> +c`  remove:`/mode <#channel> -c`| blocks/allowes messages with color codes.  returns error: ` Cannot send to channel ` `(Colour is not permitted)` Cannot set with +S together.  | o
 e    | add:`/mode <#channel> +e <nick!user@host>`  remove:`/mode <#channel> -e <nick!user@host>`  list:`/mode <#channel> e` | add/remove an entry to/from exception list. User matching an exception can join a channel even if he also match an entry on ban list. | h
 f    | add:`/mode <#channel> +f [*][lines:sec]`  remove:`/mode <#channel> -f`  | Add/remove flooding limit to channel. If a user exceeds the specified number of lines in dependence on the allowed seconds, the server kicks the user from the channel. If * is given, the server will set a ban, too.   | o
 h    | add:`/mode <#channel> +h <nick>`  remove:`/mode <#channel> -h <nick>` | gives/takes from an user channel half op privileges | o
@@ -55,7 +55,7 @@ N    | add:`/mode <#channel> +N`  remove:`/mode <#channel> -N` | If this mode is
 O    | see [SAMODE](SAMODE) | Set the channel oper-only. Only users with modeflag o or O set can join. | N
 Q    | add:`/mode <#channel> +Q`  remove:`/mode <#channel> -Q` | If this mode is set no kicks are allowed on the channel | o
 R    | add:`/mode <#channel> +R`  remove:`/mode <#channel> -R` | If this mode is set only user with a services registered nickname can join the channel. Does not assign to netadmins. | o
-S    | add:`/mode <#channel> +S`  remove:`/mode <#channel> -S` | If this mode is set all color codes will be tripped from messages to the channel. | o
+S    | add:`/mode <#channel> +S`  remove:`/mode <#channel> -S` | If this mode is set all color codes will be tripped from messages to the channel. Cannot be set with +c together. | o
 T    | add:`/mode <#channel> +T`  remove:`/mode <#channel> -T` | If this mode is set you can only join with a secure connection (umode +T) | q
 U    |   |   |
 V    | add:`/mode <#channel> +V`  remove:`/mode <#channel> -V` | If this mode is set invites (/invite) are not allowed. Usually use this mode with +i together. | V
