@@ -112,10 +112,10 @@ O    | remove:`/mode <nick> -O` | Marks you as a Local Operator. Adds line to /[
 P    | add:`/mode <nick> +P`  remove:`/mode <nick> -P` | With this mode set you do not receive messages from outside your community send by /[privmsg](PRIVMSG), /[query](QUERY) and /[notice](NOTICE) - formally known as private messages. Returns error when you have this mode flag set, try to send those messages to someone outside the community and you are not an oper: `You don't want private messages from outside the` ` community (+P). So <nick> can't answer you. ` `No message delivered.` Returns error when you send those messages to someone, who is member of a community with this mode flag set and it is not an oper: `<nick> don't want private messages from outside the community.` | y | y
 R    | | If this mode is set, your connection is marked as restricted. That means that you can not change your nick via /[nick](NICK) and you do not gain channel operator status when join a prior non existent channel. This mode flag can not be removed. | S | - 
 S    | | 
-T    |
-U    |
-W    |
-Z    |
+T    | | Marks you as using a secure connection via ssl. Adds line to /[whois](WHOIS): `<nick> is using a secure connection (ssl)` or if you added a valid client certificate: `<nick> is using a secure connection (cert)`. This mode flag can not be removed. | S | -
+U    | | Marks you as being a community member. This mode flag can not be removed. | S | - 
+W    | add:`/mode <nick> +W`  remove:`/mode <nick> -W` | With this mode flag set you get a notice when someone does a /[whois](WHOIS) or /[who](WHO) on you. You can add/remove this mode flag while any of these mode flags are set: o, O, h | O | O 
+Z    | | This mode flag marks network services (e.g. spamscanner). Add line to /[whois](WHOIS): `<nick> is a Network Service on euIRCnet` | S | S
 
 * oper modes, which add a line to /[whois](WHOIS) output, will replace their corresponding line in ascending order. E.g.: umode +oA -> whois: `<nick> is a Server Administrator on euIRCnet`  
 Order is: h <- O <- o <- A <- C <- a <- N  
