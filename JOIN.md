@@ -5,6 +5,7 @@ token   | C
 
 ### description
 * joins you to a channel. You can join more than one channel at the same time by using , -> `/join #channel1,#channel2 etc...`
+* send a join message to all clients on the channel -> `<nick>!<user>@<host> JOIN :<#channel>` (hide this message when channel [mode](MODE#channelmodes) +Y is set.)
 * oper only: `<mode>`
  * `-f` bypass all limits that prevent you from joining the channel like chmodes +i,+b,+l (except something like +A ;-) ). Does not work on an oper-only channel (+O) while you are banned from.
  * `-s` join with special rights. Grants you greater than founder access (Prefix ".")  
