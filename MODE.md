@@ -115,7 +115,7 @@ S    | | This mode flag marks network services (e.g. spamscanner). The service i
 T    | | Marks you as using a secure connection via ssl. Adds line to /[whois](WHOIS): `<nick> is using a secure connection (ssl)` or if you added a valid client certificate: `<nick> is using a secure connection (cert)`. This mode flag can not be removed. | S | -
 U    | | Marks you as being a community member. This mode flag can not be removed. | S | - 
 W    | add:`/mode <nick> +W`  remove:`/mode <nick> -W` | With this mode flag set you get a notice when someone does a /[whois](WHOIS) or /[who](WHO) on you. You can add/remove this mode flag while any of these mode flags are set: o, O, h | O | O 
-Z    | | This mode flag marks network services (e.g. spamscanner). Can join as many channels as it wants. Add line to /[whois](WHOIS): `<nick> is a Network Service on euIRCnet` | S | S
+Z    | | This mode flag marks network services (e.g. spamscanner). Can /[join](JOIN) as many channels as it wants. Add line to /[whois](WHOIS): `<nick> is a Network Service on euIRCnet` | S | S
 
 * oper modes, which add a line to /[whois](WHOIS) output, will replace their corresponding line in ascending order. E.g.: umode +oA -> whois: `<nick> is a Server Administrator on euIRCnet`  
 Order is: h <- O <- o <- A <- C <- a <- N <- S/Z
