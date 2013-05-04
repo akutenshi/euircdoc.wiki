@@ -16,5 +16,6 @@ Notice will send to &OPERMODES -> `<nick> invisible joined <#channel>`
  * you can combine these modes except s with i 
 * special: `/join 0` parts you from all the channels you are on -> part message is: `Left all channels` (hide this message when channel [mode](MODE#channelmodes) +Y is set.)
 * By joining a previously non-existent channel and your connection is not restricted (+R) you gain channel operator status 
+* You cannot create a channel on a single server (maybe caused during a netsplit) when you are not an oper. Returns error: `<#channel> :Nick/channel is temporarily unavailable`
 * You can join as many channels as you want till the limit defined in [ISUPPORT](ISUPPORT) MAXCHANNELS (does not apply to opers and users with [mode](MODE#usermodes) flag Z set)
 * 
