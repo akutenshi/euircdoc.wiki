@@ -1,4 +1,4 @@
-command | `/part <#channel> <comment>`
+command | `/part <#channel>(,<#channel2>,<#channel3>,...) <comment>`
 --------|-----------------------------
 function| m_part (channel.c)
 token   | D
