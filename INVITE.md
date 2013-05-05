@@ -9,3 +9,6 @@ token   | *
 * Only at least channel halfoperator can invite users on a +i channel
 * You can only invite users, who are not already on the channel.
 * You can invite banned users to make them able to join
+* Client sends the following line to server: `INVITE <nick> <#channel>`, which the server replies with:
+ * success: `341 <sendernick> <receivernick> <#channel>`
+
