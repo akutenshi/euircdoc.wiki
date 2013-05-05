@@ -1,4 +1,4 @@
-command | `/kick <#channel>(<#channel2>,...) <nick>(<nick2>,...) <reason>`
+command | `/kick <#channel>(,<#channel2>,...) <nick>(,<nick2>,...) <reason>`
 --------|--------------------------
 function| m_kick (channel.c)
 token   | H
