@@ -8,6 +8,7 @@ token   | *
 * Send a notice to all user on the channel when channel is invite only ( ch[mode](MODE#channelmodes) +i), the invited user is banned or a limit is reached (ch[mode](MODE#channelmodes) +l) and the user, who invites, is at least channel operator or an ulined service: `@<#channel>- <nick> invited <targetnick> into the channel.`
 * Only at least channel halfoperator can invite users on a +i channel
 * You can only invite users, who are not already on the channel.
+* You cannot use this command while your connection is restricted (u[mode](MODE#usermodes) +R)
 * You can invite banned users to make them able to join
 * Client sends the following line to server: `INVITE <nick> <#channel>`, which the server replies with:
  * success: `341 <sendernick> <receivernick> <#channel>`
