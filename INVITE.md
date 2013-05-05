@@ -11,4 +11,5 @@ token   | *
 * You can invite banned users to make them able to join
 * Client sends the following line to server: `INVITE <nick> <#channel>`, which the server replies with:
  * success: `341 <sendernick> <receivernick> <#channel>`
+ * fail: `443 <sendernick> <receivernick> <#channel> :is already on channel`
 
