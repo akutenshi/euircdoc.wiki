@@ -12,7 +12,10 @@ token   | H
 * You cannot kick someone while your connection is restricted (u[mode](MODE#usermodes) +R)
 * You cannot kick someone on a +Y (ch[mode](MODE#channelmodes) channel unless you are a netadmin or ulined service. -> `*** You cannot kick people on <#channel>`
 * If an oper kicks an user from a channel while he has not at least channel halfoperator privileges on the channel, a message will send to &OPERMODES: `OperKick [<nick> @ <#channel> -> <targetnick> (<reason>)]`
+* Sends you a notice `:*** Invisible: %s tried to kick you from channel %s (%s)` if you are invisible (/[join](JOIN) -i) on the channel and someone tries to kick you.
+* Sends you a notice `:*** Cannot kick <nick> from channel <#channel> (usermode +q)`, if you try to kick a protected user ([umode](MODE#usermodes) +q).
 
 ### numeric replies
-* returns 403, if the channel name is invalid: `<#channel> :No such channel´ 
+* returns 403, if the channel name is invalid: `<#channel> :No such channel` 
 * returns 482, if you do not have the right channel operator privileges: `<nick> :You're not channel operator`
+* returns 441, if you try to kick a user, who is not on the channel: `:They aren't on that channel`
