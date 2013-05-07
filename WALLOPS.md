@@ -9,4 +9,4 @@ token   | =
 
 ### numeric replies
 * returns 461, if no message is given: `:Not enough parameters` 
-* returns 481, if you are not an irc operator: `Permission Denied- You do not have the correct IRC operator privileges`
+* returns 481, if you are not an irc operator: `:Permission Denied- You do not have the correct IRC operator privileges`
