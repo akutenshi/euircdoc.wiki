@@ -13,9 +13,9 @@ command  |   description  |  perm
 [TOPIC](TOPIC)    |                |  c
 [INVITE](INVITE)   |                |  e
 [KICK](KICK)     |                |  c
-[WALLOPS](WALLOPS)  |                |  
-[PING](PING)     |                |
-[PONG](PONG)     |                |
+[WALLOPS](WALLOPS)  |    *            |  ircopl
+[PING](PING)     |                | e
+[PONG](PONG)     |                | e
 [ERROR](ERROR)    |                |
 [KIll](KILL)     |                |
 [PROTOCTL](PROTOCTL) |                |
