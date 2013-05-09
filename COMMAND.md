@@ -7,29 +7,29 @@ command  |   description  |  perm
 [NOTICE](NOTICE)   | send messages |  users
 [JOIN](JOIN)    | join a channel |  users
 [MODE](MODE)     | set modes | see description  
-[QUIT](QUIT)     |                |  users
-[PART](PART)     |                |  users
-[TOPIC](TOPIC)    |                |  channel halfop
-[INVITE](INVITE)   |                |  users
-[KICK](KICK)     |                |  channel halfop
-[WALLOPS](WALLOPS)  |    *            |  opers
-[PING](PING)     |                | users
-[PONG](PONG)     |                | users
+[QUIT](QUIT)     | disconnects you from irc |  users
+[PART](PART)     | leave a channel  |  users
+[TOPIC](TOPIC)    |  Set the topic of channel |  channel halfop
+[INVITE](INVITE)   | invite user to channel |  see description
+[KICK](KICK)     | kick user from channel |  channel halfop
+[WALLOPS](WALLOPS)  | sends notice to +w users |  opers
+[PING](PING)     | ping user / server | users
+[PONG](PONG)     | response to ping | users
 [ERROR](ERROR)    |                |
-[KIll](KILL)     |                | ircops
+[KIll](KILL)     | Quits user from irc | ircops
 [PROTOCTL](PROTOCTL) |                |
-[USER](USER)     |                | users
-[AWAY](AWAY)     |                | users
-[ISON](ISON)     |                | users
+[USER](USER)     |  | users
+[AWAY](AWAY)     | Marks user as being away | users
+[ISON](ISON)     | is online? | users
 [WATCH](WATCH)    |                | users
 [SERVER](SERVER)   |                | users
 [SQUIT](SQUIT)    |                |
-[WHOIS](WHOIS)    |                | users
+[WHOIS](WHOIS)    | shows some information about an user | users
 [WHO](WHO)      |                | users
 [WHOWAS](WHOWAS)   |                | users
-[LIST](LIST)     |                | users
+[LIST](LIST)     | list channels | users
 [NAMES](NAMES)    |                | users
-[USERHOST](USERHOST) |                | users
+[USERHOST](USERHOST) | returns the userhost | users
 [TRACE](TRACE)    |                |
 [PASS](PASS)     |                |
 [LUSERS](LUSERS)   |                |
