@@ -13,5 +13,9 @@ token   | '
 * If client tries to connect as a server, that is already linked, it returns an error `ERROR :Server <servername> already exists from <from>`, send a notice to &SERVER: `Link <servername> cancelled, server <host> already exists from <from>` and quits the client with message: `Server Exists`
 * Returns an error, if the server tries to use the same name as a person: `ERROR :Nickname <name> already exists!`, sends a notice to &SERVER `Link <path> cancelled: Server/nick collision on <host>`, send a notice to opers: `Link <inpath> cancelled: Server/nick collision on <host>` and quits the client with message: `Nick as Server`
 * **Servers also inform other servers about linked servers to them via this command.** Returns an error when no `<serverinfo>` is given: `ERROR :No server info specified for <name>`
+* Servers configured as a leaf return an error to clients, which want to connect as server: `ERROR :Leaf-only link, sorry.` and send a notice to &SERVER: `Leaf-only link <server>-><target> - Closing` then quit the client with `Leaf Only`
+* A non-hub configured server sends a notice to &SERVER `Non-Hub link <name> introduced <host>(*).` when an other server tries to connect and there is already a connection. Quits the client with: `Too many servers`
+* If a Q:lined server tries to connect, it will quit with `Q-Lined Server`
+* 
 
 
