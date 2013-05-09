@@ -1,36 +1,35 @@
 ### Overview known euircd commands
-Permissions: e = everyone, ch = channelhalfoperator, co = channeloperator, ca = channeladmin, cf = channelfounder, ircopl = local ircoperator, ircop = ircoperator, sa = serveradmin, svsa = servicesadmin, N = netadmin, D = developer, Se = service, S = server 
 
 command  |   description  |  perm  
 ---------|----------------|--------
-[PRIVMSG](PRIVMSG) | send messages  |  e
-[NICK](NICK) | sets nickname |  e
-[NOTICE](NOTICE)   | send messages |  e
-[JOIN](JOIN)    | join a channel |  e
+[PRIVMSG](PRIVMSG) | send messages  |  users
+[NICK](NICK) | sets nickname |  users
+[NOTICE](NOTICE)   | send messages |  users
+[JOIN](JOIN)    | join a channel |  users
 [MODE](MODE)     | set modes | see description  
-[QUIT](QUIT)     |                |  e
-[PART](PART)     |                |  e
-[TOPIC](TOPIC)    |                |  c
-[INVITE](INVITE)   |                |  e
-[KICK](KICK)     |                |  c
-[WALLOPS](WALLOPS)  |    *            |  ircopl
-[PING](PING)     |                | e
-[PONG](PONG)     |                | e
+[QUIT](QUIT)     |                |  users
+[PART](PART)     |                |  users
+[TOPIC](TOPIC)    |                |  channel halfop
+[INVITE](INVITE)   |                |  users
+[KICK](KICK)     |                |  channel halfop
+[WALLOPS](WALLOPS)  |    *            |  opers
+[PING](PING)     |                | users
+[PONG](PONG)     |                | users
 [ERROR](ERROR)    |                |
-[KIll](KILL)     |                |
+[KIll](KILL)     |                | ircops
 [PROTOCTL](PROTOCTL) |                |
-[USER](USER)     |                |
-[AWAY](AWAY)     |                |
-[ISON](ISON)     |                |
-[WATCH](WATCH)    |                |
-[SERVER](SERVER)   |                |
+[USER](USER)     |                | users
+[AWAY](AWAY)     |                | users
+[ISON](ISON)     |                | users
+[WATCH](WATCH)    |                | users
+[SERVER](SERVER)   |                | users
 [SQUIT](SQUIT)    |                |
-[WHOIS](WHOIS)    |                |
-[WHO](WHO)      |                |
-[WHOWAS](WHOWAS)   |                |
-[LIST](LIST)     |                |
-[NAMES](NAMES)    |                |
-[USERHOST](USERHOST) |                |
+[WHOIS](WHOIS)    |                | users
+[WHO](WHO)      |                | users
+[WHOWAS](WHOWAS)   |                | users
+[LIST](LIST)     |                | users
+[NAMES](NAMES)    |                | users
+[USERHOST](USERHOST) |                | users
 [TRACE](TRACE)    |                |
 [PASS](PASS)     |                |
 [LUSERS](LUSERS)   |                |
