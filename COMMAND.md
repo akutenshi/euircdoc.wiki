@@ -16,7 +16,7 @@ command  |   description  |  perm
 [PING](PING)     | ping user / server | users
 [PONG](PONG)     | response to ping | users
 [ERROR](ERROR)    |                |
-[KIll](KILL)     | Quits user from irc | ircops
+[KILL](KILL)     | Quits user from irc | ircops
 [PROTOCTL](PROTOCTL) |                |
 [USER](USER)     |  | users
 [AWAY](AWAY)     | Marks user as being away | users
