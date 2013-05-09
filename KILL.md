@@ -1,7 +1,7 @@
 command | `/kill <nick>[,<nick2>,<nick3>,...] <reason>`
 --------|-------------------------
 function| m_kill
-token   |
+token   | .
 
 ### description
 * Disconnects one ore more user(s) from irc by sending a [quit](QUIT) to the server for the user(s), where he/they are on.
