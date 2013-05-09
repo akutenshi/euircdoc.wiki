@@ -17,12 +17,12 @@ command  |   description  |  perm
 [PONG](PONG)     | response to ping | users
 [ERROR](ERROR)    |                |
 [KILL](KILL)     | Quits user from irc | ircops
-[PROTOCTL](PROTOCTL) |                |
-[USER](USER)     |  | users
+[PROTOCTL](PROTOCTL) | tells the ircd what the client supports | users
+[USER](USER)     | tells the ircd who you are | users
 [AWAY](AWAY)     | Marks user as being away | users
 [ISON](ISON)     | is online? | users
-[WATCH](WATCH)    |                | users
-[SERVER](SERVER)   |                | servers
+[WATCH](WATCH)    | notify list | users
+[SERVER](SERVER)   | used by servers to connect | servers
 [SQUIT](SQUIT)    |                |
 [WHOIS](WHOIS)    | shows some information about an user | users
 [WHO](WHO)      |                | users
