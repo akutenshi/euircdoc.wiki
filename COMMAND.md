@@ -22,7 +22,7 @@ command  |   description  |  perm
 [AWAY](AWAY)     | Marks user as being away | users
 [ISON](ISON)     | is online? | users
 [WATCH](WATCH)    |                | users
-[SERVER](SERVER)   |                | users
+[SERVER](SERVER)   |                | servers
 [SQUIT](SQUIT)    |                |
 [WHOIS](WHOIS)    | shows some information about an user | users
 [WHO](WHO)      |                | users
