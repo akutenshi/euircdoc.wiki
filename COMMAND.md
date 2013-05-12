@@ -8,14 +8,14 @@ command  |   description  |  perm
 [JOIN](JOIN)  *  | join a channel |  users
 [MODE](MODE) *    | set modes | see description  
 [QUIT](QUIT)  *   | disconnects you from irc |  users
-[PART](PART)     | leave a channel  |  users
-[TOPIC](TOPIC)    |  Set the topic of channel |  channel halfop
-[INVITE](INVITE)   | invite user to channel |  see description
+[PART](PART)   *  | leave a channel  |  users
+[TOPIC](TOPIC)  *  |  Set the topic of channel |  channel halfop
+[INVITE](INVITE) *  | invite user to channel |  see description
 [KICK](KICK)     | kick user from channel |  channel halfop
 [WALLOPS](WALLOPS)  | sends notice to +w users |  opers
 [PING](PING)     | ping user / server | users
 [PONG](PONG)     | response to ping | users
-[ERROR](ERROR)    |                |
+[ERROR](ERROR)   * |                |
 [KILL](KILL)     | Quits user from irc | ircops
 [PROTOCTL](PROTOCTL) | tells the ircd what the client supports | users
 [USER](USER)     | tells the ircd who you are | users
