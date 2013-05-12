@@ -91,7 +91,7 @@ mode | command | description  |  set  | unset
 a    | remove:'/mode <nick> -a' | Marks user as a servicesadmin. Add line to /whois `<nick> Services Operator on euIRCnet` | S | y
 c    | add:`/mode <nick> +c`  remove:`/mode <nick> -c` | Set compatibility mode. Displays prefixes for admin (!) and founder (*) as @. | y | y
 d    | add:`/mode <nick> +d`  remove:`/mode <nick> -d` | Set deaf mode. With this mode set you do not receive channel messages | y | y
-h    | add:`/mode <nick> +h`  remove:`/mode <nick> -h` | Marks you as a help operator. Add lines to /whois `<nick> is available for help` (only shown when not [away](AWAY)) and `<nick> is a Help Operator on euIRCnet` | O | y
+h    | add:`/mode <nick> +h`  remove:`/mode <nick> -h` | Marks you as a help operator. Add lines to /whois `<nick> is available for help` (only shown if not [away](AWAY)) and `<nick> is a Help Operator on euIRCnet` | O | y
 i    | add:`/mode <nick> +i`  remove:`/mode <nick> -i` | Marks you as invisible. You will not be shown on /[NAMES](NAMES) or /[WHO](WHO) Lists. You get this mode automatically on connect. | y | y 
 j    | | Marks you as a java user. You get this mode when you connect via java applet. You can not remove this mode | S | -
 n    | | With this mode set you are not able to change your nick. Normally set by the community feature | C | -
