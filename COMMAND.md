@@ -4,10 +4,10 @@ command  |   description  |  perm
 ---------|----------------|--------
 [PRIVMSG](PRIVMSG) | send messages  |  users
 [NICK](NICK) | sets nickname |  users
-[NOTICE](NOTICE)   | send messages |  users
-[JOIN](JOIN)    | join a channel |  users
-[MODE](MODE)     | set modes | see description  
-[QUIT](QUIT)     | disconnects you from irc |  users
+[NOTICE](NOTICE) *  | send messages |  users
+[JOIN](JOIN)  *  | join a channel |  users
+[MODE](MODE) *    | set modes | see description  
+[QUIT](QUIT)  *   | disconnects you from irc |  users
 [PART](PART)     | leave a channel  |  users
 [TOPIC](TOPIC)    |  Set the topic of channel |  channel halfop
 [INVITE](INVITE)   | invite user to channel |  see description
@@ -23,7 +23,7 @@ command  |   description  |  perm
 [ISON](ISON)     | is online? | users
 [WATCH](WATCH)    | notify list | users
 [SERVER](SERVER)   | used by servers to connect | servers
-[SQUIT](SQUIT)    |                |
+[SQUIT](SQUIT) *   |                |
 [WHOIS](WHOIS)    | shows some information about an user | users
 [WHO](WHO)      |                | users
 [WHOWAS](WHOWAS)   |                | users
