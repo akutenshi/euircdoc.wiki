@@ -6,6 +6,12 @@ token   | #
 ### description
 * Shows some information about an user or server
 * With u[mode](MODE#usermodes) + W set, you get a notice if someone does a /whois on you: `*** <nick> (<ident>@<host>) did a /whois on you.`
+* If you specify the `<server>` parameter, the server the user is on will be asked for the information (formally known as "remote whois")
+* wildcards `?` and `*` are available
+* Rules' established for sending a WHOIS reply:
+ * only allow a remote client to get replies for local clients if wildcards are being used
+ * if wildcards are being used do not send a reply if the querier is not any common channels and the client in question is invisible and wildcards are in use (allow exact matches only)
+ * only send replies about common or public channels the target user(s) are on
 * The /whois output is a collection of some numeric replies. See table below
 
 ### numeric replies
@@ -25,6 +31,11 @@ numeric |line                             | cause                               
 317 | `<nick> <nick> <idle sec> <signon sec> :seconds idle, signon time` | common | users
 318 | `<nick> <nick> :End of /WHOIS list.` | common | users
 
-* 313 is shown twice if +1 is set
+* 313: is shown twice if +1 is set
+* 313 and 310: are only shown if u[mode](MODE#usermodes) +H is NOT set
+* 319: Channels with ch[mode](MODE#channelmodes) +s or +p set are shown to you if you are on this channel or you are an oper. If the user joined a channel via /join -i, the channel is shown with `-` präfix (visible for netadmin only) 
+
+#### other numeric replies
+* Returns 431 if you do not specify a nickname: `No nickname given`
 
  
