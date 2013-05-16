@@ -19,4 +19,12 @@ numeric |line                             | cause                               
 307 | `<nick> <nick> :is a registered nick` | services registered nick | users
 319 | `<nick> <nick> :<channel list>` | common | users (hidden channels visible for opers)
 312 | `<nick> <server> :<server_info>` | common | users
-313 | `<nick> <nick> :<privileges>` | u[mode](MODE#usermodes)s: +O, +o, +A, +C, +N, +S, +Z, +a | users 
+313 | `<nick> <nick> :<privileges>` | u[mode](MODE#usermodes)s: +O, +o, +A, +C, +N, +S, +Z, +a, +1 | users 
+310 | `<nick> <nick> : is available for help` | u[mode](MODE#usermodes) +h | users
+320 | `<nick> <nick> : <custom text>` | swhois set | users
+317 | `<nick> <nick> <idle sec> <signon sec> :seconds idle, signon time` | common | users
+318 | `<nick> <nick> :End of /WHOIS list.` | common | users
+
+* 313 is shown twice if +1 is set
+
+ 
