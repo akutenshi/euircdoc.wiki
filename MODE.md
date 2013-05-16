@@ -118,7 +118,7 @@ W    | add:`/mode <nick> +W`  remove:`/mode <nick> -W` | With this mode flag set
 Z    | | This mode flag marks network services (e.g. spamscanner). Can /[join](JOIN) as many channels as it wants. Add line to /[whois](WHOIS): `<nick> is a Network Service on euIRCnet` | S | S
 
 * oper modes, which add a line to /[whois](WHOIS) output, will replace their corresponding line in ascending order. E.g.: umode +oA -> whois: `<nick> is a Server Administrator on euIRCnet`  
-Order is: h <- O <- o <- A <- C <- a <- N <- S/Z
+Order is: h <- O <- o <- A <- C <- a <- N <- S&Z
 
 #### dependencies
 Some user modes have dependencies from other user modes. That means when you unset the basic mode the server automatically remove the dependent modes too.
