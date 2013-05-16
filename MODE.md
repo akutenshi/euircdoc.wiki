@@ -78,7 +78,6 @@ Adds user1 and 2 to channel admin list, removes user3 from channel admin list, a
 permissions:  
 * y - user
 * O - (local) oper
-* N - Netadmin
 * s - services
 * S - server 
 * C - communitymanager 
