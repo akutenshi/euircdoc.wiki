@@ -97,7 +97,7 @@ j    | | Marks you as a java user. You get this mode when you connect via java a
 n    | | With this mode set you are not able to change your nick. Normally set by the community feature | C | -
 o    | remove:`/mode <nick> -o` | Marks you as an global irc operator. Adds line to  /whois: `<nick> is an IRC Operator on euIRCnet`. See /[OPER](OPER) for further information. | S | y
 p    | add:`/mode <nick> +p`  remove:`/mode <nick> -p` | With this mode set you do not receive messages send by /[privmsg](PRIVMSG), /[query](QUERY) and /[notice](NOTICE) - formally known as private messages. Returns error when you have this mode flag set, try to send those messages and you are not an oper: `You don't want private messages, why trying to send some?`. Returns error when you send those message to someone with this mode flag set and it is not an oper: `<nick> don't want private messages.` | y | y
-q    | add:`/mode <nick> +q`  remove:`/mode <nick> -q` | This mode sets you kick-protected. No one can kick you from a channel via /[KICK](KICK). | O | O
+q    | add:`/mode <nick> +q`  remove:`/mode <nick> -q` | This mode sets you kick-protected. Nobody (except netadmin) can kick you from a channel via /[KICK](KICK). | O | O
 (r)    | | Marks your nick as registered. Add line to /(whois)[WHOIS] `<nick> is a registered nick` | s | s 
 s    | add:`/mode <nick> +s`  remove:`/mode <nick> -s` | With this mode flag set you will receive server notices. | y | y
 (t)    | | This mode flag will be set to show that an user has a vhost set. You can unset this mode via remove mode flag x.  | S | y
