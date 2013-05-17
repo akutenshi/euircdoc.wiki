@@ -30,7 +30,7 @@ numeric |line                             | cause                               
 320 | `<nick> <nick> : <custom text>` | swhois set | users
 317 | `<nick> <nick> <idle sec> <signon sec> :seconds idle, signon time` | common | users
 318 | `<nick> <nick> :End of /WHOIS list.` | common | users
-336 | `<nick> <nick> :is a <type> User (from: <source>)` | connection via java, websocket, webirc (source) | users opers (get source additionally)
+336 | `<nick> <nick> :is a <type> User (from: <source>)` | connection via java, websocket, webirc (source) | users / opers (get source additionally)
 
 * 313: is shown twice if +1 is set
 * 313 and 310: are only shown if u[mode](MODE#usermodes) +H is NOT set
