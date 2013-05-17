@@ -20,7 +20,7 @@ numeric |line                             | cause                               
 --------|---------------------------------|---------------------------------------|-------------
 311 | `<nick> <user> <host> * :<real_name>` | common  | users
 379 | `<nick> <nick> is using modes +<modes>` | common | opers
-378 | `<nick> <nick> :is connecting from *@<host> [<ip>]` | common | opers
+378 | `<nick> <nick> :is connecting from *@<host> [<ip>]` | common | opers / yourself
 671 | `<nick> <nick> :is using a secure connection (cert/ssl)` | u[mode](MODE#usermodes) +T | users
 307 | `<nick> <nick> :is a registered nick` | services registered nick | users
 319 | `<nick> <nick> :<channel list>` | common | users (hidden channels visible for opers)
@@ -30,10 +30,12 @@ numeric |line                             | cause                               
 320 | `<nick> <nick> : <custom text>` | swhois set | users
 317 | `<nick> <nick> <idle sec> <signon sec> :seconds idle, signon time` | common | users
 318 | `<nick> <nick> :End of /WHOIS list.` | common | users
+336 | `<nick> <nick> :is a <type> User (from: <source>)` | connection via java, websocket, webirc (source) | users opers (get source additionally)
 
 * 313: is shown twice if +1 is set
 * 313 and 310: are only shown if u[mode](MODE#usermodes) +H is NOT set
 * 319: Channels with ch[mode](MODE#channelmodes) +s or +p set are shown to you if you are on this channel or you are an oper. If the user joined a channel via /join -i, the channel is shown with `-` präfix (visible for netadmin only) 
+* 671: The usage of a certificate (cert) will only be shown on a **remote whois**
 
 #### other numeric replies
 * Returns 431 if you do not specify a nickname: `No nickname given`
