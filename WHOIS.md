@@ -32,6 +32,7 @@ numeric |line                             | cause                               
 317 | `<nick> <nick> <idle sec> <signon sec> :seconds idle, signon time` | common | users
 318 | `<nick> <nick> :End of /WHOIS list.` | common | users
 336 | `<nick> <nick> :is a <type> User (from: <source>)` | connection via java, websocket, webirc (source) | users / opers (get source additionally)
+335 | `<nick> <nick> :is a **Bot** on euIRCnet` | u[mode](MODE#usermodes) +B | users
  | `<nick> <nick> :is a community user from: <community name>` | User is part of a community | users
 
 
@@ -42,5 +43,7 @@ numeric |line                             | cause                               
 
 #### other numeric replies
 * Returns 431 if you do not specify a nickname: `No nickname given`
+* Returns 401 if nickname was not found: `No such nick/channel`
+* Returns 318 at the end of whois listing: `End of /WHOIS list.`
 
  
