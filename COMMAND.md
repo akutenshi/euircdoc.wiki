@@ -2,8 +2,8 @@
 
 command  |   description  |  perm  
 ---------|----------------|--------
-[PRIVMSG](PRIVMSG) | send messages  |  users
-[NICK](NICK) | sets nickname |  users
+[PRIVMSG](PRIVMSG) * | send messages  |  users
+[NICK](NICK) * | sets nickname |  users
 [NOTICE](NOTICE) *  | send messages |  users
 [JOIN](JOIN)  *  | join a channel |  users
 [MODE](MODE) *    | set modes | see description  
@@ -25,10 +25,10 @@ command  |   description  |  perm
 [SERVER](SERVER)   | used by servers to connect | servers
 [SQUIT](SQUIT) *   |                |
 [WHOIS](WHOIS)    | shows some information about an user | users
-[WHO](WHO)      |                | users
-[WHOWAS](WHOWAS)   |                | users
+[WHO](WHO)      | lists users | users
+[WHOWAS](WHOWAS)   | Show information about last userhost etc.| users
 [LIST](LIST)     | list channels | users
-[NAMES](NAMES)    |                | users
+[NAMES](NAMES)    | list users on a channel| users
 [USERHOST](USERHOST) | returns the userhost | users
 [TRACE](TRACE)    |                |
 [PASS](PASS)     |                |
