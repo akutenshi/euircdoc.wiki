@@ -2,109 +2,132 @@
 
 command  |   description  |  perm  
 ---------|----------------|--------
-[PRIVMSG](PRIVMSG) * | send messages  |  users
-[NICK](NICK) * | sets nickname |  users
-[NOTICE](NOTICE) *  | send messages |  users
-[JOIN](JOIN)  *  | join a channel |  users
-[MODE](MODE) *    | set modes | see description  
-[QUIT](QUIT)  *   | disconnects you from irc |  users
-[PART](PART)   *  | leave a channel  |  users
-[TOPIC](TOPIC)  *  |  Set the topic of channel |  channel halfop
+[ADMIN](ADMIN)    |                | users
+[ADDLINE](ADDLINE)  |                |
+[AWAY](AWAY)     | Marks user as being away | users
+[BOTMOTD](BOTMOTD) |                |
+[CAP](CAP)      |                | users
+[CHANSERV](CHANSERV) |                | users
+[CHGHOST](CHGHOST)  |                |
+[CHGIDENT](CHGIDENT) |                |
+[CLOSE](CLOSE)    |                |
+[COMMUNITY](COMMUNITY) |                | 
+[CONNECT](CONNECT)  |                |
+[CS](CS)       |                | users
+[DIE](DIE)      |                |
+[DNS](DNS)      |                |
+[ERROR](ERROR)   * |                |
+[GLINE](GLINE)    |                |
+[GLOBOPS](GLOBOPS)  |                |
+[GZLINE](GZLINE)   |                |
+[HASH](HASH)     |                |
+[HELPSERV](HELPSERV) |                | users
+[HTM](HTM)      |                |
+[IDENTIFY](IDENTIFY) |                | users
+[INFO](INFO)     |                | users
 [INVITE](INVITE) *  | invite user to channel |  see description
+[ISON](ISON)     | is online? | users
+[JOIN](JOIN)  *  | join a channel |  users
 [KICK](KICK)     | kick user from channel |  channel halfop
-[WALLOPS](WALLOPS)  | sends notice to +w users |  opers
+[KILL](KILL)     | Quits user from irc | ircops
+[KLINE](KLINE)    |                |
+[KNOCK](KNOCK)    |                | users
+[LAG](LAG)      |                |
+[LICENSE](LICENSE)  |                |
+[LINKS](LINKS)    |                |
+[LIST](LIST)     | list channels | users
+[LOCOPS](LOCOPS)   |                |
+[LUSERS](LUSERS)   |                | users
+[MAN](MAN)      |                | users
+[MAP](MAP)      |                | users
+[MEMOSERV](MEMOSERV) |                | users
+[MKPASSWD](MKPASSWD) |                |
+[MODE](MODE) *    | set modes | see description  
+[MOTD](MOTD)     |                | users
+[MS](MS)       |                | users
+[NAMES](NAMES)    | list users on a channel| users
+[NETINFO](NETINFO)  |                |
+[NICK](NICK) * | sets nickname |  users
+[NJOIN](NJOIN)    |                |
+[NOTICE](NOTICE) *  | send messages |  users
+[OPER](OPER)     |                | users
+[OPERMOTD](OPERMOTD) |                |
+[PART](PART)   *  | leave a channel  |  users
+[PASS](PASS)     |                |
 [PING](PING)     | ping user / server | users
 [PONG](PONG)     | response to ping | users
-[ERROR](ERROR)   * |                |
-[KILL](KILL)     | Quits user from irc | ircops
+[PRIVMSG](PRIVMSG) * | send messages  |  users
 [PROTOCTL](PROTOCTL) | tells the ircd what the client supports | users
-[USER](USER)     | tells the ircd who you are | users
-[AWAY](AWAY)     | Marks user as being away | users
-[ISON](ISON)     | is online? | users
-[WATCH](WATCH)    | notify list | users
-[SERVER](SERVER)   | used by servers to connect | servers
-[SQUIT](SQUIT) *   |                |
-[WHOIS](WHOIS)    | shows some information about an user | users
-[WHO](WHO)      | lists users | users
-[WHOWAS](WHOWAS)   | Show information about last userhost etc.| users
-[LIST](LIST)     | list channels | users
-[NAMES](NAMES)    | list users on a channel| users
-[USERHOST](USERHOST) | returns the userhost | users
-[TRACE](TRACE)    |                |
-[PASS](PASS)     |                |
-[LUSERS](LUSERS)   |                | users
-[TIME](TIME)     |                | users
-[OPER](OPER)     |                | users
-[CONNECT](CONNECT)  |                |
-[VERSION](VERSION)  |                | users
-[STATS](STATS)    |                | 
-[LINKS](LINKS)    |                |
-[ADMIN](ADMIN)    |                | users
-[USERS](USERS)    |                | users
-[SVSMODE](SVSMODE)  |                |
-[SAMODE](SAMODE)   |                |
-[SVSKILL](SVSKILL)  |                |
-[SVSNICK](SVSNICK)  |                |
-[CHANSERV](CHANSERV) |                | users
-[CS](CS)       |                | users
-[MEMOSERV](MEMOSERV) |                | users
-[MS](MS)       |                | users
-[HELPSERV](HELPSERV) |                | users
-[SERVICES](SERVICES) |                | 
-[IDENTIFY](IDENTIFY) |                | users
-[SUMMON](SUMMON)   |                |
-[MAN](MAN)      |                | users
-[INFO](INFO)     |                | users
-[MOTD](MOTD)     |                | users
-[CLOSE](CLOSE)    |                |
-[SILENCE](SILENCE)  |                | users
-[SQLINE](SQLINE)   |                |
-[UNSQLINE](UNSQLINE) |                |
-[KLINE](KLINE)    |                |
-[ZLINE](ZLINE)    |                |
-[GLOBOPS](GLOBOPS)  |                |
-[LOCOPS](LOCOPS)   |                |
-[HASH](HASH)     |                |
-[DNS](DNS)      |                |
+[QUIT](QUIT)  *   | disconnects you from irc |  users
 [REHASH](REHASH)   |                |
 [RESTART](RESTART)  |                |
-[DIE](DIE)      |                |
 [RULES](RULES)    |                |
-[MAP](MAP)      |                | users
-[GLINE](GLINE)    |                |
-[SVS2MODE](SVS2MODE) |                |
-[MKPASSWD](MKPASSWD) |                |
-[ADDLINE](ADDLINE)  |                |
+[SAJOIN](SAJOIN)   |                |
+[SAMODE](SAMODE)   |                |
+[SDESC](SDESC)    |                |
 [SETHOST](SETHOST)  |                |
 [SETIDENT](SETIDENT) |                |
 [SETNAME](SETNAME)  |                |
-[LAG](LAG)      |                |
-[SDESC](SDESC)    |                |
-[STATSERV](STATSERV) |                | users
-[KNOCK](KNOCK)    |                | users
-[LICENSE](LICENSE)  |                |
-[CHGHOST](CHGHOST)  |                |
-[NETINFO](NETINFO)  |                |
-[OPERMOTD](OPERMOTD) |                |
-[TSCTL](TSCTL)    |                |
-[SVSJOIN](SVSJOIN)  |                |
-[SAJOIN](SAJOIN)   |                |
-[SVSPART](SVSPART)  |                |
-[CHGIDENT](CHGIDENT) |                |
-[SWHOIS](SWHOIS)   |                |
-[SVSFLINE](SVSFLINE) |                |
-[TKL](TKL)      |                |
-[BOTMOTD](BOTMOTD) |                |
-[HTM](HTM)      |                |
-[SGF](SGF)      |                |
-[SVSUNBAN](SVSUNBAN) |                |
-[NJOIN](NJOIN)    |                |
-[SMODE](SMODE)    |                |
-[COMMUNITY](COMMUNITY) |                | 
+[SERVER](SERVER)   | used by servers to connect | servers
+[SERVICES](SERVICES) |                | 
 [SESSION](SESSION)  |                |
 [SETCOLOR](SETCOLOR) |                | users
-[TLSINFO](TLSINFO)  |                |
-[WEBIRC](WEBIRC)   |                |
-[GZLINE](GZLINE)   |                |
+[SGF](SGF)      |                |
+[SILENCE](SILENCE)  |                | users
+[SMODE](SMODE)    |                |
+[SQLINE](SQLINE)   |                |
+[SQUIT](SQUIT) *   |                | opers
+[STATS](STATS)    |                | 
+[STATSERV](STATSERV) |                | users
+[SUMMON](SUMMON)   |                |
+[SVS2MODE](SVS2MODE) |                |
+[SVSJOIN](SVSJOIN)  |                |
+[SVSFLINE](SVSFLINE) |                |
+[SVSKILL](SVSKILL)  |                |
+[SVSMODE](SVSMODE)  |                |
+[SVSNICK](SVSNICK)  |                |
+[SVSPART](SVSPART)  |                |
+[SVSUNBAN](SVSUNBAN) |                |
+[SWHOIS](SWHOIS)   |                |
+[TIME](TIME)     |                | users
+[TKL](TKL)      |                |
 [TLINE](TLINE)    |                |
-[CAP](CAP)      |                | users
+[TLSINFO](TLSINFO)  |                |
+[TOPIC](TOPIC)  *  |  Set the topic of channel |  channel halfop
+[TRACE](TRACE)    |                |
+[TSCTL](TSCTL)    |                |
+[UNSQLINE](UNSQLINE) |                |
+[USER](USER)     | tells the ircd who you are | users
+[USERHOST](USERHOST) | returns the userhost | users
+[USERS](USERS)    |                | users
+[VERSION](VERSION)  |                | users
+[WALLOPS](WALLOPS)  | sends notice to +w users |  opers
+[WATCH](WATCH)    | notify list | users
+[WEBIRC](WEBIRC)   |                |
+[WHO](WHO)      | lists users | users
+[WHOIS](WHOIS)    | shows some information about an user | users
+[WHOWAS](WHOWAS)   | Show information about last userhost etc.| users
+[ZLINE](ZLINE)    |                |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
