@@ -67,7 +67,7 @@ command  |   description  |  perm
 [SDESC](SDESC)    |                |
 [SETHOST](SETHOST)  |change the host| opers
 [SETIDENT](SETIDENT) |change the ident| opers
-[SETNAME](SETNAME)  |chage the nickname| users
+[SETNAME](SETNAME)  |change the real name| users
 [SERVER](SERVER)   | used by servers to connect | servers
 [SERVICES](SERVICES) |                | 
 [SESSION](SESSION)  |                |
