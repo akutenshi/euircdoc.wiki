@@ -65,9 +65,9 @@ command  |   description  |  perm
 [SAJOIN](SAJOIN)   |                |
 [SAMODE](SAMODE)   |                |
 [SDESC](SDESC)    |                |
-[SETHOST](SETHOST)  |                |
-[SETIDENT](SETIDENT) |                |
-[SETNAME](SETNAME)  |                |
+[SETHOST](SETHOST)  |change the host| opers
+[SETIDENT](SETIDENT) |change the ident| opers
+[SETNAME](SETNAME)  |chage the nickname| users
 [SERVER](SERVER)   | used by servers to connect | servers
 [SERVICES](SERVICES) |                | 
 [SESSION](SESSION)  |                |
