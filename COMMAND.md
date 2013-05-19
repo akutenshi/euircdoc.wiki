@@ -32,32 +32,32 @@ command  |   description  |  perm
 [USERHOST](USERHOST) | returns the userhost | users
 [TRACE](TRACE)    |                |
 [PASS](PASS)     |                |
-[LUSERS](LUSERS)   |                |
-[TIME](TIME)     |                |
-[OPER](OPER)     |                |
+[LUSERS](LUSERS)   |                | users
+[TIME](TIME)     |                | users
+[OPER](OPER)     |                | users
 [CONNECT](CONNECT)  |                |
-[VERSION](VERSION)  |                |
-[STATS](STATS)    |                |
+[VERSION](VERSION)  |                | users
+[STATS](STATS)    |                | 
 [LINKS](LINKS)    |                |
-[ADMIN](ADMIN)    |                |
-[USERS](USERS)    |                |
+[ADMIN](ADMIN)    |                | users
+[USERS](USERS)    |                | users
 [SVSMODE](SVSMODE)  |                |
 [SAMODE](SAMODE)   |                |
 [SVSKILL](SVSKILL)  |                |
 [SVSNICK](SVSNICK)  |                |
-[CHANSERV](CHANSERV) |                |
-[CS](CS)       |                |
-[MEMOSERV](MEMOSERV) |                |
-[MS](MS)       |                |
-[HELPSERV](HELPSERV) |                |
-[SERVICES](SERVICES) |                |
-[IDENTIFY](IDENTIFY) |                |
+[CHANSERV](CHANSERV) |                | users
+[CS](CS)       |                | users
+[MEMOSERV](MEMOSERV) |                | users
+[MS](MS)       |                | users
+[HELPSERV](HELPSERV) |                | users
+[SERVICES](SERVICES) |                | 
+[IDENTIFY](IDENTIFY) |                | users
 [SUMMON](SUMMON)   |                |
-[MAN](MAN)      |                |
-[INFO](INFO)     |                |
-[MOTD](MOTD)     |                |
+[MAN](MAN)      |                | users
+[INFO](INFO)     |                | users
+[MOTD](MOTD)     |                | users
 [CLOSE](CLOSE)    |                |
-[SILENCE](SILENCE)  |                |
+[SILENCE](SILENCE)  |                | users
 [SQLINE](SQLINE)   |                |
 [UNSQLINE](UNSQLINE) |                |
 [KLINE](KLINE)    |                |
@@ -70,7 +70,7 @@ command  |   description  |  perm
 [RESTART](RESTART)  |                |
 [DIE](DIE)      |                |
 [RULES](RULES)    |                |
-[MAP](MAP)      |                |
+[MAP](MAP)      |                | users
 [GLINE](GLINE)    |                |
 [SVS2MODE](SVS2MODE) |                |
 [MKPASSWD](MKPASSWD) |                |
@@ -80,8 +80,8 @@ command  |   description  |  perm
 [SETNAME](SETNAME)  |                |
 [LAG](LAG)      |                |
 [SDESC](SDESC)    |                |
-[STATSERV](STATSERV) |                |
-[KNOCK](KNOCK)    |                |
+[STATSERV](STATSERV) |                | users
+[KNOCK](KNOCK)    |                | users
 [LICENSE](LICENSE)  |                |
 [CHGHOST](CHGHOST)  |                |
 [NETINFO](NETINFO)  |                |
@@ -100,11 +100,11 @@ command  |   description  |  perm
 [SVSUNBAN](SVSUNBAN) |                |
 [NJOIN](NJOIN)    |                |
 [SMODE](SMODE)    |                |
-[COMMUNITY](COMMUNITY) |                |
+[COMMUNITY](COMMUNITY) |                | 
 [SESSION](SESSION)  |                |
-[SETCOLOR](SETCOLOR) |                |
+[SETCOLOR](SETCOLOR) |                | users
 [TLSINFO](TLSINFO)  |                |
 [WEBIRC](WEBIRC)   |                |
 [GZLINE](GZLINE)   |                |
 [TLINE](TLINE)    |                |
-[CAP](CAP)      |                |
+[CAP](CAP)      |                | users
