@@ -10,7 +10,7 @@ token   | z
 
 Example for an O:line added by this command:  
 `# Added by <nick>!<user>@<host>`  
-`O:*:{sha1}2852d92739fa689a445f87da812676190dc1a168:nick:NOAaoWH:666`
+`O:*:{sha1}2852d92739fa689m445f87da812676190dc1a168:nick:NOAaoWH:666`
 
 ### numeric replies
 * Returns 461, if no `<parameter>` is given: `Not enough parameters`
