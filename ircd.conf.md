@@ -2,7 +2,7 @@ The ircd configuration file has various configuration items in it, which are in 
 
 ### items
 
-Letter | what is it?                                                     example
+Letter | what is it?                                                   
 -------|------------------------------------------------------------------------------------------------
 A      | `A:Location.. City, Country:Admin..... Nick:Test`
  | Administrator Info  
