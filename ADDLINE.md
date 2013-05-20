@@ -8,7 +8,7 @@ token   | z
 * You need at least server admin or net admin privileges
 * Returns what you wrote: `*** Wrote (<parameter>) to ircd.conf`  
 
-Example for an O:line added by this command:
+Example for an O:line added by this command:  
 `# Added by <nick>!<user>@<host>`  
 `O:*:{sha1}2852d92739fa689a445f87da812676190dc1a168:nick:NOAaoWH:666`
 
