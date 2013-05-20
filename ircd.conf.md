@@ -16,3 +16,4 @@ O/o    | `O:ident@hostname:password:nickname:access flags:connection class` `o:i
  | Defines global(O) and local(o) operator lines. Password can be a RSA1 hash only, tls only or RSA1&tls combined. The access flags define the modes you get with the /[oper](OPER) command. The connection class is as specified in the Y-lines. Example for a global o:line with RSA1 and tls combined password: `O:*:{tls.cn+sha1}email,hash:nick:flags:class`
 
 
+
