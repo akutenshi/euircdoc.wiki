@@ -13,6 +13,6 @@ Y      | `Y:class id:ping frequency:connect frequency:max connections:max sendq`
 I      | `I:IP-address-mask:optional password:domain-mask::connection class (opt)`
  | What clients are allowed to connect to this server? Additionally, they define what connection class (defined by Y-lines) the client is placed in. You may leave the password field blank.  
 O/o    | `O:ident@hostname:password:nickname:access flags:connection class` `o:ident@hostname:password:nickname:access flags:connection class`
- | Defines global(O) and local(o) operator lines. Password can be a RSA1 hash only, tls only or RSA1&tls combined. The access flags define the modes you get with the /(oper)[OPER] command. The connection class is as specified in the Y-lines. Example for a global o:line with RSA1 and tls combined password: `O:*:{tls.cn+sha1}email,hash:nick:flags:class`
+ | Defines global(O) and local(o) operator lines. Password can be a RSA1 hash only, tls only or RSA1&tls combined. The access flags define the modes you get with the /[oper](OPER) command. The connection class is as specified in the Y-lines. Example for a global o:line with RSA1 and tls combined password: `O:*:{tls.cn+sha1}email,hash:nick:flags:class`
 
 
