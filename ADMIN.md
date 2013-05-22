@@ -4,7 +4,7 @@ function| m_admin (s_serv.c)
 token   | @
 
 ### description
-* Returns administrative Info like name, email adress, location of the given `<server>` as configured in A:line of [ircd.conf](IRCDCONF). 
+* Returns administrative info like name, email adress, location of the given `<server>` as configured in A:line of [ircd.conf](IRCDCONF). 
 * If no `<server>` is given, it returns the info of the current server.
 
 ### numeric replies
