@@ -9,6 +9,6 @@ token   | BF
 * Returns an error when no bot.motd found: `BOTMOTD File not found`
 * Output:
  * `- <server> Bot Message of the Day -`
- * `<content from bot.motd>`
- * `<End of /BOTMOTD command.>`
+ * `content from bot.motd`
+ * `End of /BOTMOTD command.`
 
