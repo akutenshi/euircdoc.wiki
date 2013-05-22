@@ -1,4 +1,4 @@
-command | `/away <commend>`
+command | `/away <comment>`
 --------|------------------
 function| m_away (s_user.c)
 token   | 6
