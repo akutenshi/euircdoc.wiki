@@ -1,10 +1,10 @@
-### Overview known euircd commands
+### Overview of known euircd commands
 
 command  |   description  |  perm  
 ---------|----------------|--------
 [ADMIN](ADMIN)    |                | users
 [ADDLINE](ADDLINE)  |                |
-[AWAY](AWAY)     | Marks user as being away | users
+[AWAY](AWAY)     | mark user as being away | users
 [BOTMOTD](BOTMOTD) |                |
 [CAP](CAP)      |                | users
 [CHANSERV](CHANSERV) |                | users
@@ -29,7 +29,7 @@ command  |   description  |  perm
 [ISON](ISON)     | is online? | users
 [JOIN](JOIN)  *  | join a channel |  users
 [KICK](KICK)     | kick user from channel |  channel halfop
-[KILL](KILL)     | Quits user from irc | ircops
+[KILL](KILL)     | quit user from irc | ircops
 [KLINE](KLINE)    |                |
 [KNOCK](KNOCK)    |                | users
 [LAG](LAG)      |                |
@@ -47,7 +47,7 @@ command  |   description  |  perm
 [MS](MS)       |                | users
 [NAMES](NAMES)    | list users on a channel| users
 [NETINFO](NETINFO)  |                |
-[NICK](NICK) * | sets nickname |  users
+[NICK](NICK) * | set nickname |  users
 [NJOIN](NJOIN)    |                |
 [NOTICE](NOTICE) *  | send messages |  users
 [OPER](OPER)     |                | users
@@ -65,9 +65,9 @@ command  |   description  |  perm
 [SAJOIN](SAJOIN)   |                |
 [SAMODE](SAMODE)   |                |
 [SDESC](SDESC)    |                |
-[SETHOST](SETHOST)  |change the host| opers
-[SETIDENT](SETIDENT) |change the ident| opers
-[SETNAME](SETNAME)  |change the real name| users
+[SETHOST](SETHOST)  |change host| opers
+[SETIDENT](SETIDENT) |change ident| opers
+[SETNAME](SETNAME)  |change real name| users
 [SERVER](SERVER)   | used by servers to connect | servers
 [SERVICES](SERVICES) |                | 
 [SESSION](SESSION)  |                |
@@ -93,7 +93,7 @@ command  |   description  |  perm
 [TKL](TKL)      |                |
 [TLINE](TLINE)    |                |
 [TLSINFO](TLSINFO)  |                |
-[TOPIC](TOPIC)  *  |  Set the topic of channel |  channel halfop
+[TOPIC](TOPIC)  *  |  set topic of a channel |  channel halfop
 [TRACE](TRACE)    |                |
 [TSCTL](TSCTL)    |                |
 [UNSQLINE](UNSQLINE) |                |
@@ -101,12 +101,12 @@ command  |   description  |  perm
 [USERHOST](USERHOST) | returns the userhost | users
 [USERS](USERS)    |                | users
 [VERSION](VERSION)  |                | users
-[WALLOPS](WALLOPS)  | sends notice to +w users |  opers
+[WALLOPS](WALLOPS)  | send notice to +w users |  opers
 [WATCH](WATCH)    | notify list | users
 [WEBIRC](WEBIRC)   |                |
-[WHO](WHO)      | lists users | users
-[WHOIS](WHOIS)    | shows some information about an user | users
-[WHOWAS](WHOWAS)   | Show information about last userhost etc.| users
+[WHO](WHO)      | list users | users
+[WHOIS](WHOIS)    | show some information about an user | users
+[WHOWAS](WHOWAS)   | show information about last userhost etc.| users
 [ZLINE](ZLINE)    |                |
 
 
