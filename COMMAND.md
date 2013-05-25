@@ -8,8 +8,8 @@ command  |   description  |  perm
 [BOTMOTD](BOTMOTD) |                |
 [CAP](CAP)      |                | users
 [CHANSERV](CHANSERV) |                | users
-[CHGHOST](CHGHOST)  |                |
-[CHGIDENT](CHGIDENT) |                |
+[CHGHOST](CHGHOST)  |                | opers
+[CHGIDENT](CHGIDENT) |                | opers
 [CLOSE](CLOSE)    |                |
 [COMMUNITY](COMMUNITY) |                | 
 [CONNECT](CONNECT)  |                |
@@ -17,9 +17,9 @@ command  |   description  |  perm
 [DIE](DIE)      |                |
 [DNS](DNS)      |                |
 [ERROR](ERROR)   * |                |
-[GLINE](GLINE)    |                |
+[GLINE](GLINE)    |                | opers
 [GLOBOPS](GLOBOPS)  |                |
-[GZLINE](GZLINE)   |                |
+[GZLINE](GZLINE)   |                | opers
 [HASH](HASH)     |                |
 [HELPSERV](HELPSERV) |                | users
 [HTM](HTM)      |                |
@@ -30,11 +30,11 @@ command  |   description  |  perm
 [JOIN](JOIN)  *  | join a channel |  users
 [KICK](KICK)     | kick user from channel |  channel halfop
 [KILL](KILL)     | quit user from irc | ircops
-[KLINE](KLINE)    |                |
+[KLINE](KLINE)    |                | opers
 [KNOCK](KNOCK)    |                | users
 [LAG](LAG)      |                |
-[LICENSE](LICENSE)  |                |
-[LINKS](LINKS)    |                |
+[LICENSE](LICENSE)  |                | users
+[LINKS](LINKS)    |                | users
 [LIST](LIST)     | list channels | users
 [LOCOPS](LOCOPS)   |                |
 [LUSERS](LUSERS)   |                | users
@@ -51,19 +51,19 @@ command  |   description  |  perm
 [NJOIN](NJOIN)    |                |
 [NOTICE](NOTICE) *  | send messages |  users
 [OPER](OPER)     |                | users
-[OPERMOTD](OPERMOTD) |                |
+[OPERMOTD](OPERMOTD) |                | opers
 [PART](PART)   *  | leave a channel  |  users
-[PASS](PASS)     |                |
+[PASS](PASS)     |                | users
 [PING](PING)     | ping user / server | users
 [PONG](PONG)     | response to ping | users
 [PRIVMSG](PRIVMSG) * | send messages  |  users
 [PROTOCTL](PROTOCTL) | tells the ircd what the client supports | users
 [QUIT](QUIT)  *   | disconnects you from irc |  users
-[REHASH](REHASH)   |                |
+[REHASH](REHASH)   |                | 
 [RESTART](RESTART)  |                |
-[RULES](RULES)    |                |
-[SAJOIN](SAJOIN)   |                |
-[SAMODE](SAMODE)   |                |
+[RULES](RULES)    |                | users
+[SAJOIN](SAJOIN)   |                | services admin
+[SAMODE](SAMODE)   |                | opers
 [SDESC](SDESC)    |                |
 [SETHOST](SETHOST)  |change host| opers
 [SETIDENT](SETIDENT) |change ident| opers
@@ -77,10 +77,10 @@ command  |   description  |  perm
 [SMODE](SMODE)    |                |
 [SQLINE](SQLINE)   |                |
 [SQUIT](SQUIT) *   |                | opers
-[STATS](STATS)    |                | 
+[STATS](STATS)    |                | see description
 [STATSERV](STATSERV) |                | users
 [SUMMON](SUMMON)   |                |
-[SVS2MODE](SVS2MODE) |                |
+[SVS2MODE](SVS2MODE) |                | 
 [SVSJOIN](SVSJOIN)  |                |
 [SVSFLINE](SVSFLINE) |                |
 [SVSKILL](SVSKILL)  |                |
@@ -88,11 +88,11 @@ command  |   description  |  perm
 [SVSNICK](SVSNICK)  |                |
 [SVSPART](SVSPART)  |                |
 [SVSUNBAN](SVSUNBAN) |                |
-[SWHOIS](SWHOIS)   |                |
+[SWHOIS](SWHOIS)   |                | 
 [TIME](TIME)     |                | users
 [TKL](TKL)      |                |
 [TLINE](TLINE)    |                |
-[TLSINFO](TLSINFO)  |                |
+[TLSINFO](TLSINFO)  |                | users
 [TOPIC](TOPIC)  *  |  set topic of a channel |  channel halfop
 [TRACE](TRACE)    |                |
 [TSCTL](TSCTL)    |                |
@@ -107,27 +107,4 @@ command  |   description  |  perm
 [WHO](WHO)      | list users | users
 [WHOIS](WHOIS)    | show some information about an user | users
 [WHOWAS](WHOWAS)   | show information about last userhost etc.| users
-[ZLINE](ZLINE)    |                |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[ZLINE](ZLINE)    |                | users
