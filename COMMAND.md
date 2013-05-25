@@ -62,7 +62,7 @@ command  |   description  |  perm
 [REHASH](REHASH)   |                | 
 [RESTART](RESTART)  |                |
 [RULES](RULES)    |                | users
-[SAJOIN](SAJOIN)   |                | services admin
+[SAJOIN](SAJOIN)   |force an user to join a channel| services admin
 [SAMODE](SAMODE)   |                | opers
 [SDESC](SDESC)    |                |
 [SETHOST](SETHOST)  |change host| opers
@@ -88,7 +88,7 @@ command  |   description  |  perm
 [SVSNICK](SVSNICK)  |                |
 [SVSPART](SVSPART)  |                |
 [SVSUNBAN](SVSUNBAN) |                |
-[SWHOIS](SWHOIS)   |                | 
+[SWHOIS](SWHOIS)   |set/change swhois| Services / Servers
 [TIME](TIME)     |                | users
 [TKL](TKL)      |                |
 [TLINE](TLINE)    |                |
