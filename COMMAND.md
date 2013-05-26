@@ -17,9 +17,9 @@ command  |   description  |  perm
 [DIE](DIE)      |                |
 [DNS](DNS)      |                |
 [ERROR](ERROR)   * |                |
-[GLINE](GLINE)    |                | opers
+[GLINE](TKL)    |ban a host from the network | opers
 [GLOBOPS](GLOBOPS)  |                |
-[GZLINE](GZLINE)   |                | opers
+[GZLINE](TKL)   |ban an ip from the network | opers
 [HASH](HASH)     |                |
 [HELPSERV](HELPSERV) |                | users
 [HTM](HTM)      |                |
@@ -30,7 +30,7 @@ command  |   description  |  perm
 [JOIN](JOIN)  *  | join a channel |  users
 [KICK](KICK)     | kick user from channel |  channel halfop
 [KILL](KILL)     | quit user from irc | ircops
-[KLINE](KLINE)    |                | opers
+[KLINE](TKL)    |ban a host from the server| opers
 [KNOCK](KNOCK)    |                | users
 [LAG](LAG)      |                |
 [LICENSE](LICENSE)  |                | users
@@ -90,7 +90,7 @@ command  |   description  |  perm
 [SVSUNBAN](SVSUNBAN) |                |
 [SWHOIS](SWHOIS)   |set/change swhois| Services / Servers
 [TIME](TIME)     |                | users
-[TKL](TKL)      |                |
+[TKL](TKL)      | Service function for timed *:lines  | opers
 [TLINE](TLINE)    |                |
 [TLSINFO](TLSINFO)  |                | users
 [TOPIC](TOPIC)  *  |  set topic of a channel |  channel halfop
@@ -107,4 +107,4 @@ command  |   description  |  perm
 [WHO](WHO)      | list users | users
 [WHOIS](WHOIS)    | show some information about an user | users
 [WHOWAS](WHOWAS)   | show information about last userhost etc.| users
-[ZLINE](ZLINE)    |                | users
+[ZLINE](TKL)    |ban an ip from the server | users
