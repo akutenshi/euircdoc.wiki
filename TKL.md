@@ -33,7 +33,7 @@ function| m_kline (s_kline.c) -> calls m_tkl_ui
 token   | W
 
 ### zline (local)
-command | `/gline (-)<domain> <time> :<reason>`
+command | `/gline (-)<ip> <time> :<reason>`
 --------|---------------------------------------
 function| m_zline (s_kline.c) -> calls m_tkl_ui
 token   | q
