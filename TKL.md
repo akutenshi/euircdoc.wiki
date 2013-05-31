@@ -10,7 +10,7 @@ token   | BD
 
 ### types
 * All of these types call the function m_tkl_ui
-* The function m_tkl_ui is designed to make it easier to add or remove *lines and it simply calls the function m_tkl.
+* The function m_tkl_ui is designed to make it easier to add or remove *lines. Calls the function m_tkl.
 * While m_tkl need at least 8 parameters, the following commands only need 4.
 
 type | command                              | function | token | range | example
