@@ -13,27 +13,13 @@ token   | BD
 
 
 
-### gline
-command | `/gline (-)<domain> <time> :<reason>`
---------|---------------------------------------
-function| m_gline (s_kline.c) -> calls m_tkl_ui
-token   | }
+### type
+* All of these types call the function m_tkl_ui
 
-
-### gzline
-command | `/gzline (-)<ip> <time> :<reason>`
---------|---------------------------------------
-function| m_gzline (s_kline.c) -> calls m_tkl_ui
-token   | BR
-
-### kline (local)
-command | `/gline (-)<domain> <time> :<reason>`
---------|---------------------------------------
-function| m_kline (s_kline.c) -> calls m_tkl_ui
-token   | W
-
-### zline (local)
-command | `/gline (-)<ip> <time> :<reason>`
---------|---------------------------------------
-function| m_zline (s_kline.c) -> calls m_tkl_ui
-token   | q
+type | command                              | function | token | range | example
+-----|--------------------------------------|----------|-------|-------|----------------------
+G    | `/gline (-)<param> <time> :<reason>` | m_gline  | }     | global| `/gline *@myhost.com 1d :nothing`
+`/gline ident@* 1d :nothing`  `/gline *@*.myhost.com`  `/gline *@127.0.0.1`  `/gline ident@127.0.0.1`
+Z    | `/gzline (-)<param> <time> :<reason>`| m_gzline | BR    | global| `/gzline *@127.0.0.1 1d :nothing`
+k    | `/kline (-)<param> <time> :<reason>` | m_kline  | W     | local | `/kline *@myhost.com 1d :nothing`
+z    | `/zline (-)<param> <time> :<reason>` | m_zline  | q     | local | `/zline *@127.0.0.1 1d :nothing`
