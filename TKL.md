@@ -5,8 +5,9 @@ token   | BD
 
 ### description
 * tkl is short for "time kline layer"
-* You may add/remove glines, zlines, gzlines and klines to/from servers RAM. These lines are temporary. Put simply, the server does not remember these lines but get glines and gzlines from other servers on the network after reboot.
-....
+* You may add/remove **glines, zlines, gzlines** and **klines** to/from servers RAM. These lines are temporary. Put simply, the server does not remember these lines but get glines and gzlines from other servers on the network after reboot.
+* These lines prevent matching users from connecting to IRC.
+* If you are any kind of oper (global or local oper), you may show some stats from global lines like g:lines (G), Z:lines (Z), Q:lines (Q) and D:lines (D). The reply is similar to /[STATS](STATS) command, but does not send any notices to &channels. Command is `/TKL ? <type>`
 
 ### types
 * All of these types call the function m_tkl_ui
