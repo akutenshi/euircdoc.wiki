@@ -7,13 +7,13 @@ command  |   description  |  perm
 [AWAY](AWAY)     | mark user as being away | users
 [BOTMOTD](BOTMOTD) |                |
 [CAP](CAP)      |                | users
-[CHANSERV](SERVICES) |                | users
+[CHANSERV](SERVICES) | alias for sending messages to chanserv | users
 [CHGHOST](CHGHOST)  |                | opers
 [CHGIDENT](CHGIDENT) |                | opers
 [CLOSE](CLOSE)    |                |
 [COMMUNITY](COMMUNITY) |                | 
 [CONNECT](CONNECT)  |                |
-[CS](SERVICES)       |                | users
+[CS](SERVICES)       | alias for sending messages to chanserv | users
 [DIE](DIE)      |                |
 [DNS](DNS)      |                |
 [ERROR](ERROR)   * |                |
@@ -21,7 +21,7 @@ command  |   description  |  perm
 [GLOBOPS](GLOBOPS)  |                |
 [GZLINE](TKL)   |ban an ip from the network | opers
 [HASH](HASH)     |                |
-[HELPSERV](HELPSERV) |                | users
+[HELPSERV](SERVICES) |                | users
 [HTM](HTM)      |                |
 [IDENTIFY](IDENTIFY) |                | users
 [INFO](INFO)     |                | users
@@ -40,18 +40,21 @@ command  |   description  |  perm
 [LUSERS](LUSERS)   |                | users
 [MAN](MAN)      |                | users
 [MAP](MAP)      |                | users
-[MEMOSERV](MEMOSERV) |                | users
+[MEMOSERV](SERVICES) |alias for sending messages to memoserv| users
 [MKPASSWD](MKPASSWD) |                |
 [MODE](MODE) *    | set modes | see description  
 [MOTD](MOTD)     |                | users
-[MS](MS)       |                | users
+[MS](SERVICES)       | alias for sending messages to memoserv| users
 [NAMES](NAMES)    | list users on a channel| users
 [NETINFO](NETINFO)  |                |
 [NICK](NICK) * | set nickname |  users
+[NICKSERV](SERVICES) |alias for sending messages to nickserv| users
 [NJOIN](NJOIN)    |                |
 [NOTICE](NOTICE) *  | send messages |  users
+[NS](SERVICES) |alias for sending messages to nickserv| users
 [OPER](OPER)     |                | users
 [OPERMOTD](OPERMOTD) |                | opers
+[OPERSERV](SERVICES) |alias for sending messages to operserv| opers
 [PART](PART)   *  | leave a channel  |  users
 [PASS](PASS)     |                | users
 [PING](PING)     | ping user / server | users
@@ -69,7 +72,7 @@ command  |   description  |  perm
 [SETIDENT](SETIDENT) |change ident| opers
 [SETNAME](SETNAME)  |change real name| users
 [SERVER](SERVER)   | used by servers to connect | servers
-[SERVICES](SERVICES) |                | 
+[SERVICES](SERVICES) |alias for sending messages to chanserv/nickserv| users 
 [SESSION](SESSION)  |                |
 [SETCOLOR](SETCOLOR) |                | users
 [SGF](SGF)      |                |
