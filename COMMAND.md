@@ -7,13 +7,13 @@ command  |   description  |  perm
 [AWAY](AWAY)     | mark user as being away | users
 [BOTMOTD](BOTMOTD) |                |
 [CAP](CAP)      |                | users
-[CHANSERV](CHANSERV) |                | users
+[CHANSERV](SERVICES) |                | users
 [CHGHOST](CHGHOST)  |                | opers
 [CHGIDENT](CHGIDENT) |                | opers
 [CLOSE](CLOSE)    |                |
 [COMMUNITY](COMMUNITY) |                | 
 [CONNECT](CONNECT)  |                |
-[CS](CS)       |                | users
+[CS](SERVICES)       |                | users
 [DIE](DIE)      |                |
 [DNS](DNS)      |                |
 [ERROR](ERROR)   * |                |
