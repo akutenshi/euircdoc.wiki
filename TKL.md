@@ -1,4 +1,4 @@
-command | `/TKL <x/-> <type> <user> <host> <setby> <expire_at> <set_at> <reason>`
+command | `/TKL <+/-> <type> <user> <host> <setby> (<expire_at> <set_at> <reason>)`
 --------|----------------------------------------------------------------
 function| m_tkl (s_kline.c)
 token   | BD
@@ -6,6 +6,7 @@ token   | BD
 ### description
 * tkl is short for "time kline layer"
 * Only servers, Agents (u[mode](MODE#usermodes) +Z) and Coders (u[mode](MODE#usermodes) +1) may use this command. Does NOT return an error if you are not permitted to use this command.
+* The last 3 parameters are only used for adding (+) lines.
 * You may add/remove **G:lines, Z:lines, z:lines** and **klines** to/from servers RAM. These lines are temporary. Put simply, the server does not remember these lines but get glines and gzlines from other servers on the network after reboot. **These lines prevent matching users from connecting to IRC.**  
 * You also may add **Q:lines** and **D:lines** via this command.
 
