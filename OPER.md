@@ -11,13 +11,13 @@ token   | ;
 
 o:line  AccessFlag| set [usermodes](mode#usermodes) | access to | &NOTICE
 ------------------|---------------------------------|-----------|--------
-starts with o     | +Ohws  |                         | `<nick> (<user>@<host>)` `is now a local operator (o)`
-starts with O     | +ohws  |                         | `<nick> (<user>@<host>)` `is now an operator (O)`
+starts with o     | +Ohws  | /[DIE](DIE), /[GLINE](GLINE), /(GZLINE)[GZLINE], /(REHASH)[REHASH] (local),                         | `<nick> (<user>@<host>)` `is now a local operator (o)`
+starts with O     | +ohws  | /[CHGHOST](CHGHOST), /[CHGIDENT](CHGIDENT), /(REHASH)[REHASH] (local)                        | `<nick> (<user>@<host>)` `is now an operator (O)`
 aO                | +owhsa |                   | `<nick> (<user>@<host>)` `is now a services admin (a)`
-AO                | +oAhws | /[REHASH](REHASH) | `<nick> (<user>@<host>)` `is now a server admin (A)` 
-CO                | +owhsAC | /[REHASH](REHASH) |`<nick> (<user>@<host>)` `is now a co administrator (C)` 
-NO                | +owhsN | /[REHASH](REHASH) | `<nick> (<user>@<host>)` `is now a network administrator (N)`
+AO                | +oAhws | | `<nick> (<user>@<host>)` `is now a server admin (A)` 
+CO                | +owhsAC |  |`<nick> (<user>@<host>)` `is now a co administrator (C)` 
+NO                | +owhsN | /[REHASH](REHASH) (global), | `<nick> (<user>@<host>)` `is now a network administrator (N)`
 H                 | additional flag to set an operhost like `@ircop.euirc.net` |  |
 W                 | +W
-D                 | +1
+D                 | +1 | /[TKL](TKL), 
   
