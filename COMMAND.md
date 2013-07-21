@@ -9,15 +9,14 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [AWAY](AWAY)     | mark user as being away         |      |x  |   |   |   |   |   |   |   |   |
 [BOTMOTD](BOTMOTD) |                               |      |x  |   |   |   |   |   |   |   |   |
 [CAP](CAP)      |                                  |      |x  |   |   |   |   |   |   |   |   |
-[CHANSERV](SERVICES) | alias for sending messages 
-to chanserv                                        |      |x  |   |   |   |   |   |   |   |   |
+[CHANSERV](SERVICES) | alias for sending messages to chanserv                                        |      |x  |   |   |   |   |   |   |   |   |
 [CHGHOST](CHGHOST)  |                              |      |   |   |x  |   |   |   |   |   |   |
 [CHGIDENT](CHGIDENT) |                             |      |   |   |x  |   |   |   |   |   |   |
 [CLOSE](CLOSE)    |                                |      |   |   |   |   |   |   |   |   |   |
 [COMMUNITY](COMMUNITY) |                           |      |   |   |   |   |   |   |   |   |   | 
+**command**  |   descr                                 |  unr | u | O | o | A | a | N | Z | S | D | Serv
 [CONNECT](CONNECT)  |                              |      |   |   |   |   |   |   |   |   |   |
-[CS](SERVICES)       | alias for sending messages 
-to chanserv                                        |      |   |   |   |   |   |   |   |   |   |
+[CS](SERVICES)       | alias for sending messages to chanserv                                        |      |   |   |   |   |   |   |   |   |   |
 [DIE](DIE)      |                                  |      |   |   |   |   |   |   |   |   |   |
 [DNS](DNS)      |                                  |      |   |   |   |   |   |   |   |   |   |
 [ERROR](ERROR)   * |                               |      |   |   |   |   |   |   |   |   |   |
