@@ -1,40 +1,43 @@
 ### Overview of known euircd commands
 * unr = unregistered; u = user; Serv = server; D = developer; S = service; Z = agent; N = netadmin; a = services admin; A = server administrator; o = global irc operator; O = local irc operator
+* (l) = local; (a) = any server
 
 command  |   descr                                 |  unr | u | O | o | A | a | N | Z | S | D | Serv   
----------|-----------------------------------------|------|---|------|---|---|---|---|---|---|---|---
-[ADMIN](ADMIN)    |                                |      |x  |      |   |   |   |   |   |   |   |
-[ADDLINE](ADDLINE)  |                              |      |   |      |x   |   |x   |   |   |   |   |
-[AWAY](AWAY)     | mark user as being away         |      |x   |      |   |   |   |   |   |   |   |
-[BOTMOTD](BOTMOTD) |                               |      |x   |      |   |   |   |   |   |   |   |
-[CAP](CAP)      |                                  |      |x   |      |   |   |   |   |   |   |   |
-[CHANSERV](SERVICES) | alias for sending messages to chanserv |      |x   |      |   |   |   |   |   |   |   |
-[CHGHOST](CHGHOST)  |                              |      |   |      |x   |   |   |   |   |   |   |
-[CHGIDENT](CHGIDENT) |                | opers
-[CLOSE](CLOSE)    |                |
-[COMMUNITY](COMMUNITY) |                | 
-[CONNECT](CONNECT)  |                |
-[CS](SERVICES)       | alias for sending messages to chanserv | users
-[DIE](DIE)      |                |
-[DNS](DNS)      |                |
-[ERROR](ERROR)   * |                |
-[GLINE](TKL)    |ban a host from the network | opers
-[GLOBOPS](GLOBOPS)  |                |
-[GZLINE](TKL)   |ban an ip from the network | opers
-[HASH](HASH)     |                |
-[HELPSERV](SERVICES) |                | users
-[HTM](HTM)      |                |
-[IDENTIFY](IDENTIFY) |                | users
-[INFO](INFO)     |                | users
-[INVITE](INVITE) *  | invite user to channel |  see description
-[ISON](ISON)     | is online? | users
-[JOIN](JOIN)  *  | join a channel |  users
-[KICK](KICK)     | kick user from channel |  channel halfop
-[KILL](KILL)     | quit user from irc | ircops
-[KLINE](TKL)    |ban a host from the server| opers
-[KNOCK](KNOCK)    |                | users
-[LAG](LAG)      |                |
-[LICENSE](LICENSE)  |                | users
+---------|-----------------------------------------|------|---|---|---|---|---|---|---|---|---|---
+[ADMIN](ADMIN)    |                                |      |x  |   |   |   |   |   |   |   |   |
+[ADDLINE](ADDLINE)  |                              |      |   |   |x  |   |x  |   |   |   |   |
+[AWAY](AWAY)     | mark user as being away         |      |x  |   |   |   |   |   |   |   |   |
+[BOTMOTD](BOTMOTD) |                               |      |x  |   |   |   |   |   |   |   |   |
+[CAP](CAP)      |                                  |      |x  |   |   |   |   |   |   |   |   |
+[CHANSERV](SERVICES) | alias for sending messages 
+to chanserv                                        |      |x  |   |   |   |   |   |   |   |   |
+[CHGHOST](CHGHOST)  |                              |      |   |   |x  |   |   |   |   |   |   |
+[CHGIDENT](CHGIDENT) |                             |      |   |   |x  |   |   |   |   |   |   |
+[CLOSE](CLOSE)    |                                |      |   |   |   |   |   |   |   |   |   |
+[COMMUNITY](COMMUNITY) |                           |      |   |   |   |   |   |   |   |   |   | 
+[CONNECT](CONNECT)  |                              |      |   |   |   |   |   |   |   |   |   |
+[CS](SERVICES)       | alias for sending messages 
+to chanserv                                        |      |   |   |   |   |   |   |   |   |   |
+[DIE](DIE)      |                                  |      |   |   |   |   |   |   |   |   |   |
+[DNS](DNS)      |                                  |      |   |   |   |   |   |   |   |   |   |
+[ERROR](ERROR)   * |                               |      |   |   |   |   |   |   |   |   |   |
+[GLINE](TKL)    |ban a host from the network       |      |   |   |   |   |   |   |   |   |   |
+[GLOBOPS](GLOBOPS)  |                              |      |   |   |   |   |   |   |   |   |   |
+[GZLINE](TKL)   |ban an ip from the network        |      |   |   |   |   |   |   |   |   |   |
+[HASH](HASH)     |                                 |      |   |   |   |   |   |   |   |   |   |
+[HELPSERV](SERVICES) |                             |      |   |   |   |   |   |   |   |   |   |
+[HTM](HTM)      |                                  |      |   |   |   |   |   |   |   |   |   |
+[IDENTIFY](IDENTIFY) |                             |      |   |   |   |   |   |   |   |   |   |
+[INFO](INFO)     |                                 |      |   |   |   |   |   |   |   |   |   |
+[INVITE](INVITE) *  | invite user to channel       |      |   |   |   |   |   |   |   |   |   |
+[ISON](ISON)     | is online?                      |      |   |   |   |   |   |   |   |   |   |
+[JOIN](JOIN)  *  | join a channel                  |      |   |   |   |   |   |   |   |   |   |
+[KICK](KICK)     | kick user from channel          |      |   |   |   |   |   |   |   |   |   |
+[KILL](KILL)     | quit user from irc              |      |   |   |   |   |   |   |   |   |   |
+[KLINE](TKL)    |ban a host from the server        |      |   |   |   |   |   |   |   |   |   |
+[KNOCK](KNOCK)    |                                |      |   |   |   |   |   |   |   |   |   |
+[LAG](LAG)      |                                  |      |   |   |   |   |   |   |   |   |   |
+[LICENSE](LICENSE)  |                              |      |   |   |   |   |   |   |   |   |   |
 [LINKS](LINKS)    |                | users
 [LIST](LIST)     | list channels | users
 [LOCOPS](LOCOPS)   |                |
