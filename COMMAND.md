@@ -118,8 +118,8 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [VERSION](VERSION)  |                |      |   |   |   |   |   |   |   |   |   |
 [WALLOPS](WALLOPS)  | send notice to +w users |      |   |   |   |   |   |   |   |   |   |
 [WATCH](WATCH)    | notify list |      |   |   |   |   |   |   |   |   |   |
-[WEBIRC](WEBIRC)   |                |
-[WHO](WHO)      | list users | users
-[WHOIS](WHOIS)    | show some information about an user | users
-[WHOWAS](WHOWAS)   | show information about last userhost etc.| users
-[ZLINE](TKL)    |ban an ip from the server | users
+[WEBIRC](WEBIRC)   |                |      |   |   |   |   |   |   |   |   |   |
+[WHO](WHO)      | list users |      |   |   |   |   |   |   |   |   |   |
+[WHOIS](WHOIS)    | show some information about an user |      |   |   |   |   |   |   |   |   |   |
+[WHOWAS](WHOWAS)   | show information about last userhost etc.|      |   |   |   |   |   |   |   |   |   |
+[ZLINE](TKL)    |ban an ip from the server |      |   |   |   |   |   |   |   |   |   |
