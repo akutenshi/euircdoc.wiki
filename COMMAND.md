@@ -28,26 +28,26 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [HELPSERV](SERVICES) |                             |      |x   |   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
 [HTM](HTM)      |                                  |      |   |   |x   |   |   |   |   |   |   |
-[IDENTIFY](IDENTIFY) |                             |      |   |   |   |   |   |   |   |   |   |
-[INFO](INFO)     |                                 |      |   |   |   |   |   |   |   |   |   |
-[INVITE](INVITE) *  | invite user to channel       |      |   |   |   |   |   |   |   |   |   |
-[ISON](ISON)     | is online?                      |      |   |   |   |   |   |   |   |   |   |
-[JOIN](JOIN)  *  | join a channel                  |      |   |   |   |   |   |   |   |   |   |
-[KICK](KICK)     | kick user from channel          |      |   |   |   |   |   |   |   |   |   |
-[KILL](KILL)     | quit user from irc              |      |   |   |   |   |   |   |   |   |   |
-[KLINE](TKL)    |ban a host from the server        |      |   |   |   |   |   |   |   |   |   |
-[KNOCK](KNOCK)    |                                |      |   |   |   |   |   |   |   |   |   |
+[IDENTIFY](IDENTIFY) |                             |      |x   |   |   |   |   |   |   |   |   |
+[INFO](INFO)     |                                 |      |x   |   |   |   |   |   |   |   |   |
+[INVITE](INVITE) *  | invite user to channel       |      |x   |   |   |   |   |   |   |   |   |
+[ISON](ISON)     | is online?                      |      |x   |   |   |   |   |   |   |   |   |
+[JOIN](JOIN)  *  | join a channel                  |      |x   |   |   |   |   |   |   |   |   |
+[KICK](KICK)     | kick user from channel          |      |x(%)   |   |x   |   |   |   |   |x   |   |x
+[KILL](KILL)     | quit user from irc              |      |   |x   |   |   |   |   |   |   |   |
+[KLINE](TKL)    |ban a host from the server        |      |   |x   |x   |   |   |   |   |   |   |
+[KNOCK](KNOCK)    |                                |      |x   |   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[LAG](LAG)      |                                  |      |   |   |   |   |   |   |   |   |   |
-[LICENSE](LICENSE)  |                              |      |   |   |   |   |   |   |   |   |   |
-[LINKS](LINKS)    |                |      |   |   |   |   |   |   |   |   |   | 
-[LIST](LIST)     | list channels |      |   |   |   |   |   |   |   |   |   | 
-[LOCOPS](LOCOPS)   |                |      |   |   |   |   |   |   |   |   |   |
-[LUSERS](LUSERS)   |                |      |   |   |   |   |   |   |   |   |   | 
-[MAN](MAN)      |                |      |   |   |   |   |   |   |   |   |   |
-[MAP](MAP)      |                |      |   |   |   |   |   |   |   |   |   |
-[MEMOSERV](SERVICES) |alias for sending messages to memoserv|      |   |   |   |   |   |   |   |   |   |
-[MKPASSWD](MKPASSWD) |                |      |   |   |   |   |   |   |   |   |   |
+[LAG](LAG)      |                                  |      |x   |   |   |   |   |   |   |   |   |
+[LICENSE](LICENSE)  |                              |      |x   |   |   |   |   |   |   |   |   |
+[LINKS](LINKS)    |                                |      |x   |   |   |   |   |   |   |   |   | 
+[LIST](LIST)     | list channels                   |      |x   |   |   |   |   |   |   |   |   | 
+[LOCOPS](LOCOPS)   |                               |      |x   |   |   |   |   |   |   |   |   |
+[LUSERS](LUSERS)   |                               |      |x   |   |   |   |   |   |   |   |   | 
+[MAN](MAN)      |                                  |      |x   |   |   |   |   |   |   |   |   |
+[MAP](MAP)      |                                  |      |x   |   |   |   |   |   |   |   |   |
+[MEMOSERV](SERVICES) |alias for sending messages to memoserv|      |x   |   |   |   |   |   |   |   |   |
+[MKPASSWD](MKPASSWD) |                             |      |   |x   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
 [MODE](MODE) *    | set modes |      |   |   |   |   |   |   |   |   |   |
 [MOTD](MOTD)     |                |      |   |   |   |   |   |   |   |   |   |
