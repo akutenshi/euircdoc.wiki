@@ -1,10 +1,10 @@
 ### Overview of known euircd commands
-* **unr** = unregistered; **u** = user; **Serv** = server; **D** = developer; **S** = service; **Z** = agent; **N** = netadmin; **a** = services admin; **A** = server administrator; **o** = global irc operator; **O** = local irc operator
+* **unr** = unregistered; **u** = user; **Serv** = server; **D** = developer; **S** = service; **Z** = agent; **N** = netadmin; **a** = services admin; **A** = server administrator; **o** = global irc operator; **O** = local irc operator; **U** = Uline
 * **(l)** = local; **(a)** = any server
 * **(%)** = channel half op; **(@)** = channel op; **(!)** = channel admin 
 
-command  |   descr                                 |  unr | u | O | o | A | a | N | Z | S | D | Serv   
----------|-----------------------------------------|------|---|---|---|---|---|---|---|---|---|---
+command  |   descr                                 |  unr | u | O | o | A | a | N | Z | S | D | Serv | U  
+---------|-----------------------------------------|------|---|---|---|---|---|---|---|---|---|------|---
 [ADMIN](ADMIN)    |show servers admin                                |      |x  |   |   |   |   |   |   |   |   |
 [ADDLINE](ADDLINE)  |add line to config                              |      |   |   |x  |   |x  |   |   |   |   |
 [AWAY](AWAY)     | mark user as being away         |      |x  |   |   |   |   |   |   |   |   |
@@ -33,7 +33,7 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [INVITE](INVITE) *  | invite user to channel       |      |x   |   |   |   |   |   |   |   |   |
 [ISON](ISON)     | is online?                      |      |x   |   |   |   |   |   |   |   |   |
 [JOIN](JOIN)  *  | join a channel                  |      |x   |   |   |   |   |   |   |   |   |
-[KICK](KICK)     | kick user from channel          |      |x(%)   |   |x   |   |   |   |   |x   |   |x
+[KICK](KICK)     | kick user from channel          |      |x(%)   |   |x   |   |   |   |   |   |   |x |x
 [KILL](KILL)     | quit user from irc              |      |   |x   |   |   |   |   |   |   |   |
 [KLINE](TKL)    |ban a host from the server        |      |   |x   |x   |   |   |   |   |   |   |
 [KNOCK](KNOCK)    |                                |      |x   |   |   |   |   |   |   |   |   |
@@ -71,7 +71,7 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [PROTOCTL](PROTOCTL) | tells the ircd what the client supports |x      |   |   |   |   |   |   |   |   |   |
 [QUIT](QUIT)  *   | disconnects you from irc       |      |x   |   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[REHASH](REHASH)   |                               |      |   |x(l)   |x(l)   |   |   |x(a)   |   |   |   |x(a) 
+[REHASH](REHASH)   |                               |      |   |x(l)|x(l)|   |   |x(a)   |   |   | |  | |x(a) 
 [RESTART](RESTART)  |                              |      |   |   |   |   |   |   |   |   |   |
 [RULES](RULES)    |                                |      |   |   |   |   |   |   |   |   |   |
 [SAJOIN](SAJOIN)   |force an user to join a channel|      |   |   |   |   |   |   |   |   |   |
