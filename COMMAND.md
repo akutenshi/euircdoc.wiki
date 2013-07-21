@@ -19,15 +19,15 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [CONNECT](CONNECT)  |connect a (remote) server to the network |      |   |x(l)   |x(a)   |   |   |   |   |   |   |
 [CS](SERVICES)       | alias for sending messages to chanserv                                        |      |x   |   |   |   |   |   |   |   |   |
 [DIE](DIE)      | stop ircd process |      |   |x(l)|x(l)|   |   |   |   |   |   |
-[DNS](DNS)      | dns resolving |      |   |   |   |   |   |   |   |   |   |
+[DNS](DNS)      | dns resolving |      |   |   |x   |   |   |   |   |   |   |x
 [ERROR](ERROR)   * |                               |      |x   |   |   |   |   |   |   |   |   |
-[GLINE](TKL)    |ban a host from the network       |      |   |   |   |   |   |   |   |   |   |
+[GLINE](TKL)    |ban a host from the network       |      |  |x   |x   |   |   |   |   |   |   |
 [GLOBOPS](GLOBOPS)  | write globops message |      |   |   |   |   |   |   |   |   |   |
-[GZLINE](TKL)   |ban an ip from the network        |      |   |   |   |   |   |   |   |   |   |
-[HASH](HASH)     |                                 |      |   |   |   |   |   |   |   |   |   |
-[HELPSERV](SERVICES) |                             |      |   |   |   |   |   |   |   |   |   |
+[GZLINE](TKL)   |ban an ip from the network        |      |   |x   |x   |   |   |   |   |   |   |
+[HASH](HASH)     |                                 |      |   |   |x   |   |   |   |   |   |   |x
+[HELPSERV](SERVICES) |                             |      |x   |   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[HTM](HTM)      |                                  |      |   |   |   |   |   |   |   |   |   |
+[HTM](HTM)      |                                  |      |   |   |x   |   |   |   |   |   |   |
 [IDENTIFY](IDENTIFY) |                             |      |   |   |   |   |   |   |   |   |   |
 [INFO](INFO)     |                                 |      |   |   |   |   |   |   |   |   |   |
 [INVITE](INVITE) *  | invite user to channel       |      |   |   |   |   |   |   |   |   |   |
