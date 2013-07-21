@@ -9,7 +9,8 @@ token   | ;
  * Failed notice: `Failed OPER attempt by <nick> (<ident>@<host>)`
 * Based on the parameters in the o:line you will get several modes. See table below
 
-o:line  AccessFlag| set [usermodes](mode#usermodes) | access to | &NOTICE
+
+o:line  AccessFlag| set [usermodes](mode#usermodes) | access to  | &NOTICE
 ------------------|---------------------------------|-----------|--------
 starts with o     | +Ohws  | /[DIE](DIE), /[GLINE](GLINE), /[GZLINE](GZLINE), /[REHASH](REHASH) (local), /[CONNECT](CONNECT) (local), /[KILL](KILL)                        | `<nick> (<user>@<host>)` `is now a local operator (o)`
 starts with O     | +ohws  | /[CHGHOST](CHGHOST), /[CHGIDENT](CHGIDENT), /[REHASH](REHASH) (local), /[CONNECT](CONNECT) (any server), /[GLOBOPS](GLOBOPS), /[HASH](HASH), /[HTM](HTM)                       | `<nick> (<user>@<host>)` `is now an operator (O)`
