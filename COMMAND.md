@@ -1,14 +1,15 @@
 ### Overview of known euircd commands
+* unr = unregistered; u = user; Serv = server; D = developer; S = service; Z = agent; N = netadmin; a = services admin; A = server administrator; o = global irc operator; O = local irc operator
 
-command  |   description  |  perm  
----------|----------------|--------
-[ADMIN](ADMIN)    |                | users
-[ADDLINE](ADDLINE)  |                |
-[AWAY](AWAY)     | mark user as being away | users
-[BOTMOTD](BOTMOTD) |                |
-[CAP](CAP)      |                | users
-[CHANSERV](SERVICES) | alias for sending messages to chanserv | users
-[CHGHOST](CHGHOST)  |                | opers
+command  |   descr                                 |  unr | u | O | o | A | a | N | Z | S | D | Serv   
+---------|-----------------------------------------|------|---|------|---|---|---|---|---|---|---|---
+[ADMIN](ADMIN)    |                                |      |x  |      |   |   |   |   |   |   |   |
+[ADDLINE](ADDLINE)  |                              |      |   |      |x   |   |x   |   |   |   |   |
+[AWAY](AWAY)     | mark user as being away         |      |x   |      |   |   |   |   |   |   |   |
+[BOTMOTD](BOTMOTD) |                               |      |x   |      |   |   |   |   |   |   |   |
+[CAP](CAP)      |                                  |      |x   |      |   |   |   |   |   |   |   |
+[CHANSERV](SERVICES) | alias for sending messages to chanserv |      |x   |      |   |   |   |   |   |   |   |
+[CHGHOST](CHGHOST)  |                              |      |   |      |x   |   |   |   |   |   |   |
 [CHGIDENT](CHGIDENT) |                | opers
 [CLOSE](CLOSE)    |                |
 [COMMUNITY](COMMUNITY) |                | 
