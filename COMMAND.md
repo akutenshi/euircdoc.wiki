@@ -71,7 +71,7 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [PROTOCTL](PROTOCTL) | tells the ircd what the client supports |x      |   |   |   |   |   |   |   |   |   |
 [QUIT](QUIT)  *   | disconnects you from irc       |      |x   |   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[REHASH](REHASH)   |                               |      |   |x(l)|x(l)|   |   |x(a)   |   |   | |  | |x(a) 
+[REHASH](REHASH)   |                               |      |   |x(l)|x(l)|   |   |x(a)|   |   | |  |x(a) 
 [RESTART](RESTART)  |                              |      |   |   |   |   |   |   |   |   |   |
 [RULES](RULES)    |                                |      |   |   |   |   |   |   |   |   |   |
 [SAJOIN](SAJOIN)   |force an user to join a channel|      |   |   |   |   |   |   |   |   |   |
