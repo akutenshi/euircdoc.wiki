@@ -4,24 +4,24 @@
 
 command  |   descr                                 |  unr | u | O | o | A | a | N | Z | S | D | Serv   
 ---------|-----------------------------------------|------|---|---|---|---|---|---|---|---|---|---
-[ADMIN](ADMIN)    |                                |      |x  |   |   |   |   |   |   |   |   |
-[ADDLINE](ADDLINE)  |                              |      |   |   |x  |   |x  |   |   |   |   |
+[ADMIN](ADMIN)    |show servers admin                                |      |x  |   |   |   |   |   |   |   |   |
+[ADDLINE](ADDLINE)  |add line to config                              |      |   |   |x  |   |x  |   |   |   |   |
 [AWAY](AWAY)     | mark user as being away         |      |x  |   |   |   |   |   |   |   |   |
-[BOTMOTD](BOTMOTD) |                               |      |x  |   |   |   |   |   |   |   |   |
-[CAP](CAP)      |                                  |      |x  |   |   |   |   |   |   |   |   |
+[BOTMOTD](BOTMOTD) |show bot message of the day                               |      |x  |   |   |   |   |   |   |   |   |
+[CAP](CAP)      | capabilities...    |      |x  |   |   |   |   |   |   |   |   |
 [CHANSERV](SERVICES) | alias for sending messages to chanserv                                        |      |x  |   |   |   |   |   |   |   |   |
-[CHGHOST](CHGHOST)  |                              |      |   |   |x  |   |   |   |   |   |   |
-[CHGIDENT](CHGIDENT) |                             |      |   |   |x  |   |   |   |   |   |   |
+[CHGHOST](CHGHOST)  | change your host                             |      |   |   |x  |   |   |   |   |   |   |
+[CHGIDENT](CHGIDENT) | change your ident                             |      |   |   |x  |   |   |   |   |   |   |
 [CLOSE](CLOSE)    |                                |      |   |   |   |   |   |   |   |   |   |
 [COMMUNITY](COMMUNITY) |                           |      |   |   |   |   |   |   |   |   |   | 
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[CONNECT](CONNECT)  |                              |      |   |   |   |   |   |   |   |   |   |
+[CONNECT](CONNECT)  |connect a (remote) server to the network |      |   |   |   |   |   |   |   |   |   |
 [CS](SERVICES)       | alias for sending messages to chanserv                                        |      |   |   |   |   |   |   |   |   |   |
-[DIE](DIE)      |                                  |      |   |   |   |   |   |   |   |   |   |
-[DNS](DNS)      |                                  |      |   |   |   |   |   |   |   |   |   |
+[DIE](DIE)      | stop ircd process |      |   |   |   |   |   |   |   |   |   |
+[DNS](DNS)      | dns resolving |      |   |   |   |   |   |   |   |   |   |
 [ERROR](ERROR)   * |                               |      |   |   |   |   |   |   |   |   |   |
 [GLINE](TKL)    |ban a host from the network       |      |   |   |   |   |   |   |   |   |   |
-[GLOBOPS](GLOBOPS)  |                              |      |   |   |   |   |   |   |   |   |   |
+[GLOBOPS](GLOBOPS)  | write globops message |      |   |   |   |   |   |   |   |   |   |
 [GZLINE](TKL)   |ban an ip from the network        |      |   |   |   |   |   |   |   |   |   |
 [HASH](HASH)     |                                 |      |   |   |   |   |   |   |   |   |   |
 [HELPSERV](SERVICES) |                             |      |   |   |   |   |   |   |   |   |   |
