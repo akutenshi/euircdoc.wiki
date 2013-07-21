@@ -14,7 +14,7 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [CHGIDENT](CHGIDENT) |                             |      |   |   |x  |   |   |   |   |   |   |
 [CLOSE](CLOSE)    |                                |      |   |   |   |   |   |   |   |   |   |
 [COMMUNITY](COMMUNITY) |                           |      |   |   |   |   |   |   |   |   |   | 
-**command**  |   descr                                 |  unr | u | O | o | A | a | N | Z | S | D | Serv
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
 [CONNECT](CONNECT)  |                              |      |   |   |   |   |   |   |   |   |   |
 [CS](SERVICES)       | alias for sending messages to chanserv                                        |      |   |   |   |   |   |   |   |   |   |
 [DIE](DIE)      |                                  |      |   |   |   |   |   |   |   |   |   |
@@ -25,6 +25,7 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [GZLINE](TKL)   |ban an ip from the network        |      |   |   |   |   |   |   |   |   |   |
 [HASH](HASH)     |                                 |      |   |   |   |   |   |   |   |   |   |
 [HELPSERV](SERVICES) |                             |      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
 [HTM](HTM)      |                                  |      |   |   |   |   |   |   |   |   |   |
 [IDENTIFY](IDENTIFY) |                             |      |   |   |   |   |   |   |   |   |   |
 [INFO](INFO)     |                                 |      |   |   |   |   |   |   |   |   |   |
@@ -35,80 +36,88 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [KILL](KILL)     | quit user from irc              |      |   |   |   |   |   |   |   |   |   |
 [KLINE](TKL)    |ban a host from the server        |      |   |   |   |   |   |   |   |   |   |
 [KNOCK](KNOCK)    |                                |      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
 [LAG](LAG)      |                                  |      |   |   |   |   |   |   |   |   |   |
 [LICENSE](LICENSE)  |                              |      |   |   |   |   |   |   |   |   |   |
-[LINKS](LINKS)    |                | users
-[LIST](LIST)     | list channels | users
-[LOCOPS](LOCOPS)   |                |
-[LUSERS](LUSERS)   |                | users
-[MAN](MAN)      |                | users
-[MAP](MAP)      |                | users
-[MEMOSERV](SERVICES) |alias for sending messages to memoserv| users
-[MKPASSWD](MKPASSWD) |                |
-[MODE](MODE) *    | set modes | see description  
-[MOTD](MOTD)     |                | users
-[MS](SERVICES)       | alias for sending messages to memoserv| users
-[NAMES](NAMES)    | list users on a channel| users
-[NETINFO](NETINFO)  |                |
-[NICK](NICK) * | set nickname |  users
-[NICKSERV](SERVICES) |alias for sending messages to nickserv| users
-[NJOIN](NJOIN)    |                |
-[NOTICE](NOTICE) *  | send messages |  users
-[NS](SERVICES) |alias for sending messages to nickserv| users
-[OPER](OPER)     |                | users
-[OPERMOTD](OPERMOTD) |                | opers
-[OPERSERV](SERVICES) |alias for sending messages to operserv| opers
-[PART](PART)   *  | leave a channel  |  users
-[PASS](PASS)     |                | users
-[PING](PING)     | ping user / server | users
-[PONG](PONG)     | response to ping | users
-[PRIVMSG](PRIVMSG) * | send messages  |  users
-[PROTOCTL](PROTOCTL) | tells the ircd what the client supports | users
-[QUIT](QUIT)  *   | disconnects you from irc |  users
-[REHASH](REHASH)   |                | 
-[RESTART](RESTART)  |                |
-[RULES](RULES)    |                | users
-[SAJOIN](SAJOIN)   |force an user to join a channel| services admin
-[SAMODE](SAMODE)   |                | opers
-[SDESC](SDESC)    |                |
-[SETHOST](SETHOST)  |change host| opers
-[SETIDENT](SETIDENT) |change ident| opers
-[SETNAME](SETNAME)  |change real name| users
-[SERVER](SERVER)   | used by servers to connect | servers
-[SERVICES](SERVICES) |alias for sending messages to chanserv/nickserv| users 
-[SESSION](SESSION)  |                |
-[SETCOLOR](SETCOLOR) |                | users
-[SGF](SGF)      |                |
-[SILENCE](SILENCE)  |                | users
-[SMODE](SMODE)    |                |
-[SQLINE](SQLINE)   |                |
-[SQUIT](SQUIT) *   |                | opers
-[STATS](STATS)    |                | see description
-[STATSERV](STATSERV) |                | users
-[SUMMON](SUMMON)   |                |
-[SVS2MODE](SVS2MODE) |                | 
-[SVSJOIN](SVSJOIN)  |                |
-[SVSFLINE](SVSFLINE) |                |
-[SVSKILL](SVSKILL)  |                |
-[SVSMODE](SVSMODE)  |                |
-[SVSNICK](SVSNICK)  |                |
-[SVSPART](SVSPART)  |                |
-[SVSUNBAN](SVSUNBAN) |                |
-[SWHOIS](SWHOIS)   |set/change swhois| Services / Servers
-[TIME](TIME)     |                | users
-[TKL](TKL)      | Service function for timed *:lines  | opers
-[TLINE](TLINE)    |                |
-[TLSINFO](TLSINFO)  |                | users
-[TOPIC](TOPIC)  *  |  set topic of a channel |  channel halfop
-[TRACE](TRACE)    |                |
-[TSCTL](TSCTL)    |                |
-[UNSQLINE](UNSQLINE) |                |
-[USER](USER)     | tells the ircd who you are | users
-[USERHOST](USERHOST) | returns the userhost | users
-[USERS](USERS)    |                | users
-[VERSION](VERSION)  |                | users
-[WALLOPS](WALLOPS)  | send notice to +w users |  opers
-[WATCH](WATCH)    | notify list | users
+[LINKS](LINKS)    |                |      |   |   |   |   |   |   |   |   |   | 
+[LIST](LIST)     | list channels |      |   |   |   |   |   |   |   |   |   | 
+[LOCOPS](LOCOPS)   |                |      |   |   |   |   |   |   |   |   |   |
+[LUSERS](LUSERS)   |                |      |   |   |   |   |   |   |   |   |   | 
+[MAN](MAN)      |                |      |   |   |   |   |   |   |   |   |   |
+[MAP](MAP)      |                |      |   |   |   |   |   |   |   |   |   |
+[MEMOSERV](SERVICES) |alias for sending messages to memoserv|      |   |   |   |   |   |   |   |   |   |
+[MKPASSWD](MKPASSWD) |                |      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
+[MODE](MODE) *    | set modes |      |   |   |   |   |   |   |   |   |   |
+[MOTD](MOTD)     |                |      |   |   |   |   |   |   |   |   |   |
+[MS](SERVICES)       | alias for sending messages to memoserv|      |   |   |   |   |   |   |   |   |   |
+[NAMES](NAMES)    | list users on a channel|      |   |   |   |   |   |   |   |   |   |
+[NETINFO](NETINFO)  |                |      |   |   |   |   |   |   |   |   |   |
+[NICK](NICK) * | set nickname |      |   |   |   |   |   |   |   |   |   |
+[NICKSERV](SERVICES) |alias for sending messages to nickserv|      |   |   |   |   |   |   |   |   |   |
+[NJOIN](NJOIN)    |                |      |   |   |   |   |   |   |   |   |   |
+[NOTICE](NOTICE) *  | send messages |      |   |   |   |   |   |   |   |   |   |
+[NS](SERVICES) |alias for sending messages to nickserv|      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
+[OPER](OPER)     |                |      |   |   |   |   |   |   |   |   |   |
+[OPERMOTD](OPERMOTD) |                |      |   |   |   |   |   |   |   |   |   |
+[OPERSERV](SERVICES) |alias for sending messages to operserv|      |   |   |   |   |   |   |   |   |   |
+[PART](PART)   *  | leave a channel  |      |   |   |   |   |   |   |   |   |   |
+[PASS](PASS)     |                |      |   |   |   |   |   |   |   |   |   |
+[PING](PING)     | ping user / server |      |   |   |   |   |   |   |   |   |   |
+[PONG](PONG)     | response to ping |      |   |   |   |   |   |   |   |   |   |
+[PRIVMSG](PRIVMSG) * | send messages  |      |   |   |   |   |   |   |   |   |   |
+[PROTOCTL](PROTOCTL) | tells the ircd what the client supports |      |   |   |   |   |   |   |   |   |   |
+[QUIT](QUIT)  *   | disconnects you from irc |      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
+[REHASH](REHASH)   |                |      |   |   |   |   |   |   |   |   |   | 
+[RESTART](RESTART)  |                |      |   |   |   |   |   |   |   |   |   |
+[RULES](RULES)    |                |      |   |   |   |   |   |   |   |   |   |
+[SAJOIN](SAJOIN)   |force an user to join a channel|      |   |   |   |   |   |   |   |   |   |
+[SAMODE](SAMODE)   |                |      |   |   |   |   |   |   |   |   |   |
+[SDESC](SDESC)    |                |      |   |   |   |   |   |   |   |   |   |
+[SETHOST](SETHOST)  |change host|      |   |   |   |   |   |   |   |   |   |
+[SETIDENT](SETIDENT) |change ident|      |   |   |   |   |   |   |   |   |   |
+[SETNAME](SETNAME)  |change real name|      |   |   |   |   |   |   |   |   |   |
+[SERVER](SERVER)   | used by servers to connect |      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
+[SERVICES](SERVICES) |alias for sending messages to chanserv/nickserv|      |   |   |   |   |   |   |   |   |   |
+[SESSION](SESSION)  |                |      |   |   |   |   |   |   |   |   |   |
+[SETCOLOR](SETCOLOR) |                |      |   |   |   |   |   |   |   |   |   |
+[SGF](SGF)      |                |      |   |   |   |   |   |   |   |   |   |
+[SILENCE](SILENCE)  |                |      |   |   |   |   |   |   |   |   |   |
+[SMODE](SMODE)    |                |      |   |   |   |   |   |   |   |   |   |
+[SQLINE](SQLINE)   |                |      |   |   |   |   |   |   |   |   |   |
+[SQUIT](SQUIT) *   |                |      |   |   |   |   |   |   |   |   |   |
+[STATS](STATS)    |                |      |   |   |   |   |   |   |   |   |   |
+[STATSERV](STATSERV) |                |      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
+[SUMMON](SUMMON)   |                |      |   |   |   |   |   |   |   |   |   |
+[SVS2MODE](SVS2MODE) |                |      |   |   |   |   |   |   |   |   |   | 
+[SVSJOIN](SVSJOIN)  |                |      |   |   |   |   |   |   |   |   |   |
+[SVSFLINE](SVSFLINE) |                |      |   |   |   |   |   |   |   |   |   |
+[SVSKILL](SVSKILL)  |                |      |   |   |   |   |   |   |   |   |   |
+[SVSMODE](SVSMODE)  |                |      |   |   |   |   |   |   |   |   |   |
+[SVSNICK](SVSNICK)  |                |      |   |   |   |   |   |   |   |   |   |
+[SVSPART](SVSPART)  |                |      |   |   |   |   |   |   |   |   |   |
+[SVSUNBAN](SVSUNBAN) |                |      |   |   |   |   |   |   |   |   |   |
+[SWHOIS](SWHOIS)   |set/change swhois|      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
+[TIME](TIME)     |                |      |   |   |   |   |   |   |   |   |   |
+[TKL](TKL)      | Service function for timed *:lines  |      |   |   |   |   |   |   |   |   |   |
+[TLINE](TLINE)    |                |      |   |   |   |   |   |   |   |   |   |
+[TLSINFO](TLSINFO)  |                |      |   |   |   |   |   |   |   |   |   |
+[TOPIC](TOPIC)  *  |  set topic of a channel |      |   |   |   |   |   |   |   |   |   |
+[TRACE](TRACE)    |                |      |   |   |   |   |   |   |   |   |   |
+[TSCTL](TSCTL)    |                |      |   |   |   |   |   |   |   |   |   |
+[UNSQLINE](UNSQLINE) |                |      |   |   |   |   |   |   |   |   |   |
+[USER](USER)     | tells the ircd who you are |      |   |   |   |   |   |   |   |   |   |
+[USERHOST](USERHOST) | returns the userhost |      |   |   |   |   |   |   |   |   |   |
+**command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
+[USERS](USERS)    |                |      |   |   |   |   |   |   |   |   |   |
+[VERSION](VERSION)  |                |      |   |   |   |   |   |   |   |   |   |
+[WALLOPS](WALLOPS)  | send notice to +w users |      |   |   |   |   |   |   |   |   |   |
+[WATCH](WATCH)    | notify list |      |   |   |   |   |   |   |   |   |   |
 [WEBIRC](WEBIRC)   |                |
 [WHO](WHO)      | list users | users
 [WHOIS](WHOIS)    | show some information about an user | users
