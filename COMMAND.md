@@ -1,6 +1,7 @@
 ### Overview of known euircd commands
-* unr = unregistered; u = user; Serv = server; D = developer; S = service; Z = agent; N = netadmin; a = services admin; A = server administrator; o = global irc operator; O = local irc operator
-* (l) = local; (a) = any server
+* **unr** = unregistered; **u** = user; **Serv** = server; **D** = developer; **S** = service; **Z** = agent; **N** = netadmin; **a** = services admin; **A** = server administrator; **o** = global irc operator; **O** = local irc operator
+* **(l)** = local; **(a)** = any server
+* **(%)** = channel half op; **(@)** = channel op; **(!)** = channel admin 
 
 command  |   descr                                 |  unr | u | O | o | A | a | N | Z | S | D | Serv   
 ---------|-----------------------------------------|------|---|---|---|---|---|---|---|---|---|---
@@ -12,14 +13,14 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [CHANSERV](SERVICES) | alias for sending messages to chanserv                                        |      |x  |   |   |   |   |   |   |   |   |
 [CHGHOST](CHGHOST)  | change your host                             |      |   |   |x  |   |   |   |   |   |   |
 [CHGIDENT](CHGIDENT) | change your ident                             |      |   |   |x  |   |   |   |   |   |   |
-[CLOSE](CLOSE)    |                                |      |   |   |   |   |   |   |   |   |   |
-[COMMUNITY](COMMUNITY) |                           |      |   |   |   |   |   |   |   |   |   | 
+[CLOSE](CLOSE)    |                                |      |   |   |x(l)   |   |   |   |   |   |   |
+[COMMUNITY](COMMUNITY) |                           |      |x   |   |   |   |   |   |   |   |   | 
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[CONNECT](CONNECT)  |connect a (remote) server to the network |      |   |   |   |   |   |   |   |   |   |
-[CS](SERVICES)       | alias for sending messages to chanserv                                        |      |   |   |   |   |   |   |   |   |   |
-[DIE](DIE)      | stop ircd process |      |   |   |   |   |   |   |   |   |   |
+[CONNECT](CONNECT)  |connect a (remote) server to the network |      |   |x(l)   |x(a)   |   |   |   |   |   |   |
+[CS](SERVICES)       | alias for sending messages to chanserv                                        |      |x   |   |   |   |   |   |   |   |   |
+[DIE](DIE)      | stop ircd process |      |   |x(l)|x(l)|   |   |   |   |   |   |
 [DNS](DNS)      | dns resolving |      |   |   |   |   |   |   |   |   |   |
-[ERROR](ERROR)   * |                               |      |   |   |   |   |   |   |   |   |   |
+[ERROR](ERROR)   * |                               |      |x   |   |   |   |   |   |   |   |   |
 [GLINE](TKL)    |ban a host from the network       |      |   |   |   |   |   |   |   |   |   |
 [GLOBOPS](GLOBOPS)  | write globops message |      |   |   |   |   |   |   |   |   |   |
 [GZLINE](TKL)   |ban an ip from the network        |      |   |   |   |   |   |   |   |   |   |
