@@ -49,38 +49,38 @@ command  |   descr                                 |  unr | u | O | o | A | a | 
 [MEMOSERV](SERVICES) |alias for sending messages to memoserv|      |x   |   |   |   |   |   |   |   |   |
 [MKPASSWD](MKPASSWD) |                             |      |   |x   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[MODE](MODE) *    | set modes |      |   |   |   |   |   |   |   |   |   |
-[MOTD](MOTD)     |                |      |   |   |   |   |   |   |   |   |   |
-[MS](SERVICES)       | alias for sending messages to memoserv|      |   |   |   |   |   |   |   |   |   |
-[NAMES](NAMES)    | list users on a channel|      |   |   |   |   |   |   |   |   |   |
-[NETINFO](NETINFO)  |                |      |   |   |   |   |   |   |   |   |   |
-[NICK](NICK) * | set nickname |      |   |   |   |   |   |   |   |   |   |
-[NICKSERV](SERVICES) |alias for sending messages to nickserv|      |   |   |   |   |   |   |   |   |   |
-[NJOIN](NJOIN)    |                |      |   |   |   |   |   |   |   |   |   |
-[NOTICE](NOTICE) *  | send messages |      |   |   |   |   |   |   |   |   |   |
-[NS](SERVICES) |alias for sending messages to nickserv|      |   |   |   |   |   |   |   |   |   |
+[MODE](MODE) *    | set modes                      |      |x   |   |   |   |   |   |   |   |   |
+[MOTD](MOTD)     |                                 |      |x   |   |   |   |   |   |   |   |   |
+[MS](SERVICES)       | alias for sending messages to memoserv|      |x   |   |   |   |   |   |   |   |   |
+[NAMES](NAMES)    | list users on a channel        |      |x   |   |   |   |   |   |   |   |   |
+[NETINFO](NETINFO)  |                              |      |   |   |   |   |   |   |   |   |   |
+[NICK](NICK) * | set nickname                      |x      |   |   |   |   |   |   |   |   |   |
+[NICKSERV](SERVICES) |alias for sending messages to nickserv|      |x   |   |   |   |   |   |   |   |   |
+[NJOIN](NJOIN)    |                                |      |   |   |   |   |   |   |   |   |   |x
+[NOTICE](NOTICE) *  | send messages                |      |x   |   |   |   |   |   |   |   |   |
+[NS](SERVICES) |alias for sending messages to nickserv|      |x   |   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[OPER](OPER)     |                |      |   |   |   |   |   |   |   |   |   |
-[OPERMOTD](OPERMOTD) |                |      |   |   |   |   |   |   |   |   |   |
-[OPERSERV](SERVICES) |alias for sending messages to operserv|      |   |   |   |   |   |   |   |   |   |
-[PART](PART)   *  | leave a channel  |      |   |   |   |   |   |   |   |   |   |
-[PASS](PASS)     |                |      |   |   |   |   |   |   |   |   |   |
-[PING](PING)     | ping user / server |      |   |   |   |   |   |   |   |   |   |
-[PONG](PONG)     | response to ping |      |   |   |   |   |   |   |   |   |   |
-[PRIVMSG](PRIVMSG) * | send messages  |      |   |   |   |   |   |   |   |   |   |
-[PROTOCTL](PROTOCTL) | tells the ircd what the client supports |      |   |   |   |   |   |   |   |   |   |
-[QUIT](QUIT)  *   | disconnects you from irc |      |   |   |   |   |   |   |   |   |   |
+[OPER](OPER)     |                                 |      |x   |   |   |   |   |   |   |   |   |
+[OPERMOTD](OPERMOTD) |                             |      |   |x   |x   |   |   |   |   |   |   |
+[OPERSERV](SERVICES) |alias for sending messages to operserv|      |   |   |x   |   |   |   |   |   |   |
+[PART](PART)   *  | leave a channel                |      |x   |   |   |   |   |   |   |   |   |
+[PASS](PASS)     |                                 |      |x   |   |   |   |   |   |   |   |   |
+[PING](PING)     | ping user / server              |      |x   |   |   |   |   |   |   |   |   |
+[PONG](PONG)     | response to ping                |x      |   |   |   |   |   |   |   |   |   |
+[PRIVMSG](PRIVMSG) * | send messages               |      |x   |   |   |   |   |   |   |   |   |
+[PROTOCTL](PROTOCTL) | tells the ircd what the client supports |x      |   |   |   |   |   |   |   |   |   |
+[QUIT](QUIT)  *   | disconnects you from irc       |      |x   |   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
-[REHASH](REHASH)   |                |      |   |   |   |   |   |   |   |   |   | 
-[RESTART](RESTART)  |                |      |   |   |   |   |   |   |   |   |   |
-[RULES](RULES)    |                |      |   |   |   |   |   |   |   |   |   |
+[REHASH](REHASH)   |                               |      |   |x(l)   |x(l)   |   |   |x(a)   |   |   |   |x(a) 
+[RESTART](RESTART)  |                              |      |   |   |   |   |   |   |   |   |   |
+[RULES](RULES)    |                                |      |   |   |   |   |   |   |   |   |   |
 [SAJOIN](SAJOIN)   |force an user to join a channel|      |   |   |   |   |   |   |   |   |   |
-[SAMODE](SAMODE)   |                |      |   |   |   |   |   |   |   |   |   |
-[SDESC](SDESC)    |                |      |   |   |   |   |   |   |   |   |   |
-[SETHOST](SETHOST)  |change host|      |   |   |   |   |   |   |   |   |   |
-[SETIDENT](SETIDENT) |change ident|      |   |   |   |   |   |   |   |   |   |
-[SETNAME](SETNAME)  |change real name|      |   |   |   |   |   |   |   |   |   |
-[SERVER](SERVER)   | used by servers to connect |      |   |   |   |   |   |   |   |   |   |
+[SAMODE](SAMODE)   |                               |      |   |   |   |   |   |   |   |   |   |
+[SDESC](SDESC)    |                                |      |   |   |   |   |   |   |   |   |   |
+[SETHOST](SETHOST)  |change host                   |      |   |   |   |   |   |   |   |   |   |
+[SETIDENT](SETIDENT) |change ident                 |      |   |   |   |   |   |   |   |   |   |
+[SETNAME](SETNAME)  |change real name              |      |   |   |   |   |   |   |   |   |   |
+[SERVER](SERVER)   | used by servers to connect    |      |   |   |   |   |   |   |   |   |   |
 **command** | **descr** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**
 [SERVICES](SERVICES) |alias for sending messages to chanserv/nickserv|      |   |   |   |   |   |   |   |   |   |
 [SESSION](SESSION)  |                |      |   |   |   |   |   |   |   |   |   |
