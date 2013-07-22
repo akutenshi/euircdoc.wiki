@@ -20,5 +20,5 @@ CO                | +owhsAC |`<nick> (<user>@<host>)` `is now a co administrator
 NO                | +owhsN | `<nick> (<user>@<host>)` `is now a network administrator (N)`
 H                 | additional flag to set an operhost like `@ircop.euirc.net` |
 W                 | +W
-D                 | +1 | /[TKL](TKL), 
+D                 | +1 |
   
