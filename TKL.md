@@ -10,7 +10,7 @@ token   | BD
 * You may add/remove **G:lines, Z:lines, z:lines** and **klines** to/from servers RAM. These lines are temporary. Put simply, the server does not remember these lines but get glines and gzlines from other servers on the network after reboot. **These lines prevent matching users from connecting to IRC.**  
 * You also may add **Q:lines** and **D:lines** via this command.
 
-* If you are any kind of oper (global or local oper), you may show some stats from global lines like g:lines (G), Z:lines (Z), Q:lines (Q), local z:lines (z), local k:lines (k) and D:lines (D). The reply is similar to /[STATS](STATS) command, but does not send any notices to &channels. Command is `/TKL ? <type>`
+* If you are any kind of oper (global or local oper), you may show some stats from global lines like g:lines (G), Z:lines (Z), Q:lines (Q), local z:lines (z), local k:lines (k) and D:lines (D). The reply is similar to /[STATS](STATS) command, but does not send any notices to &channels. Command is `/TKL ? <type>`. Leave '<type>' blanc for getting a reply of all G,Z,Q and D lines.
 
 ### types
 * All of these types call the function m_tkl_ui
