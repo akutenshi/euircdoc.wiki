@@ -120,7 +120,7 @@ command  |   description                           |  unr | u | O | o | A | a | 
 [WALLOPS](WALLOPS)  | send notice to +w users      |      |    |x   |x   |   |   |   |   |   |   |
 [WATCH](WATCH)    | maintains your notify list     |      |x   |   |   |   |   |   |   |   |   |
 [WEBIRC](WEBIRC)   | webirc clients tell the ircd that they are webirc |x      |   |   |   |   |   |   |   |   |   |
-[WHO](WHO)      | list users                       |      |(x) |x   |x   |   |   |   |   |   |   |
+[WHO](WHO)      | list users                       |      |x |   |   |   |   |   |   |   |   |
 [WHOIS](WHOIS)    | show some information about an user |      |x   |   |   |   |   |   |   |   |   |
-[WHOWAS](WHOWAS)   | show information about last userhost etc.|      |(x)   |x   |x   |   |   |   |   |   |   |
+[WHOWAS](WHOWAS)   | show information about last userhost etc.|      |x   |   |   |   |   |   |   |   |   |
 [ZLINE](TKL)    |ban an ip from the server         |      |   |x   |x   |   |   |   |   |   |   |
