@@ -83,15 +83,15 @@ command  |   description                           |  unr | u | O | o | A | a | 
 [SERVER](SERVER)   | used by servers to connect    |x      |   |   |   |   |   |   |   |   |   |
 **command** | **description** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv** | **U**
 [SERVICES](SERVICES) |alias for sending messages to chanserv/nickserv|      |x   |   |   |   |   |   |   |   |   |
-[SESSION](SESSION)  |                |      |   |   |x   |   |   |   |   |   |   |
-[SETCOLOR](SETCOLOR) |                |      |x   |   |   |   |   |   |   |   |   |
-[SGF](SGF)      |                |      |   |   |   |   |   |   |   |x   |   |x
-[SILENCE](SILENCE)  |                |      |x   |   |   |   |   |   |   |   |   |
-[SMODE](SMODE)    |                |      |   |   |   |   |   |   |   |   |   |x
-[SQLINE](SQLINE)   |                |      |   |   |   |   |   |   |   |   |   |
-[SQUIT](SQUIT) *   |                |      |   |   |   |   |   |   |   |   |   |
-[STATS](STATS)    |                |      |   |   |   |   |   |   |   |   |   |
-[STATSERV](STATSERV) |                |      |   |   |   |   |   |   |   |   |   |
+[SESSION](SESSION)  |                               |      |   |   |x   |   |   |   |   |   |   |
+[SETCOLOR](SETCOLOR) | set a html color             |      |x   |   |   |   |   |   |   |   |   |
+[SGF](SGF)      |                                   |      |   |   |   |   |   |   |   |x   |   |x
+[SILENCE](SILENCE)  | silence an user               |      |x   |   |   |   |   |   |   |   |   |
+[SMODE](SMODE)    |                                 |      |   |   |   |   |   |   |   |   |   |x
+[SQLINE](SQLINE)   |                                |      |   |   |   |   |   |   |   |   |   |x
+[SQUIT](SQUIT) *   |disconnect a server from network|      |   |x   |x   |   |   |   |   |   |   |
+[STATS](STATS)    | show some statistics            |      |x   |   |   |   |   |   |   |   |   |
+[STATSERV](SERVICES) | alias for sending messages to statsserv|      |x   |   |   |   |   |   |   |   |   |
 **command** | **description** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**| **U**
 [SUMMON](SUMMON)   |                |      |   |   |   |   |   |   |   |   |   |
 [SVS2MODE](SVS2MODE) |                |      |   |   |   |   |   |   |   |   |   | 
