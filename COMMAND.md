@@ -6,15 +6,15 @@
 command  |   description                           |  unr | u | O | o | A | a | N | Z | S | D | Serv | U  
 ---------|-----------------------------------------|------|---|---|---|---|---|---|---|---|---|------|---
 [ADMIN](ADMIN)    |show servers admin              |      |x  |   |   |   |   |   |   |   |   |      
-[ADDLINE](ADDLINE)  |add line to config            |      |   |   |x  |   |x  |   |   |   |   |
+[ADDLINE](ADDLINE)  |add line to config            |      |   |   |   |x   |  |x   |   |   |   |
 [AWAY](AWAY)     | mark user as being away         |      |x  |   |   |   |   |   |   |   |   |
 [BOTMOTD](BOTMOTD) |show bot message of the day    |      |x  |   |   |   |   |   |   |   |   |
-[CAP](CAP)      | capabilities...                  |      |x  |   |   |   |   |   |   |   |   |
+[CAP](CAP)      | capabilities...                  |x      |  |   |   |   |   |   |   |   |   |
 [CHANSERV](SERVICES) | alias for sending messages to chanserv                                        |      |x  |   |   |   |   |   |   |   |   |
 [CHGHOST](CHGHOST)  | change users host             |      |   |   |   |x   |   |x   |   |   |   |
 [CHGIDENT](CHGIDENT) | change users ident           |      |   |   |   | x  |   |x   |   |   |   |
 [CLOSE](CLOSE)    |                                |      |   |   |x(l)   |   |   |   |   |   |   |
-[COMMUNITY](COMMUNITY) |                           |      |x   |   |   |   |   |   |   |   |   | 
+[COMMUNITY](COMMUNITY) |                           |x      |   |   |   |   |   |   |   |   |   | 
 **command** | **description** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**| **U**
 [CONNECT](CONNECT)  |connect a (remote) server to the network |      |   |x(l)   |x(a)   |   |   |   |   |   |   |
 [CS](SERVICES)       | alias for sending messages to chanserv                                        |      |x   |   |   |   |   |   |   |   |   |
@@ -23,7 +23,7 @@ command  |   description                           |  unr | u | O | o | A | a | 
 [ERROR](ERROR)   * |                               |      |x   |   |   |   |   |   |   |   |   |
 [GLINE](TKL)    |ban a host from the network       |      |  |x   |x   |   |   |   |   |   |   |
 [GLOBOPS](GLOBOPS)  | write globops message |      |   |   |   |   |   |   |   |   |   |
-[GZLINE](TKL)   |ban an ip from the network        |      |   |x   |x   |   |   |   |   |   |   |
+[GZLINE](TKL)   |ban an ip from the network        |      |   |   |x   |   |   |   |   |   |   |
 [HASH](HASH)     |                                 |      |   |   |x   |   |   |   |   |   |   |x
 [HELPSERV](SERVICES) |                             |      |x   |   |   |   |   |   |   |   |   |
 **command** | **description** | **unr** | **u** | **O** | **o** | **A** | **a** | **N** | **Z** | **S** | **D** | **Serv**| **U**
@@ -42,7 +42,7 @@ command  |   description                           |  unr | u | O | o | A | a | 
 [LICENSE](LICENSE)  |                              |      |x   |   |   |   |   |   |   |   |   |
 [LINKS](LINKS)    |                                |      |x   |   |   |   |   |   |   |   |   | 
 [LIST](LIST)     | list channels                   |      |x   |   |   |   |   |   |   |   |   | 
-[LOCOPS](LOCOPS)   |                               |      |x   |   |   |   |   |   |   |   |   |
+[LOCOPS](LOCOPS)   |                               |      |    |x   |x   |   |   |   |   |   |   |
 [LUSERS](LUSERS)   |                               |      |x   |   |   |   |   |   |   |   |   | 
 [MAN](MAN)      |                                  |      |x   |   |   |   |   |   |   |   |   |
 [MAP](MAP)      |                                  |      |x   |   |   |   |   |   |   |   |   |
@@ -53,7 +53,7 @@ command  |   description                           |  unr | u | O | o | A | a | 
 [MOTD](MOTD)     |                                 |      |x  |   |   |   |   |   |   |   |   |
 [MS](SERVICES)       | alias for sending messages to memoserv|      |x   |   |   |   |   |   |   |   |   |
 [NAMES](NAMES)    | list users on a channel        |      |x  |   |   |   |   |   |   |   |   |
-[NETINFO](NETINFO)  |                              |      |   |   |   |   |   |   |   |   |   |
+[NETINFO](NETINFO)  |                              |      |   |   |   |   |   |   |   |   |   |x
 [NICK](NICK) * | set nickname                      |x     |   |   |   |   |   |   |   |   |   |
 [NICKSERV](SERVICES) |alias for sending messages to nickserv|      |x   |   |   |   |   |   |   |   |   |
 [NJOIN](NJOIN)    |                                |      |   |   |   |   |   |   |   |   |   |x
@@ -64,7 +64,7 @@ command  |   description                           |  unr | u | O | o | A | a | 
 [OPERMOTD](OPERMOTD) |                             |      |   |x   |x   |   |   |   |   |   |   |
 [OPERSERV](SERVICES) |alias for sending messages to operserv|      |   |   |x   |   |   |   |   |   |   |
 [PART](PART)   *  | leave a channel                |      |x  |   |   |   |   |   |   |   |   |
-[PASS](PASS)     |                                 |      |x  |   |   |   |   |   |   |   |   |
+[PASS](PASS)     |                                 |x      |  |   |   |   |   |   |   |   |   |
 [PING](PING)     | ping user / server              |      |x  |   |   |   |   |   |   |   |   |
 [PONG](PONG)     | response to ping                |x     |   |   |   |   |   |   |   |   |   |
 [PRIVMSG](PRIVMSG) * | send messages               |      |x  |   |   |   |   |   |   |   |   |
