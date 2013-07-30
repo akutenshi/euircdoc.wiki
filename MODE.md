@@ -45,7 +45,7 @@ v    | add:`/mode <#channel> +v <nick>`  remove:`/mode <#channel> -v <nick>` | G
 w    | add:`/mode <#channel> +w <word>`  remove:`/mode <#channel> -w <word>`  list:`/mode <#channel> w` | Add/remove a <word> to/from the channels badword list (+W needed). You can use wildcards `?` (one char) and `*` (unlimited number of chars). E.g.: *word* will match every message, that contains "word", like "Mighty s**word**s are cool". Regardless to that Channel owner, admin and ops can send messages even with a badword matched entry. | o
 x    |  |   |
 A    | see [SAMODE](SAMODE) | Set the channel admin-only. Only users with usermode A,N,C or a set can join. | N
-B  | add:`/mode <#channel> +B <#channel2>`  remove:`/mode <#channel> -B` | Add a ban forwarding channel to the channel. Users who are banned will be forwarded to this channel. | q
+B  | add:`/mode <#channel> +B <#channel2>`  remove:`/mode <#channel> -B` | Add a ban forwarding channel to the channel. Users who are banned will be forwarded to this channel. You need channel admin (!) or channel owner (*) privileges on target channel. | q
 C    | add:`/mode <#channel> +C`  remove:`/mode <#channel> -C` | If this mode is set channel CTCP is forbidden. | o
 H    | add:`/mode <#channel> +H`  remove:`/mode <#channel> -H` | If this mode is set invisible join is not allowed. You can not perform a /[join](JOIN) -i | O
 I    | add:`/mode <#channel> +I <nick!user@host>`  remove:`/mode <#channel> -I <nick!user@host>` | Add/remove an entry on channels invite list. User matching these entries can join the channel with mode +i is set without prior invited via /invite | h
