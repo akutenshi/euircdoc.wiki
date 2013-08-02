@@ -1,7 +1,7 @@
 ### Overview of known euircd commands
 * **unr** = unregistered; **u** = user; **Serv** = server; **D** = developer; **S** = service; **Z** = agent; **N** = netadmin; **a** = services admin; **A** = server administrator; **o** = global irc operator; **O** = local irc operator; **U** = Uline
 * **(l)** = local; **(a)** = any server
-* **(%)** = channel half op; **(@)** = channel op; **(!)** = channel admin 
+* **(%)** = user need at least channel half op
 
 command  |   description                           |  unr | u | O | o | A | a | N | Z | S | D | Serv | U  
 ---------|-----------------------------------------|------|---|---|---|---|---|---|---|---|---|------|---
