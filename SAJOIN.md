@@ -1,6 +1,6 @@
 command | `/sajoin <nick> <#channel>`
 --------|---------------------------
-function| m_sajoin (channel.c)
+function| m_sajoin ([channel.c](https://github.com/akutenshi/euircd/blob/master/euircd/channel.c#L2235))
 token   | AY
 
 ### description
