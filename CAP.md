@@ -1,6 +1,6 @@
 command | `/cap <parameters>`
 --------|--------------------
-function| m_cap (s_serv.c)
+function| m_cap ([s_serv.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_serv.c#L2529))
 token   | BT
 
 ### description
