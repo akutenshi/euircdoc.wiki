@@ -1,6 +1,6 @@
 command | `/addline <parameter>`
 --------|------------------------
-function| m_addline (s_serv.c)
+function| m_addline ([s_serv.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_serv.c#L1910))
 token   | z
 
 ### description
