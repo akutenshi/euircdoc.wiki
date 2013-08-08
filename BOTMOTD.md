@@ -1,6 +1,6 @@
 command | `/botmotd <server>`
 --------|----------
-function| m_botmotd (s_serv.c)
+function| m_botmotd ([s_serv.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_serv.c#L2529))
 token   | BF
 
 ### description
@@ -11,4 +11,3 @@ token   | BF
  * `- <server> Bot Message of the Day -`
  * `content from bot.motd`
  * `End of /BOTMOTD command.`
-
