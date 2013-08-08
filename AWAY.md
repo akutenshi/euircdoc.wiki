@@ -1,6 +1,6 @@
 command | `/away <comment>`
 --------|------------------
-function| m_away (s_user.c)
+function| m_away ([s_user.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_user.c#L2666))
 token   | 6
 
 ### description
