@@ -32,11 +32,10 @@ token    | l
 
 command | `/services <parameters>` 
 ---------|-----------------------
-function | m_services (s_user.c)
+function | m_services ([s_user.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_user.c#L1796))
 token    | m
 
 * If the first `<parameter>` starts with # (channel name) then it calls the function m_chanserv, otherwise it calls m_nickserv
 * If there is no second parameter, it also calls m_nickserv
 * If the first `<parameter>` is "help" the user in instructed to use /cs, /ns or /ms HELP for the help he needs.
-
 
