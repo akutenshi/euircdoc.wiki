@@ -4,22 +4,22 @@
 
 command | `/chanserv <parameters>` or `/cs <parameters>`
 ---------|-----------------------
-function | m_chanserv (s_user.c)
+function | m_chanserv ([s_user.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_serv.c#L2529))
 token    | j
 
 command | `/nickserv <parameters>` or `/ns <parameters>`
 ---------|-----------------------
-function | m_nickserv (s_user.c)
+function | m_nickserv ([s_user.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_user.c#L1673))
 token    | i
 
 command | `/operserv <parameters>`
 ---------|-----------------------
-function | m_operserv (s_user.c)
+function | m_operserv ([s_user.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_user.c#L1692))
 token    | k
 
 command | `/memoserv <parameters>` or `/ms <parameters>`
 ---------|-----------------------
-function | m_memoserv (s_user.c)
+function | m_memoserv ([s_user.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_user.c#L1654))
 token    | l
 
 ### numeric replies
@@ -38,6 +38,5 @@ token    | m
 * If the first `<parameter>` starts with # (channel name) then it calls the function m_chanserv, otherwise it calls m_nickserv
 * If there is no second parameter, it also calls m_nickserv
 * If the first `<parameter>` is "help" the user in instructed to use /cs, /ns or /ms HELP for the help he needs.
-
 
 
