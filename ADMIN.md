@@ -1,6 +1,6 @@
 command | `/admin <server>`
 --------|------------------
-function| m_admin (s_serv.c)
+function| m_admin ([s_serv.c](https://github.com/akutenshi/euircd/blob/master/euircd/s_serv.c#L2038))
 token   | @
 
 ### description
