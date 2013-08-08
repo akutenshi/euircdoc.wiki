@@ -5,8 +5,8 @@ token   | G
 
 ### description
 * sets various modeflags for nick or channel
-* you can set a modeflag by using + and remove it by using -
-* you can show channel mode list by using the modeflag without + or -. When you are not a services admin you must be on the channel to use this -> e.g. `/mode #channel b` shows ban list
+* you may set a modeflag by using + and remove it by using -
+* you may show channel mode list by using the modeflag without + or -. When you are not a services admin, you must be on the channel to use this -> e.g. `/mode #channel b` shows ban list
 * the permission to set various modes depends on your status on the network/channel etc.
 * does not every time return an error when you have not the right privileges to set a mode 
 
@@ -87,7 +87,7 @@ NOTE: "set" means who can set the mode. "Unset" means who can unset the mode.
 mode | command | description  |  set  | unset
 -----|---------|--------------|-------|-----
 1    | remove:`/mode <nick> -1` | Marks user as a developer on euIRCnet. Add line to /whois `<nick> is a Developer on euIRCnet`. See /[OPER](OPER) for further information. This mode sets additionally +Owhs | S | y 
-a    | remove:'/mode <nick> -a' | Marks user as a servicesadmin. Add line to /whois `<nick> is a Services Administrator on euIRCnet` | S | y
+a    | remove:`/mode <nick> -a` | Marks user as a servicesadmin. Add line to /[whois](whois) `<nick> is a Services Administrator on euIRCnet` | S | y
 c    | add:`/mode <nick> +c`  remove:`/mode <nick> -c` | Set compatibility mode. Displays prefixes for admin (!) and founder (*) as @. | y | y
 d    | add:`/mode <nick> +d`  remove:`/mode <nick> -d` | Set deaf mode. With this mode set you do not receive channel messages | y | y
 h    | add:`/mode <nick> +h`  remove:`/mode <nick> -h` | Marks you as a help operator. Add lines to /whois `<nick> is available for help` (only shown if not [away](AWAY)) and `<nick> is a Help Operator on euIRCnet` | O | y
