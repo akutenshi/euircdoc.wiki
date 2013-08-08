@@ -82,7 +82,7 @@ permissions:
 * S - server 
 * C - communitymanager 
 
-NOTE: "set" means who can set the mode. "Unset" means who can unset the mode.
+NOTE: "set" means who may set the mode. "Unset" means who may unset the mode.
 
 mode | command | description  |  set  | unset
 -----|---------|--------------|-------|-----
