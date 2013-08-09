@@ -10,7 +10,7 @@ token   | AL
 * There are some error replies:
  * Parameters are < 2: `*** /ChgHost syntax is /ChgHost <nick> <newhost>`
  * Second parameter has less than 1 char: `*** Write atleast something to change the host to!`
- * Second parameter has more chars than the max allowed host lengh (defined in [ircdconfig.h](https://github.com/akutenshi/euircd/blob/master/include/ircdconfig.h)) `*** ChgHost Error: Too long hostname!!`
+ * Second parameter has more chars than the max allowed host lengh (defined in [ircdconfig.h](https://github.com/akutenshi/euircd/blob/master/include/ircdconfig.h) (HOSTLEN)) `*** ChgHost Error: Too long hostname!!`
  * Same rules for all hostnames: `*** /ChgHost Error: A hostname may contain a-z, A-Z, 0-9, '-' & '.' - Please only use them`
 
 ### numeric replies
