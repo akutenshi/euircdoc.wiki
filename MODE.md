@@ -7,7 +7,7 @@ token   | G
 * sets various modeflags for nick or channel
 * you may set a modeflag by using + and remove it by using -
 * you may show channel mode list by using the modeflag without + or -. When you are not a services admin, you must be on the channel to use this -> e.g. `/mode #channel b` shows ban list
-* the permission to set various modes depends on your status on the network/channel etc.
+* the permission to set various modes depends on your status on the network/channel etc. **Anyway ... servers have permission for all modes**
 * does not every time return an error when you have not the right privileges to set a mode 
 
 ### channelmodes  
