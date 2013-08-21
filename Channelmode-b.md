@@ -1,4 +1,3 @@
-### Channelmode **b**
 
 * Syntax: `/mode <#channel> +b nick!user@host` 
 * nick, user and host may be a wildcard. Use * for any number of chars (including 0) and ? for exactly 1 char
