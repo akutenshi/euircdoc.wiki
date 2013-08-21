@@ -5,4 +5,5 @@
 * they are not able to (re)join the channel, except ...
  * they are additionally invited (match an invite mask) -> chmode +I
  * they forced a join ([join](join) -f)
-* they are not able to change their nickname via /[nick](nick)
+* they are not able to change their nickname via /[nick](nick) while on this channel
+ * Return error: `Cannot change nickname while on <#channel>`
