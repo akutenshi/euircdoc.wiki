@@ -4,7 +4,7 @@ function| m_botmotd ([s_serv.c](https://github.com/akutenshi/euircd/blob/master/
 token   | BF
 
 ### description
-* Returns the bot message of the day (motd) from `<server>` of, if not given, from the server you are connected to.
+* Returns the bot message of the day (motd) from `<server>` or, if not given, from the server you are connected to.
 * Reads the content from bot.motd
 * Returns an error when no bot.motd found: `BOTMOTD File not found`
 * Output:
