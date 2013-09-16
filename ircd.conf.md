@@ -14,7 +14,8 @@ I      | `I:IP-address-mask:optional password:domain-mask::connection class (opt
  | What clients are allowed to connect to this server? Additionally, they define what connection class (defined by Y-lines) the client is placed in. You may leave the password field blank.  
 O/o    | `O:ident@hostname:password:nickname:access flags:connection class` `o:ident@hostname:password:nickname:access flags:connection class`
  | Defines global(O) and local(o) operator lines. ident@host defines the hostmask the user should match for using this oline. Set a * for allowing any host. Password can be a RSA1 hash only, tls only or RSA1&tls combined. The nickname is the nickname you have to give along with /[oper](OPER) command. It may but does not have to match your current nickname on irc. The access flags define the modes you will get via /[oper](OPER) command. The connection class is as specified in the Y-lines. Example for a global o:line with RSA1 and tls combined password: `O:*:{tls.cn+sha1}email,hash:nick:flags:class`
-C/N | |
+C/N | 
+  | C/N-lines are connections to other servers. The C-line defines what servers your server can connect to and the N-line defines what servers your server allows incoming connections from. They must be used in pairs. The port is used to identify which port your server will try to connect to automatically. The connection class is numeric, and defined in the Y-lines.
 
 
 
