@@ -5,16 +5,15 @@ token   | H
 
 ### description
 * Kicks an user from a channel.
-* Only channel half operators, operators, admin, founder, oper, server and ulined services can use this command.
-* You can kick more than one user from more than one channel at the same time. -> e.g. /kick #channel1,#channel2 user1,user2 -> kicks user1 and 2 from #channel1 and 2
-* You must be at least channel halfop, oper or an ulined service to kick users from channel.
-* When no `<parameter>` is given your nick will be taken instead.
+* Only channel half operators, operators, admin, founder, oper, server and ulined services may use this command.
+* You may kick more than one user from more than one channel at the same time. -> e.g. /kick #channel1,#channel2 user1,user2 -> kicks user1 and 2 from #channel1 and 2
+* When no `<nick>` is given your nick will be taken instead. ;)
 * You cannot kick someone 
  * while your connection is restricted (u[mode](MODE#usermodes) +R)
  * on a +Y (ch[mode](MODE#channelmodes) channel unless you are a netadmin or ulined service. -> `*** You cannot kick people on <#channel>`
  * who has joined a channel invisible (/[join](JOIN) -i)
  * who has u[mode](MODE#usermodes) +q (kick protected) set
-* If an oper kicks an user from a channel while he has not at least channel halfoperator privileges on the channel, a message will send to &OPERMODES: `OperKick [<nick> @ <#channel> -> <targetnick> (<reason>)]`
+* If an oper kicks an user from a channel while he has not at least channel halfoperator privileges on that channel, a message will be send to &OPERMODES: `OperKick [<nick> @ <#channel> -> <targetnick> (<reason>)]`
 * Sends you a notice `:*** Invisible: %s tried to kick you from channel %s (%s)` if you are invisible (/[join](JOIN) -i) on the channel and someone tries to kick you.
 * Sends you a notice `:*** Cannot kick <nick> from channel <#channel> (usermode +q)`, if you try to kick a protected user ([umode](MODE#usermodes) +q) and you are not a netadmin.
 
