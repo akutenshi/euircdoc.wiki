@@ -73,14 +73,14 @@ Adds user1 and 2 to channel admin list, removes user3 from channel admin list, a
 --------------------------------------------------------------------------------------------------------
 
 ### usermodes
-* Via /mode you only may set mode flags for your own nick independently of what target nick you give.  
+* Via /mode you only may set mode flags for your own nick regardless of the specified nick argument.
 
 permissions:  
 * y - user
 * O - (local) oper
 * s - services
 * S - server 
-* C - communitymanager 
+* C - community manager 
 
 NOTE: "set" means who may set the mode. "Unset" means who may unset the mode.
 
@@ -117,11 +117,11 @@ U    | | Marks you as being a community member. This mode flag can not be remove
 W    | add:`/mode <nick> +W`  remove:`/mode <nick> -W` | With this mode flag set you get a notice when someone does a /[whois](WHOIS) or /[who](WHO) on you. You can add/remove this mode flag while any of these mode flags are set: o, O, h | O | O 
 Z    | | This mode flag marks network services (e.g. spamscanner). Can /[join](JOIN) as many channels as it wants. Compared with +S it adds line to /[whois](WHOIS): `<nick> is a Network Service on euIRCnet` | S | S
 
-* oper modes, which add a line to /[whois](WHOIS) output, will replace their corresponding line in ascending order. E.g.: umode +oA -> whois: `<nick> is a Server Administrator on euIRCnet`  
+* oper modes: only the highest privilege level is displayed in whois. E.g.: umode +oA -> whois: `<nick> is a Server Administrator on euIRCnet`  
 Order is: h <- O <- o <- A <- C <- a <- N <- S&Z
 
 #### dependencies
-Some user modes have dependencies from other user modes. That means when you unset the basic mode the server automatically remove the dependent modes too.
+Some user modes have dependencies from other user modes. That means, if you unset the basic mode the server automatically remove the dependent modes too.
 
 mode | depends on
 -----|-----------
