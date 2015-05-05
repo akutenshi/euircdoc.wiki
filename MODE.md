@@ -57,7 +57,7 @@ Q    | add:`/mode <#channel> +Q`  remove:`/mode <#channel> -Q` | If this mode is
 R    | add:`/mode <#channel> +R`  remove:`/mode <#channel> -R` | If this mode is set only user with a services registered nickname can join the channel. Does not assign to netadmins. | o
 S    | add:`/mode <#channel> +S`  remove:`/mode <#channel> -S` | If this mode is set all color codes will be tripped from messages to the channel. Cannot be set with +c together. | o
 T    | add:`/mode <#channel> +T`  remove:`/mode <#channel> -T` | If this mode is set you can only join with a secure connection (umode +T) | q
-U    | add:`/mode <#channel> +U`  remove:`/mode <#channel> -U`  | Marks the Channel as Community | a
+U    | add:`/mode <#channel> +U`  remove:`/mode <#channel> -U`  | Marks the Channel as community user only | a
 V    | add:`/mode <#channel> +V`  remove:`/mode <#channel> -V` | If this mode is set invites (/invite) are not allowed. Usually use this mode with +i together. | V
 W    | add:`/mode <#channel> +W`  remove:`/mode <#channel> -W` | Set the badword list for the channel. | q 
 X    | see [SAMODE](SAMODE) | If set the channel will not expire. | N  
